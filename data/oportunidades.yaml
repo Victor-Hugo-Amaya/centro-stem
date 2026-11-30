@@ -19,8 +19,8 @@
   familias: [fam-gestion-proyectos]
   fuente_url: https://www.jamexico.org.mx/programasmx/desaf%C3%ADo-innova
   fuente_tipo: oficial
-  fecha_verificacion: 2026-11-23
-  revisar_antes: 2026-12-21
+  fecha_verificacion: 2026-11-30
+  revisar_antes: 2026-12-28
   pendiente: "Confirmar fechas, sedes y si se requiere inscripción por escuela (WhatsApp 55 5211 9444)."
 
 - id: opo-ja-yo-puedo-programar
@@ -35,7 +35,7 @@
   nota: "Sesiones el 6, 9, 13, 16, 23 y 27 de noviembre (año no indicado); la página muestra 'RSVP cerrada' (confirmado de nuevo el 2-nov-2026)."
   fuente_url: https://www.jamexico.org.mx/programasmx/yo-puedo-programar
   fuente_tipo: oficial
-  fecha_verificacion: 2026-11-23
+  fecha_verificacion: 2026-11-30
   revisar_antes: 2027-01-31
 
 - id: opo-ja-mujer-digital
@@ -155,8 +155,25 @@
   nota: "Es obligatorio asistir a todas las sesiones. El descuento se aplica al perfil de Microsoft Learn del correo registrado unos cinco días hábiles después."
   fuente_url: https://arch-center.azureedge.net/Credentials/microsoft-mvtd-cert-faq-en-us.pdf
   fuente_tipo: oficial
-  fecha_verificacion: 2026-11-23
-  revisar_antes: 2026-12-21
+  fecha_verificacion: 2026-11-30
+  revisar_antes: 2026-12-28
+
+- id: opo-ms-data-days-2026
+  nombre: "Microsoft Data Days 2026: vouchers de examen al 100% y 50%"
+  tipo: voucher
+  organizacion: org-microsoft
+  beneficio: "Un voucher por persona: 100% del costo para DP-600, DP-700 o DP-800 (Microsoft Fabric y datos) y 50% para PL-300 (Power BI), DP-900, DP-420 o DP-300. Incluye sesiones de preparación en vivo y grabadas."
+  publico: {edad_min: 18, region: "Global (en línea)", nota: "Microsoft dice que aplican requisitos de elegibilidad sin detallarlos en la página; se requiere una cuenta gratuita de Fabric Community. Edad no publicada; se asume adulto."}
+  costo_participante: 0
+  estado: abierta
+  fecha_cierre: 2026-12-15
+  aplica_a: [cert-microsoft-pl-300]
+  familias: [fam-datos-ia]
+  nota: "El evento corre del 2-nov al 15-dic-2026. El examen con voucher de 100% debe presentarse a más tardar el 31-dic-2026 y el de 50% el 31-ene-2027. El código puede tardar hasta dos semanas en llegar y Microsoft advierte que quedan pocos. Fuentes secundarias (YouTube, Facebook) dicen que el formulario cierra el 10-dic-2026; la página oficial no lo confirma. Recomendable sólo para quien ya está preparado: con el voucher al 100% hay que presentar el examen en diciembre."
+  fuente_url: https://community.fabric.microsoft.com/blog/community_blog/data-days--certification-vouchers/5376271
+  fuente_tipo: oficial
+  fecha_verificacion: 2026-11-30
+  revisar_antes: 2026-12-07
 
 - id: opo-ms-descuento-estudiantes
   nombre: "Precio académico en exámenes Microsoft"
@@ -231,7 +248,7 @@
   nota: "Inscripciones cerradas el 20-may-2026. Los códigos emitidos deben usarse antes del 31-dic-2026."
   fuente_url: https://www.isc2.org/landing/1mcc
   fuente_tipo: oficial
-  fecha_verificacion: 2026-11-23
+  fecha_verificacion: 2026-11-30
   revisar_antes: 2026-12-31
 
 - id: opo-solidworks-voucher-academico
@@ -273,12 +290,12 @@
   costo_participante: 0
   estado: por_confirmar
   aplica_a: [cert-google-data-analytics]
-  nota: "Edición 2025 cerrada el 30-abr-2025 (registro en becas.inroads.org.mx). Expansión (23-abr-2026) informa una nueva fase 2026 con 40,000 becas para estudiantes de bachillerato, que agrega el Certificado Profesional de IA de Google; no publica fechas ni enlace de registro y no se encontró anuncio oficial de Google ni de la SEP. Puede asignarse por plantel y no por convocatoria abierta."
-  fuente_url: https://www.unotv.com/tecnologia/google-abre-30-mil-becas-para-estudiantes-y-educadores-mexicanos-como-aplicar/
-  fuente_tipo: secundaria
+  nota: "Edición 2025 cerrada el 30-abr-2025 (registro en becas.inroads.org.mx). Expansión (23-abr-2026) informa una nueva fase 2026 con 40,000 becas para estudiantes de bachillerato, que agrega el Certificado Profesional de IA de Google; no publica fechas ni enlace de registro y no se encontró anuncio oficial de Google ni de la SEP. Puede asignarse por plantel y no por convocatoria abierta. El blog oficial de Google (14-abr-2026) confirma 110,000 becas 2026 para Certificados de Carrera y el nuevo curso de IA Profesional en México, Chile, Argentina y Colombia, sin cifra por país, e indica que se anunciará cuándo abre la convocatoria de cada país. Al 30-nov-2026 crece.withgoogle.com no muestra convocatoria abierta para México. La fuente principal pasa del reportaje de UnoTV al blog oficial."
+  fuente_url: https://blog.google/intl/es-419/noticias-de-la-empresa/certificados-carrera-google/
+  fuente_tipo: oficial
   pendiente: "Confirmar con la SEP (Subsecretaría de Educación Media Superior) o Google México si la fase 2026 tiene registro abierto y para qué subsistemas."
-  fecha_verificacion: 2026-11-09
-  revisar_antes: 2026-12-07
+  fecha_verificacion: 2026-11-30
+  revisar_antes: 2026-12-28
 
 # ===================== Apoyos públicos =====================
 - id: opo-jovenes-construyendo-el-futuro
@@ -292,7 +309,7 @@
   nota: "Próximas postulaciones 'por anunciar' (confirmado el 2-nov-2026). Útil para buscar centros de trabajo STEM (manufactura, TI, energía) en el estado de la persona."
   fuente_url: https://www.programasparaelbienestar.gob.mx/programas/jovenes/jovenes-construyendo-el-futuro/
   fuente_tipo: oficial
-  fecha_verificacion: 2026-11-23
+  fecha_verificacion: 2026-11-30
   revisar_antes: 2026-12-31
 
 - id: opo-mexia-cpfia
@@ -304,11 +321,11 @@
   costo_participante: 0
   estado: recurrente
   familias: [fam-datos-ia, fam-ciberseguridad, fam-software-nube, fam-soporte-ti-redes]
-  nota: "Postulaciones de la segunda generación del 26-may al 5-jul-2026; capacitación de agosto a diciembre de 2026. La primera generación abrió el 6-nov-2025, así que la tercera podría abrir pronto: vigilar cada semana. Al 23-nov-2026 la página oficial sigue mostrando sólo la segunda generación; no hay tercera convocatoria. Algunas rutas tienen cupo limitado (por ejemplo, Network Technician de Cisco, 3,000 lugares)."
+  nota: "Postulaciones de la segunda generación del 26-may al 5-jul-2026; capacitación de agosto a diciembre de 2026. La primera generación abrió el 6-nov-2025, así que la tercera podría abrir pronto: vigilar cada semana. Al 30-nov-2026 la página oficial sigue mostrando sólo la segunda generación; no hay tercera convocatoria. Una publicación no oficial en Facebook (grupo de programación) afirma que la tercera generación 'arranca en enero de 2027'; no se confirma en fuente oficial. Algunas rutas tienen cupo limitado (por ejemplo, Network Technician de Cisco, 3,000 lugares)."
   fuente_url: https://www.mexia.gob.mx/
   fuente_tipo: oficial
-  fecha_verificacion: 2026-11-23
-  revisar_antes: 2026-11-30
+  fecha_verificacion: 2026-11-30
+  revisar_antes: 2026-12-07
   pendiente: "La página oficial bloquea la lectura directa desde la nube; se leyó con Firecrawl. Confirmar requisitos de escolaridad y si cada ruta incluye el examen pagado."
 
 - id: opo-aws-think-big-space-qro
@@ -374,3 +391,19 @@
   fecha_verificacion: 2026-11-23
   revisar_antes: 2026-12-21
   pendiente: "Confirmar con MEXDC (formulario de contacto de asmexdc.com) si la convocatoria sigue abierta."
+
+- id: opo-engie-mujeres-promesa-2026
+  nombre: "Mujeres Promesa en la Transición Energética 2026 (ENGIE México y Embajada de Francia)"
+  tipo: reto
+  organizacion: org-engie-mexico
+  beneficio: "Reconocimiento a investigadoras e ingenieras del sector energético: ceremonia el 11-feb-2027 en la residencia de la Embajadora de Francia, mentoría y una semana en Francia (5 al 9 de abril de 2027) con vuelos, hospedaje y viáticos cubiertos."
+  publico: {edad_min: 18, region: "México", nota: "Categoría investigadora: hasta 15 años de investigación en una institución establecida en México. Categoría ingeniera: hasta 15 años de trayectoria en renovables, redes inteligentes, eficiencia energética, hidrógeno verde u otros. Inglés B2 o superior (certificado de máximo 5 años o examen gratuito de ENGIE). Es para profesionales, no para estudiantes."}
+  costo_participante: 0
+  estado: abierta
+  fecha_cierre: 2026-12-10
+  familias: [fam-energia-ambiente]
+  nota: "Cierra el 10-dic-2026 a las 23:59 (hora del centro de México). Registro en el formulario de ENGIE enlazado desde la página del IFAL. Útil para el perfil de cambio de carrera o profesionistas jóvenes del sector energético; no aplica a estudiantes."
+  fuente_url: https://ifal.mx/noticias/convocatoria-mujeres-promesa-en-la-transicion-energetica-2026-impulsando-el-talento-y-liderazgo-femenino-en-el-sector-energetico
+  fuente_tipo: oficial
+  fecha_verificacion: 2026-11-30
+  revisar_antes: 2026-12-10
