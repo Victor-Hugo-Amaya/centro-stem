@@ -96,9 +96,9 @@ Aplica el procedimiento de [04-evidencia-reportes.md §7](04-evidencia-reportes.
 3. Comparar la **demanda observada** acumulada en `reportes/semanal/` (conteo de certificaciones y vacantes por familia) contra `puntaje_demanda` de `data/familias.yaml`, y proponer ajustes con su evidencia.
 4. Actualizar el calendario y la bitácora de docs/04 y abrir un PR.
 
-Decisión pendiente para la revisión del 2 de diciembre de 2026 (con cuatro reportes semanales en la mano, por decisión de Victor del 24-oct-2026): comparar la cobertura de OCC, LinkedIn e Indeed obtenida con búsqueda web y proponer, con datos, si conviene probar una API de Google for Jobs.
+**Cobertura de OCC, LinkedIn e Indeed (evaluada el 2-dic-2026 con cinco reportes semanales):** la búsqueda web no aportó ninguna vacante individual verificable de esas tres bolsas; sólo páginas de listado. La revisión de diciembre comprobó que el conector oficial de Indeed, disponible en la cuenta de Victor y en las sesiones programadas, devuelve vacantes individuales de México con descripción completa y sin costo. Recomendación (pendiente de decisión de Victor): usarlo en el paso 6 para leer requisitos y dejar la API de Google for Jobs sólo si después hace falta OCC o LinkedIn. Detalle en [reportes/mensual/2026-12.md](../reportes/mensual/2026-12.md) §5.
 
-Pendiente para la revisión de diciembre de 2026: la ENOE del tercer trimestre (INEGI, 25-nov-2026), las cifras de México del Coursera *Global Skills Report 2026* (PDF tras formulario) y la nota de país de la OCDE 2026. La revisión de noviembre quedó en [reportes/mensual/2026-11.md](../reportes/mensual/2026-11.md).
+Pendientes de diciembre atendidos: ENOE 3T (docs/04 §14) y nota de país de la OCDE 2026 (§15). Para enero de 2027: OIT *Panorama Laboral 2026* (9-dic) y ManpowerGroup 1T 2027.
 
 ## 8. Tareas programadas
 

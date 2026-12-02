@@ -94,6 +94,21 @@ class Requisitos(unittest.TestCase):
         self.assertEqual(r["explicitas"], ["cert-aws-clf-c02"])
         self.assertEqual(r["sugeridas"], [])
 
+    def test_sql_en_puesto_de_desarrollo_no_recomienda_analisis_de_datos(self):
+        r = semanal.recomendar({"titulo": "QA Engineer", "requisitos": "SQL, Cypress, Scrum"}, BUSQUEDA, NIVELES)
+        self.assertNotIn("analisis_datos", r["tecnologias"])
+        self.assertNotIn("gestion_proyectos", r["tecnologias"])
+
+    def test_sql_en_puesto_de_datos_si_cuenta(self):
+        r = semanal.recomendar({"titulo": "Analista Jr. de Datos", "requisitos": "SQL y Excel avanzado"}, BUSQUEDA, NIVELES)
+        self.assertEqual(r["tecnologias"], ["analisis_datos"])
+
+    def test_calidad_en_tester_no_recomienda_six_sigma(self):
+        r = semanal.recomendar({"titulo": "Functional Tester", "requisitos": "Aseguramiento de calidad"}, BUSQUEDA, NIVELES)
+        self.assertEqual(r["tecnologias"], [])
+        r = semanal.recomendar({"titulo": "Becario de Calidad", "requisitos": "Mejora continua"}, BUSQUEDA, NIVELES)
+        self.assertEqual(r["tecnologias"], ["calidad_manufactura"])
+
     def test_tecnologias_existen_en_catalogo(self):
         for tec in BUSQUEDA["tecnologias"].values():
             self.assertLessEqual(set(tec["certificaciones"]), set(NIVELES))

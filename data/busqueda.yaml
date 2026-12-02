@@ -102,6 +102,9 @@ tecnologias:
     falta_en_catalogo: {nombre: "Google Cloud Associate Cloud Engineer", nivel: 2}
   analisis_datos:
     patrones: ["power bi", "tableau", "sql", "analisis de datos", "data analysis", "excel avanzado"]
+    # SQL y "análisis de datos" aparecen también en vacantes de desarrollo, QA, DevOps y validación
+    # eléctrica; sólo cuentan si el puesto es de datos o análisis (revisión mensual 2026-12).
+    requiere_titulo: ["datos", "data", "analista", "analyst", "analytics", "bi", "business intelligence", "inteligencia de negocios", "reportes", "reporting"]
     certificaciones: [cert-google-data-analytics, cert-microsoft-pl-300]
   inteligencia_artificial:
     patrones: ["machine learning", "aprendizaje automatico", "inteligencia artificial", "genai", "ia generativa", "llm"]
@@ -114,13 +117,17 @@ tecnologias:
     certificaciones: [cert-cisco-ccna]
     falta_en_catalogo: {nombre: "Cisco CCST Networking", nivel: 1}
   gestion_proyectos:
-    patrones: ["pmo", "gestion de proyectos", "project management", "scrum", "agile"]
+    # Scrum y Agile se quitaron en 2026-12: en las vacantes describen la forma de trabajo del equipo,
+    # no un puesto de gestión de proyectos (generaban CAPM para QA y desarrolladores).
+    patrones: ["pmo", "gestion de proyectos", "project management", "project manager", "scrum master"]
     certificaciones: [cert-pmi-capm]
   cad_diseno:
     patrones: ["autocad", "solidworks", "cad", "diseno mecanico"]
     certificaciones: [cert-solidworks-cswa, cert-autodesk-autocad-professional]
   calidad_manufactura:
     patrones: ["six sigma", "lean", "calidad", "mejora continua", "kaizen"]
+    # "Calidad" en software es QA, no manufactura (revisión mensual 2026-12).
+    excluir_titulo: ["qa", "tester", "testing", "pruebas", "software", "desarrollador", "developer"]
     certificaciones: [cert-asq-cssgb]
   energia_solar:
     patrones: ["fotovoltaico", "paneles solares", "energia solar", "photovoltaic"]

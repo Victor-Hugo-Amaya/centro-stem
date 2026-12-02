@@ -64,3 +64,16 @@
   fuente_url: https://www.pwc.com/gx/en/issues/artificial-intelligence/job-barometer/aijb-2026-mexico.pdf
   fecha_verificacion: 2026-11-02
   nota: "Empresa privada; analiza vacantes publicadas (no encuestas). Útil como señal de demanda de habilidades de IA."
+- clave: inegi-enoe-3t2026
+  titulo: "INEGI · ENOE, tercer trimestre de 2026 (25-nov-2026)"
+  fuente_url: https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/enoe/enoe2026_11.pdf
+  fecha_verificacion: 2026-12-02
+- clave: ocde-eo-2026-mx
+  titulo: "OCDE · Employment Outlook 2026, nota de país de México (7-jul-2026)"
+  fuente_url: https://www.oecd.org/es/publications/perspectivas-del-empleo-de-la-ocde-2026_310e70a0-es/mexico_c4bf4b21-es.html
+  fecha_verificacion: 2026-12-02
+- clave: observado-semanal-2026-11
+  titulo: "Centro STEM · Vacantes escaneadas y requisitos leídos, noviembre de 2026 (reportes semanales)"
+  fuente_url: https://github.com/Victor-Hugo-Amaya/centro-stem/blob/main/reportes/mensual/2026-12.md
+  fecha_verificacion: 2026-12-02
+  nota: "Demanda observada propia, no reporte institucional. 432 vacantes únicas (61% de Computrabajo) y 50 lecturas de requisitos sesgadas a empresas de tecnología. Indicio, no evidencia de mercado."
