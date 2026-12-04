@@ -77,3 +77,13 @@
   fuente_url: https://github.com/Victor-Hugo-Amaya/centro-stem/blob/main/reportes/mensual/2026-12.md
   fecha_verificacion: 2026-12-02
   nota: "Demanda observada propia, no reporte institucional. 432 vacantes únicas (61% de Computrabajo) y 50 lecturas de requisitos sesgadas a empresas de tecnología. Indicio, no evidencia de mercado."
+- clave: wef-foj-2027
+  titulo: "WEF · The Future of Jobs Report 2027 (3-dic-2026)"
+  fuente_url: https://www.weforum.org/publications/the-future-of-jobs-report-2027
+  fecha_verificacion: 2026-12-04
+  nota: "Horizonte 2027-2032; la edición 2025 (wef-foj-2025) cubría 2025-2030. Perfil México en págs. 175-176; roles de mayor crecimiento y caída en Figuras 2.1 y 2.2 (págs. 23-24). PDF en knowledge/."
+- clave: imco-foj-2027
+  titulo: "IMCO · El futuro del empleo 2027 (comunicado, 2-dic-2026)"
+  fuente_url: https://imco.org.mx/futuro-del-empleo-2027/
+  fecha_verificacion: 2026-12-04
+  nota: "Resumen en español del WEF 2027 con datos de México y de Compara Carreras; 5 páginas. PDF entregado por Victor, en knowledge/."
