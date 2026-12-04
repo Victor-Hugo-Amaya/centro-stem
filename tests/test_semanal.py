@@ -166,3 +166,24 @@ class Agenda(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+import google_jobs  # noqa: E402
+
+
+class GoogleJobs(unittest.TestCase):
+    def test_presupuesto_y_exclusiones(self):
+        qs = google_jobs.consultas(BUSQUEDA)
+        self.assertLessEqual(len(qs), google_jobs.MAX_CONSULTAS)
+        self.assertFalse(any("hackathon" in q.lower() for _, q in qs))
+        self.assertEqual({f for f, _ in qs}, set(BUSQUEDA["familias"]))
+
+    def test_convierte_resultado(self):
+        v = google_jobs.a_vacante({"title": "Becario de Sistemas", "company_name": "ACME",
+                                   "location": "Ciudad de México, CDMX", "via": "vía OCC Mundial",
+                                   "description": "Requisitos: CCNA deseable",
+                                   "apply_options": [{"title": "OCC", "link": "https://occ.com.mx/x"}]})
+        self.assertEqual(v["url"], "https://occ.com.mx/x")
+        self.assertEqual(v["fuente"], "Google for Jobs (OCC Mundial)")
+        self.assertTrue(semanal.ubicacion_valida(v, BUSQUEDA))
+        self.assertIn("cert-cisco-ccna", semanal.certificaciones_mencionadas(v, BUSQUEDA))
