@@ -15,16 +15,24 @@
   puntaje_demanda: 90
   roles_ejemplo: ["analista de datos", "científico de datos", "especialista en IA y aprendizaje automático", "ingeniero de datos"]
   senales:
-    - dato: "Analistas y científicos de datos: +47% de crecimiento neto proyectado en México 2025-2030; especialistas en IA y ML: +46%"
+    - dato: "Especialistas en IA y ML: +29% de crecimiento neto en México 2027-2032 (global +38%, 3.er lugar mundial); analistas y científicos de datos: +22% (global +25%). Siguen siendo los dos roles de mayor crecimiento en México"
+      fuente: wef-foj-2027
+    - dato: "Serie: en la edición 2025 eran +47% (datos) y +46% (IA y ML) para 2025-2030. La expectativa bajó a la mitad; ya no cumple la regla de ≥40% y el nivel se sostiene por el top global más escasez en México"
       fuente: wef-foj-2025
+    - dato: "78% de los empleadores en México califica como importantes las restricciones de capital humano (global 71%); aplicación de IA y datos es la habilidad de uso creciente número uno (92 contra 80 global)"
+      fuente: imco-foj-2027
     - dato: "IA y big data: 93% de las empresas en México espera mayor uso de esta habilidad hacia 2030"
       fuente: wef-foj-2025
     - dato: "Demanda de empleadores por IA y aprendizaje automático en México: +338%"
       fuente: coursera-gsr-2025
     - dato: "TI y análisis de datos son las vacantes más difíciles de cubrir (26%, Manpower 2025)"
       fuente: imco-cc-2025
+    - dato: "Inscripciones empresariales en México (2026): análisis de datos +141%, SQL +127%; IA generativa +886%"
+      fuente: coursera-jsr-2026
+    - dato: "Vacantes que piden habilidades de IA en México: 1.7% del total en 2025; roles de desarrollador de IA +59.5%"
+      fuente: pwc-aijb-2026-mx
   fuente_url: https://www.weforum.org/publications/the-future-of-jobs-report-2025
-  fecha_verificacion: 2026-10-24
+  fecha_verificacion: 2026-11-02
 
 - id: fam-ciberseguridad
   nombre: "Ciberseguridad"
@@ -32,43 +40,67 @@
   puntaje_demanda: 90
   roles_ejemplo: ["analista de seguridad de la información", "analista SOC", "especialista en gestión de seguridad"]
   senales:
-    - dato: "Especialistas en gestión de seguridad y analistas de seguridad de la información están en la lista de mayor crecimiento global"
+    - dato: "Especialistas en gestión de seguridad: rol de mayor crecimiento global 2027-2032 (+44%); analistas de seguridad de la información: +34%"
+      fuente: wef-foj-2027
+    - dato: "Ciberseguridad es la segunda tendencia con más impacto en México (42% de los empleadores) y con efecto neto de +90 sobre el empleo"
+      fuente: wef-foj-2027
+    - dato: "Serie: en 2025 ambos roles ya estaban en la lista de mayor crecimiento global"
       fuente: wef-foj-2025
     - dato: "Redes y ciberseguridad: 73% de las empresas en México espera mayor uso hacia 2030"
       fuente: wef-foj-2025
     - dato: "Déficit regional de 1.3 millones de profesionales de ciberseguridad; inscripciones en ciberseguridad +94% en México"
       fuente: coursera-gsr-2025
+    - dato: "Inscripciones empresariales en seguridad de redes en México: +130% (2026)"
+      fuente: coursera-jsr-2026
+    - dato: "Sólo 5 de 432 vacantes escaneadas en noviembre de 2026 fueron de ciberseguridad, y 2 de entrada"
+      fuente: observado-semanal-2026-11
+  advertencia: "Alta demanda de perfiles con experiencia, pocas vacantes de entrada. La ruta realista empieza en soporte de TI, redes o nube y pasa a seguridad con 1 o 2 años de práctica."
   fuente_url: https://www.weforum.org/publications/the-future-of-jobs-report-2025
-  fecha_verificacion: 2026-10-24
-
-- id: fam-software-nube
-  nombre: "Desarrollo de software y nube"
-  nivel_demanda: alta
-  puntaje_demanda: 75
-  roles_ejemplo: ["desarrollador de software", "ingeniero DevOps", "ingeniero de nube", "ingeniero FinTech"]
-  senales:
-    - dato: "Desarrolladores de software, ingenieros DevOps e ingenieros FinTech en la lista de mayor crecimiento global"
-      fuente: wef-foj-2025
-    - dato: "Desarrollo de software: +10.8% de primer ingreso entre los ciclos 2023-24 y 2024-25"
-      fuente: imco-cc-2025
-  advertencia: "Los puestos de entrada en México pasaron de crecer cerca de 9% anual (2021) a menos de 3% (2023-2025). Sin portafolio, la competencia para el primer empleo es alta."
-  fuente_url: https://www.weforum.org/publications/the-future-of-jobs-report-2025
-  fecha_verificacion: 2026-10-24
+  fecha_verificacion: 2026-11-02
 
 - id: fam-manufactura-avanzada
   nombre: "Manufactura avanzada, automatización y mecatrónica"
-  nivel_demanda: alta
-  puntaje_demanda: 75
-  roles_ejemplo: ["técnico en automatización", "ingeniero mecatrónico", "técnico de mantenimiento industrial", "ingeniero de calidad"]
+  nivel_demanda: muy_alta
+  puntaje_demanda: 90
+  roles_ejemplo: ["técnico en automatización", "ingeniero mecatrónico", "técnico de mantenimiento industrial", "ingeniero de calidad", "especialista en IoT industrial"]
   senales:
-    - dato: "82% de las empresas en México acelerará la automatización y 63% usará más robótica"
+    - dato: "Especialistas en automatización de procesos: 2.º rol de mayor crecimiento global 2027-2032 (+43%); IoT +35%; ingenieros de robótica ≈+25%; ingenieros industriales ≈+18%. Nota: 'automatización de procesos' incluye también automatización de software (RPA)"
+      fuente: wef-foj-2027
+    - dato: "Automatización física, robótica y sensores: efecto neto de +88 sobre el empleo en México; Electrónica y automatización es la 2.ª carrera mejor pagada del comunicado ($25,953)"
+      fuente: imco-foj-2027
+    - dato: "Serie: en 2025, 82% de las empresas en México acelerará la automatización y 63% usará más robótica"
       fuente: wef-foj-2025
     - dato: "México perderá alrededor de 300 mil técnicos hacia 2050 si se mantiene la tendencia"
       fuente: imco-cc-2025
     - dato: "Electrónica, automatización y mecánica-eléctrica: ingreso promedio de $25,953 y desempleo de 3.3%"
       fuente: imco-cc-plataforma
-  fuente_url: https://imco.org.mx/compara-carreras-2025/
-  fecha_verificacion: 2026-10-24
+    - dato: "Automotriz es el sector con mayor expectativa neta de contratación en México para 4T 2026 (53%; nacional 41%)"
+      fuente: manpower-meos-4t2026
+  advertencia: "Sube a muy alta en la revisión del 4-dic-2026 por el WEF 2027 más la escasez de técnicos documentada por el IMCO. Riesgo: aranceles y barreras comerciales tienen efecto neto de −85 en México; la demanda depende del sector exportador (automotriz) y se concentra en estados del norte y el Bajío."
+  fuente_url: https://www.weforum.org/publications/the-future-of-jobs-report-2027
+  fecha_verificacion: 2026-12-04
+
+- id: fam-software-nube
+  nombre: "Desarrollo de software y nube"
+  nivel_demanda: alta
+  puntaje_demanda: 75
+  roles_ejemplo: ["ingeniero full stack", "ingeniero DevOps", "ingeniero de nube", "ingeniero de datos", "ingeniero FinTech"]
+  senales:
+    - dato: "Ingenieros full stack: +32% global 2027-2032 (top 15); ingenieros fintech, de datos y DevOps (≈+19%) siguen creciendo"
+      fuente: wef-foj-2027
+    - dato: "Desarrolladores web (−22%) y probadores de software (−16%) están entre los 15 roles de mayor caída global; desarrolladores de software y aplicaciones bajan a ≈+7% (en 2025 estaban en la lista de mayor crecimiento)"
+      fuente: wef-foj-2027
+    - dato: "Nube, edge e infraestructura de cómputo: efecto neto de +92 sobre el empleo en México"
+      fuente: wef-foj-2027
+    - dato: "Desarrollo de software: +10.8% de primer ingreso entre los ciclos 2023-24 y 2024-25"
+      fuente: imco-cc-2025
+    - dato: "Desarrollo de software: la informalidad más baja de todas las carreras (11%); TIC y cómputo: 15%"
+      fuente: imco-cc-2026
+    - dato: "Ciencias computacionales: sólo 9% de sus profesionistas trabaja en una ocupación directamente vinculada (segunda vinculación más baja)"
+      fuente: imco-cc-2026
+  advertencia: "Lo que crece es integrar sistemas (full stack, nube, datos, DevOps), no producir páginas web ni hacer pruebas manuales: ambas están entre los roles de mayor caída global. Los puestos de entrada en México pasaron de crecer cerca de 9% anual (2021) a menos de 3% (2023-2025). Sin portafolio, la competencia para el primer empleo es alta."
+  fuente_url: https://www.weforum.org/publications/the-future-of-jobs-report-2027
+  fecha_verificacion: 2026-12-04
 
 - id: fam-energia-ambiente
   nombre: "Energía y gestión ambiental"
@@ -76,15 +108,37 @@
   puntaje_demanda: 75
   roles_ejemplo: ["ingeniero en energías renovables", "ingeniero ambiental", "técnico electricista", "instalador fotovoltaico"]
   senales:
-    - dato: "Ingenieros en energías renovables e ingenieros ambientales en la lista de mayor crecimiento global"
+    - dato: "Ingenieros en energía solar e ingenieros ambientales en el top 15 global 2027-2032; ingenieros en renovables, en energía y especialistas en sustentabilidad también crecen"
+      fuente: wef-foj-2027
+    - dato: "Nuevas energías (renovables, nuclear y emergentes): efecto neto de +100 sobre el empleo en México según los empleadores"
+      fuente: wef-foj-2027
+    - dato: "Serie: en 2025, renovables y ambientales ya estaban en la lista de mayor crecimiento global"
       fuente: wef-foj-2025
     - dato: "Gestión ambiental: 69% de las empresas en México espera mayor uso hacia 2030"
       fuente: wef-foj-2025
     - dato: "232 proyectos registrados por Banobras demandarán perfiles de energía, mantenimiento y gestión ambiental"
       fuente: imco-tendencias
   advertencia: "La carrera 'Tecnología para la protección del medio ambiente' está entre las 10 de mayor riesgo de informalidad o desempleo (31.8%) y tiene 8.9% de desempleo. La demanda existe en ingeniería y oficios técnicos, no en cualquier programa con nombre ambiental."
-  fuente_url: https://www.weforum.org/publications/the-future-of-jobs-report-2025
-  fecha_verificacion: 2026-10-24
+  fuente_url: https://www.weforum.org/publications/the-future-of-jobs-report-2027
+  fecha_verificacion: 2026-12-04
+
+- id: fam-salud-biotecnologia
+  nombre: "Salud y biotecnología"
+  nivel_demanda: alta
+  puntaje_demanda: 75
+  roles_ejemplo: ["enfermería", "médico general", "técnico en diagnóstico", "técnico de laboratorio"]
+  senales:
+    - dato: "Enfermería: +33% global 2027-2032, en el top 15; es además uno de los roles con mayor ganancia absoluta de empleos"
+      fuente: wef-foj-2027
+    - dato: "La población de 65 años o más en México pasará de 10% (2025) a 18% (2050); más de 1 de cada 4 empleos nuevos de los roles de mayor ganancia absoluta está en salud, cuidados y educación"
+      fuente: imco-foj-2027
+    - dato: "Hacia 2050, salud, tecnología e industria concentrarán la mayor parte del empleo juvenil con licenciatura"
+      fuente: imco-cc-2025
+    - dato: "Medicina general: mayor vinculación laboral (80.7% trabaja en su campo) y desempleo de 1.6%"
+      fuente: imco-cc-plataforma
+  advertencia: "Sube a alta en la revisión del 4-dic-2026 (WEF 2027 más envejecimiento en México). La demanda es sobre todo de enfermería, que paga menos que las carreras STEM ($19,970 contra $22,509 del promedio de licenciatura). El catálogo aún no tiene certificaciones de esta familia: las credenciales relevantes son regulatorias (cédula, COFEPRIS, CONOCER) y requieren otra investigación."
+  fuente_url: https://www.weforum.org/publications/the-future-of-jobs-report-2027
+  fecha_verificacion: 2026-12-04
 
 - id: fam-soporte-ti-redes
   nombre: "Soporte de TI y redes"
@@ -96,21 +150,11 @@
       fuente: imco-cc-2025
     - dato: "Redes y ciberseguridad: 73% de las empresas en México espera mayor uso hacia 2030"
       fuente: wef-foj-2025
+    - dato: "Técnicos de operaciones y soporte de TIC: ≈+7% global 2027-2032, con mucha creación y mucho desplazamiento a la vez (el rol se transforma); infraestructura digital tiene efecto neto de +95 en México"
+      fuente: wef-foj-2027
+    - dato: "Familia con más vacantes de entrada y prácticas escaneadas en noviembre de 2026: 73 de 193 (38%), casi todas becarios de sistemas en CDMX"
+      fuente: observado-semanal-2026-11
   advertencia: "Es puerta de entrada, no destino. El soporte de primer nivel es tarea con exposición creciente a la automatización; conviene planear el paso a redes, nube o ciberseguridad."
-  fuente_url: https://imco.org.mx/compara-carreras-2025/
-  fecha_verificacion: 2026-10-24
-
-- id: fam-salud-biotecnologia
-  nombre: "Salud y biotecnología"
-  nivel_demanda: media
-  puntaje_demanda: 55
-  roles_ejemplo: ["médico general", "enfermería", "técnico en diagnóstico", "técnico de laboratorio"]
-  senales:
-    - dato: "Hacia 2050, salud, tecnología e industria concentrarán la mayor parte del empleo juvenil con licenciatura"
-      fuente: imco-cc-2025
-    - dato: "Medicina general: mayor vinculación laboral (80.7% trabaja en su campo) y desempleo de 1.6%"
-      fuente: imco-cc-plataforma
-  advertencia: "El catálogo aún no tiene certificaciones de esta familia: las credenciales relevantes son regulatorias (cédula, COFEPRIS, CONOCER) y requieren otra investigación."
   fuente_url: https://imco.org.mx/compara-carreras-2025/
   fecha_verificacion: 2026-10-24
 
@@ -124,6 +168,8 @@
       fuente: coursera-gsr-2025
     - dato: "Liderazgo e influencia social: 70% de las empresas en México espera mayor uso hacia 2030"
       fuente: wef-foj-2025
+    - dato: "Gerentes de proyecto: ≈+14% global 2027-2032, crecimiento moderado fuera del top 15"
+      fuente: wef-foj-2027
   advertencia: "Popularidad de inscripción no es demanda de contratación. Sin experiencia técnica previa, una credencial de gestión de proyectos rara vez basta para el primer empleo."
   fuente_url: https://www.coursera.org/skills-reports/global/get-report
   fecha_verificacion: 2026-10-24
@@ -134,12 +180,15 @@
   puntaje_demanda: 55
   roles_ejemplo: ["diseñador UX/UI", "investigador UX"]
   senales:
-    - dato: "Diseñadores UI/UX en la lista de mayor crecimiento global"
+    - dato: "Diseñadores UI/UX: ≈+3% global 2027-2032, con creación y desplazamiento altos; salen de la lista de mayor crecimiento"
+      fuente: wef-foj-2027
+    - dato: "Serie: en 2025 estaban en la lista de mayor crecimiento global"
       fuente: wef-foj-2025
     - dato: "UX Design entre los cinco certificados profesionales más tomados en la región"
       fuente: coursera-gsr-2025
-  fuente_url: https://www.weforum.org/publications/the-future-of-jobs-report-2025
-  fecha_verificacion: 2026-10-24
+  advertencia: "Señal débil en el WEF 2027: el rol casi no crece y la IA automatiza parte del diseño de interfaces. Conviene combinar UX con investigación de usuarios, datos o desarrollo front-end, no estudiarlo solo."
+  fuente_url: https://www.weforum.org/publications/the-future-of-jobs-report-2027
+  fecha_verificacion: 2026-12-04
 
 - id: fam-administracion-contabilidad
   nombre: "Administración, contabilidad y apoyo de oficina"
@@ -147,12 +196,16 @@
   puntaje_demanda: 30
   roles_ejemplo: ["auxiliar contable", "asistente administrativo", "capturista"]
   senales:
-    - dato: "Auxiliares de contabilidad y nómina: −20%; asistentes administrativos: −25% de crecimiento neto en México"
+    - dato: "Asistentes administrativos: −26%; auxiliares de contabilidad y nómina: −17% de crecimiento neto en México 2027-2032. Capturistas de datos (−26%) entre los de mayor caída global"
+      fuente: wef-foj-2027
+    - dato: "Serie: en 2025 eran −25% y −20%"
       fuente: wef-foj-2025
     - dato: "El trabajo administrativo es el único grupo con exposición alta a la IA generativa (24% de sus tareas)"
       fuente: oit-wp96
     - dato: "Contabilidad y fiscalización: desempleo de 1.9% y 1.27 millones de profesionistas"
       fuente: imco-cc-plataforma
+    - dato: "Los empleos de calificación media de los jóvenes, en particular administrativos y de oficina, disminuyen desde 2023; 6.1% de los empleos de 15 a 29 años está muy expuesto a la IA"
+      fuente: oit-get-youth-2026
   advertencia: "Hoy la carrera tiene empleo; lo que cae es la demanda de tareas rutinarias. La recomendación es complementar (datos, fintech, auditoría de sistemas), no abandonar."
   fuente_url: https://www.weforum.org/publications/the-future-of-jobs-report-2025
-  fecha_verificacion: 2026-10-24
+  fecha_verificacion: 2026-11-02

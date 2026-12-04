@@ -94,6 +94,21 @@ class Requisitos(unittest.TestCase):
         self.assertEqual(r["explicitas"], ["cert-aws-clf-c02"])
         self.assertEqual(r["sugeridas"], [])
 
+    def test_sql_en_puesto_de_desarrollo_no_recomienda_analisis_de_datos(self):
+        r = semanal.recomendar({"titulo": "QA Engineer", "requisitos": "SQL, Cypress, Scrum"}, BUSQUEDA, NIVELES)
+        self.assertNotIn("analisis_datos", r["tecnologias"])
+        self.assertNotIn("gestion_proyectos", r["tecnologias"])
+
+    def test_sql_en_puesto_de_datos_si_cuenta(self):
+        r = semanal.recomendar({"titulo": "Analista Jr. de Datos", "requisitos": "SQL y Excel avanzado"}, BUSQUEDA, NIVELES)
+        self.assertEqual(r["tecnologias"], ["analisis_datos"])
+
+    def test_calidad_en_tester_no_recomienda_six_sigma(self):
+        r = semanal.recomendar({"titulo": "Functional Tester", "requisitos": "Aseguramiento de calidad"}, BUSQUEDA, NIVELES)
+        self.assertEqual(r["tecnologias"], [])
+        r = semanal.recomendar({"titulo": "Becario de Calidad", "requisitos": "Mejora continua"}, BUSQUEDA, NIVELES)
+        self.assertEqual(r["tecnologias"], ["calidad_manufactura"])
+
     def test_tecnologias_existen_en_catalogo(self):
         for tec in BUSQUEDA["tecnologias"].values():
             self.assertLessEqual(set(tec["certificaciones"]), set(NIVELES))
@@ -151,3 +166,24 @@ class Agenda(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+import google_jobs  # noqa: E402
+
+
+class GoogleJobs(unittest.TestCase):
+    def test_presupuesto_y_exclusiones(self):
+        qs = google_jobs.consultas(BUSQUEDA)
+        self.assertLessEqual(len(qs), google_jobs.MAX_CONSULTAS)
+        self.assertFalse(any("hackathon" in q.lower() for _, q in qs))
+        self.assertEqual({f for f, _ in qs}, set(BUSQUEDA["familias"]))
+
+    def test_convierte_resultado(self):
+        v = google_jobs.a_vacante({"title": "Becario de Sistemas", "company_name": "ACME",
+                                   "location": "Ciudad de México, CDMX", "via": "vía OCC Mundial",
+                                   "description": "Requisitos: CCNA deseable",
+                                   "apply_options": [{"title": "OCC", "link": "https://occ.com.mx/x"}]})
+        self.assertEqual(v["url"], "https://occ.com.mx/x")
+        self.assertEqual(v["fuente"], "Google for Jobs (OCC Mundial)")
+        self.assertTrue(semanal.ubicacion_valida(v, BUSQUEDA))
+        self.assertIn("cert-cisco-ccna", semanal.certificaciones_mencionadas(v, BUSQUEDA))

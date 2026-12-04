@@ -54,6 +54,11 @@ certificaciones:
   cert-cisco-ccst-cybersecurity: ["ccst"]
   cert-comptia-security-plus: ["security+", "security plus", "sy0-701"]
   cert-aws-clf-c02: ["clf-c02", "cloud practitioner"]
+  cert-aws-saa-c03: ["saa-c03", "solutions architect associate", "solutions architect - associate", "solutions architect – associate"]
+  cert-aws-dva-c03: ["dva-c02", "dva-c03", "aws developer associate", "developer - associate", "developer – associate"]
+  cert-aws-soa-c03: ["soa-c02", "soa-c03", "sysops administrator", "cloudops engineer"]
+  cert-aws-dea-c01: ["dea-c01", "aws data engineer associate", "data engineer - associate", "data engineer – associate"]
+  cert-aws-mla: ["mla-c01", "machine learning engineer associate", "machine learning engineer - associate", "machine learning engineer – associate"]
   cert-microsoft-az-900: ["az-900", "azure fundamentals"]
   cert-google-cloud-digital-leader: ["cloud digital leader"]
   cert-cisco-ccna: ["ccna"]
@@ -85,8 +90,8 @@ ubicaciones:
 tecnologias:
   aws:
     patrones: ["aws", "amazon web services", "ec2", "lambda", "s3"]
-    certificaciones: [cert-aws-clf-c02, cert-aws-aif-c01]
-    falta_en_catalogo: {nombre: "AWS Certified Solutions Architect – Associate", nivel: 2}
+    # Con 1 año o más de experiencia se sugiere la última de nivel 2 (Solutions Architect).
+    certificaciones: [cert-aws-clf-c02, cert-aws-aif-c01, cert-aws-saa-c03]
   azure:
     patrones: ["azure", "microsoft cloud"]
     certificaciones: [cert-microsoft-az-900]
@@ -97,6 +102,9 @@ tecnologias:
     falta_en_catalogo: {nombre: "Google Cloud Associate Cloud Engineer", nivel: 2}
   analisis_datos:
     patrones: ["power bi", "tableau", "sql", "analisis de datos", "data analysis", "excel avanzado"]
+    # SQL y "análisis de datos" aparecen también en vacantes de desarrollo, QA, DevOps y validación
+    # eléctrica; sólo cuentan si el puesto es de datos o análisis (revisión mensual 2026-12).
+    requiere_titulo: ["datos", "data", "analista", "analyst", "analytics", "bi", "business intelligence", "inteligencia de negocios", "reportes", "reporting"]
     certificaciones: [cert-google-data-analytics, cert-microsoft-pl-300]
   inteligencia_artificial:
     patrones: ["machine learning", "aprendizaje automatico", "inteligencia artificial", "genai", "ia generativa", "llm"]
@@ -109,13 +117,17 @@ tecnologias:
     certificaciones: [cert-cisco-ccna]
     falta_en_catalogo: {nombre: "Cisco CCST Networking", nivel: 1}
   gestion_proyectos:
-    patrones: ["pmo", "gestion de proyectos", "project management", "scrum", "agile"]
+    # Scrum y Agile se quitaron en 2026-12: en las vacantes describen la forma de trabajo del equipo,
+    # no un puesto de gestión de proyectos (generaban CAPM para QA y desarrolladores).
+    patrones: ["pmo", "gestion de proyectos", "project management", "project manager", "scrum master"]
     certificaciones: [cert-pmi-capm]
   cad_diseno:
     patrones: ["autocad", "solidworks", "cad", "diseno mecanico"]
     certificaciones: [cert-solidworks-cswa, cert-autodesk-autocad-professional]
   calidad_manufactura:
     patrones: ["six sigma", "lean", "calidad", "mejora continua", "kaizen"]
+    # "Calidad" en software es QA, no manufactura (revisión mensual 2026-12).
+    excluir_titulo: ["qa", "tester", "testing", "pruebas", "software", "desarrollador", "developer"]
     certificaciones: [cert-asq-cssgb]
   energia_solar:
     patrones: ["fotovoltaico", "paneles solares", "energia solar", "photovoltaic"]

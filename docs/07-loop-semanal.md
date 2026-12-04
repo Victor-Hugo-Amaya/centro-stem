@@ -96,9 +96,9 @@ Aplica el procedimiento de [04-evidencia-reportes.md §7](04-evidencia-reportes.
 3. Comparar la **demanda observada** acumulada en `reportes/semanal/` (conteo de certificaciones y vacantes por familia) contra `puntaje_demanda` de `data/familias.yaml`, y proponer ajustes con su evidencia.
 4. Actualizar el calendario y la bitácora de docs/04 y abrir un PR.
 
-Decisión pendiente para la revisión del 2 de diciembre de 2026 (con cuatro reportes semanales en la mano, por decisión de Victor del 24-oct-2026): comparar la cobertura de OCC, LinkedIn e Indeed obtenida con búsqueda web y proponer, con datos, si conviene probar una API de Google for Jobs.
+**Cobertura de OCC, LinkedIn e Indeed (evaluada el 2-dic-2026 con cinco reportes semanales):** la búsqueda web no aportó ninguna vacante individual verificable de esas tres bolsas; sólo páginas de listado. La revisión de diciembre comprobó que el conector oficial de Indeed, disponible en la cuenta de Victor y en las sesiones programadas, devuelve vacantes individuales de México con descripción completa y sin costo. Se le recomendó usar ese conector, pero **Victor eligió el 4-dic-2026 probar Google for Jobs con SerpApi** (plan gratuito, 250 búsquedas al mes). El escáner semanal corre `scripts/google_jobs.py` después de career-ops: 27 consultas por semana (3 por familia, sin hackathons) y agrega las vacantes con descripción completa a `escaner/ultimo.json`, con `fuente` "Google for Jobs (bolsa de origen)". Requiere el secreto `SERPAPI_KEY` en GitHub; sin él, el paso se omite. Evaluar en la revisión de enero de 2027: vacantes nuevas por consulta, bolsas de origen (OCC, LinkedIn, Indeed) y certificaciones mencionadas en las descripciones. Detalle en [reportes/mensual/2026-12.md](../reportes/mensual/2026-12.md) §5.
 
-Pendiente conocido para la primera revisión (noviembre de 2026): incorporar el **Coursera *Global Skills Report 2026***, ya publicado, y el resultado de la ENOE del tercer trimestre de INEGI.
+Pendientes de diciembre atendidos: ENOE 3T (docs/04 §14) y nota de país de la OCDE 2026 (§15). Para enero de 2027: OIT *Panorama Laboral 2026* (9-dic) y ManpowerGroup 1T 2027.
 
 ## 8. Tareas programadas
 
