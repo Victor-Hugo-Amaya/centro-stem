@@ -158,3 +158,10 @@
   descripcion: "Empresa de energía. Con la Embajada de Francia y el IFAL organiza la convocatoria Mujeres Promesa en la Transición Energética."
   fuente_url: https://ifal.mx/noticias/convocatoria-mujeres-promesa-en-la-transicion-energetica-2026-impulsando-el-talento-y-liderazgo-femenino-en-el-sector-energetico
   fecha_verificacion: 2026-11-30
+
+- id: org-becalos
+  nombre: "Bécalos"
+  tipo: ong
+  descripcion: "Programa mexicano de becas; su área de empleabilidad ofrece programas gratuitos de tecnología e inteligencia artificial."
+  fuente_url: https://empleabilidad.becalos.mx/
+  fecha_verificacion: 2026-12-07
