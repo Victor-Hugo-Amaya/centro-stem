@@ -1,0 +1,138 @@
+# Lectura de requisitos de la muestra semanal (docs/prompts/loop-semanal.md, paso 6).
+# Fecha de lectura: 2026-12-07. De las 20 vacantes de la muestra, 17 son de Computrabajo y no se
+# abrieron (su robots.txt prohíbe la lectura automática; se respetó). Las 3 de Clara de la muestra
+# ya se habían leído en semanas anteriores (Product Designer, AI-Native New Grad CDMX) o no son STEM
+# (Customer Happiness Associate); no se vuelven a contar.
+# Se leyeron 11 vacantes nuevas del mismo escáner en Get on Board, con prioridad en la familia
+# fam-ux-diseno de esta semana (4 de diseño/UX). Todas se leyeron con Firecrawl (la nube bloquea
+# getonbrd.com). Varias sólo aceptan residentes de otros países (Brasil, Chile, Colombia, Perú,
+# Argentina) y se registran como dato de mercado regional; se indica en el título.
+# anios_experiencia: null cuando la vacante no indica años (no se infiere).
+- url: https://www.getonbrd.com/jobs/junior-salesforce-developer-crest-it-resources-llc-remote
+  titulo: Junior Salesforce Developer (sólo residentes en Brasil)
+  empresa: Crest IT Resources LLC (para Hyster-Yale Group)
+  anios_experiencia: 2
+  requisitos:
+    - "2 a 5 años de experiencia en desarrollo Salesforce (a pesar del título 'Junior')"
+    - "Programación orientada a objetos"
+    - "Apex"
+    - "Platform Events e integraciones REST"
+    - "Salesforce Flows"
+    - "Lightning components"
+    - "Inglés para postular"
+- url: https://www.getonbrd.com/jobs/ux-ui-designer-pyxl-remote-5bf7
+  titulo: UX/UI Designer (contrato de 6 meses; Sudamérica y EE. UU.)
+  empresa: Pyxl
+  anios_experiencia: 10
+  requisitos:
+    - "Inglés hablado y escrito excelente"
+    - "Disponibilidad en horario de EE. UU. (EST o CST)"
+    - "Experiencia obligatoria en diseño de eCommerce, D2C y aplicaciones"
+    - "Figma a nivel experto (componentes, auto-layout, variantes, prototipos)"
+    - "UX orientado a conversión y diseño mobile-first"
+    - "Idealmente 10+ años de experiencia"
+    - "Deseable: Shopify"
+- url: https://www.getonbrd.com/jobs/figma-designer-commerce-theory-remote-f840
+  titulo: Figma Designer (freelance)
+  empresa: Commerce Theory
+  anios_experiencia: null
+  requisitos:
+    - "Fundamentos de diseño: layout, jerarquía y tipografía"
+    - "Figma para diseño y exportación de assets"
+    - "Inglés fluido escrito y hablado"
+    - "Flujos de trabajo asíncronos (Notion, Loom, correo)"
+    - "Deseable: Photoshop básico"
+    - "Deseable: herramientas de imagen con IA (Midjourney, Firefly)"
+- url: https://www.getonbrd.com/jobs/ux-researcher-audience-and-product-experience-research-epoch-times-remote
+  titulo: UX Researcher — Audience and Product Experience Research (freelance)
+  empresa: Epoch Times
+  anios_experiencia: null
+  requisitos:
+    - "Experiencia comprobada en investigación UX de punta a punta"
+    - "Portafolio o casos de estudio"
+    - "Entrevistas a profundidad, moderación neutral y pruebas de usabilidad"
+    - "Jobs to Be Done y Strategyzer (Value Proposition Canvas)"
+    - "Inglés excelente"
+    - "Deseable: analítica de producto (Mixpanel, Clarity, Google Analytics)"
+- url: https://www.getonbrd.com/jobs/qa-engineer-zaelot-remote
+  titulo: QA Analyst
+  empresa: Zaelot
+  anios_experiencia: null
+  requisitos:
+    - "Pruebas de pipelines de datos, integraciones de API y reportes"
+    - "Validación de comportamiento de software, datos y lógica de negocio"
+    - "Diseño de casos de prueba (reintentos, escalamiento, schema drift, calidad de datos)"
+    - "Coordinación de UAT con negocio"
+    - "Pruebas de sistemas con IA (umbrales de aceptación, golden datasets)"
+- url: https://www.getonbrd.com/jobs/ingeniero-a-qa-automatizacion-witi-remote
+  titulo: Ingeniero/a QA (Automatización) (sólo residentes en Chile)
+  empresa: WiTi
+  anios_experiencia: null
+  requisitos:
+    - "Automatización E2E (Playwright, Cypress o similar)"
+    - "Pruebas de API (Postman, Jest, REST)"
+    - "TypeScript/JavaScript"
+    - "Diseño de casos de prueba y estrategia de testing"
+    - "GitHub y pipelines de CI/CD"
+    - "Deseable: AWS y datos"
+- url: https://www.getonbrd.com/jobs/data-engineer-arkho-remote-0384
+  titulo: Data Engineer (sólo residentes en Colombia)
+  empresa: ARKHO
+  anios_experiencia: 3
+  requisitos:
+    - "Ingeniería de Sistemas, Informática, Software o afín"
+    - "Mínimo 3 años en ingeniería de datos"
+    - "SQL"
+    - "Procesos ETL/ELT y pipelines"
+    - "Databricks en Azure"
+    - "Apache Spark y PySpark"
+    - "Delta Lake y Lakeflow Declarative Pipelines"
+    - "Deseable: Git y metodologías ágiles"
+- url: https://www.getonbrd.com/jobs/analytics-engineer-artefact-latam-remote
+  titulo: Analytics Engineer
+  empresa: Artefact LatAm
+  anios_experiencia: 1
+  requisitos:
+    - "Ingeniería Industrial, Matemática, Computación o afín"
+    - "1 a 2 años en proyectos BI"
+    - "Power BI, Tableau o QlikView"
+    - "BI en la nube (Azure, Power BI Service)"
+    - "SQL (SQL Server, MySQL) y modelado de datos; ETL"
+    - "Inglés profesional"
+    - "Deseable: Python o R"
+- url: https://www.getonbrd.com/jobs/ingeniero-cloud-aws-promarketing-remote-274d
+  titulo: Ingeniero Cloud AWS
+  empresa: Promarketing Chile
+  anios_experiencia: 3
+  requisitos:
+    - "Licenciatura en Informática o afín"
+    - "Mínimo 3 años en nube con enfoque en AWS"
+    - "Redes en la nube (VPC, subredes, VPN)"
+    - "Terraform y CloudFormation"
+    - "AWS Lambda con Python"
+    - "EC2, S3, RDS, IAM, CloudWatch, Route 53"
+    - "Monitoreo con CloudWatch y ELK"
+    - "Deseable: certificación AWS (Solutions Architect, SysOps Administrator)"
+    - "Deseable: Kubernetes, Docker, CI/CD"
+- url: https://www.getonbrd.com/jobs/devops-engineer-improving-remote
+  titulo: DevOps Engineer (sólo residentes en Chile, Argentina, Perú o Colombia)
+  empresa: Improving
+  anios_experiencia: 4
+  requisitos:
+    - "Inglés B2/C1 (excluyente)"
+    - "Más de 4 años como DevOps"
+    - "AWS (S3, Lambda, IAM, ECS, EC2, RDS)"
+    - "Kubernetes"
+    - "Terraform"
+    - "Jenkins"
+    - "Bitbucket"
+- url: https://www.getonbrd.com/jobs/wordpress-content-publishing-specialist-junior-front-end-d-josh-brown-consulting-remote
+  titulo: WordPress Content Publishing Specialist / Junior Front-end Developer
+  empresa: Josh Brown Consulting
+  anios_experiencia: null
+  requisitos:
+    - "Experiencia práctica en WordPress (ACF, Elementor, Gutenberg)"
+    - "HTML, CSS y JavaScript a nivel junior"
+    - "Diseño responsivo y optimización de imágenes"
+    - "Deseable: SEO on-page (Yoast, Rank Math)"
+    - "Deseable: Canva o Photoshop"

@@ -14,9 +14,9 @@
   costo_participante: 0
   publico: {edad_min: 18, edad_max: 29, nota: "Mayores de 29 pueden postularse con cupo limitado. Bachillerato terminado; prácticas o servicio social liberados. Preferentemente CDMX o Monterrey y zonas metropolitanas. No requiere experiencia en programación."}
   resultados: "Informe 2024: 74% empleado a 90 días y 90% a seis meses; ingreso promedio de $13,574 mensuales (2.79 veces el previo)."
-  convocatoria: {estado: abierta, nota: "Al 23-nov-2026 la página oficial lista tres grupos: 23 de noviembre de 2026 (nacional, en línea; ya inició), un grupo nuevo que inicia el 7 de diciembre de 2026 (CDMX y Monterrey, en línea) y el de enero (propedéutico del 7 al 18 de diciembre, 1.5 horas diarias; clases de tiempo completo desde el 11 de enero). No publica fecha límite; la selección tarda hasta 10 días, así que quien se registre esta semana aún puede alcanzar el grupo de enero. El 30-nov-2026 la página sigue mostrando el grupo del 7-dic-2026 y el de enero (propedéutico 7 al 18 de diciembre), sin fecha límite."}
+  convocatoria: {estado: abierta, nota: "Al 23-nov-2026 la página oficial lista tres grupos: 23 de noviembre de 2026 (nacional, en línea; ya inició), un grupo nuevo que inicia el 7 de diciembre de 2026 (CDMX y Monterrey, en línea) y el de enero (propedéutico del 7 al 18 de diciembre, 1.5 horas diarias; clases de tiempo completo desde el 11 de enero). No publica fecha límite; la selección tarda hasta 10 días, así que quien se registre esta semana aún puede alcanzar el grupo de enero. El 30-nov-2026 la página sigue mostrando el grupo del 7-dic-2026 y el de enero (propedéutico 7 al 18 de diciembre), sin fecha límite. Al 7-dic-2026 la página muestra dos grupos (CH77 de 8:30 a 16:30 y CH78 de 9:30 a 17:30, CDMX y Monterrey, en línea): propedéutico del 7 al 18 de diciembre y clases de tiempo completo desde el 11 de enero; el registro sigue activo, pero el propedéutico ya empezó hoy."}
   fuente_url: https://mexico.generation.org/programs/java/
-  fecha_verificacion: 2026-11-30
+  fecha_verificacion: 2026-12-07
 
 - id: prep-generation-aws-restart
   nombre: "AWS re/Start con especialización en IA Foundational"
@@ -25,11 +25,11 @@
   modalidad: en_linea
   duracion: "15 semanas síncronas, lunes a viernes de 9:30 a 17:30, más 12 semanas de empleabilidad"
   costo_participante: 0
-  publico: {edad_min: 22, edad_max: 29, nota: "Licenciatura o ingeniería terminada o trunca. Al 30-nov-2026 la página pide residir en Monterrey, Nuevo León, y su zona metropolitana (antes listaba también CDMX y Estado de México)."}
+  publico: {edad_min: 22, edad_max: 29, nota: "Licenciatura o ingeniería terminada o trunca. Al 30-nov-2026 la página pide residir en Monterrey, Nuevo León, y su zona metropolitana; al 7-dic-2026 vuelve a aceptar CDMX, Monterrey y sus zonas metropolitanas."}
   prepara_para: [cert-aws-clf-c02, cert-aws-aif-c01]
-  convocatoria: {estado: por_confirmar, nota: "Al 23-nov-2026 la página muestra 'Inicia 07 de Diciembre' y 'AWS04 - 11 ENERO (Online)', ambos sin año, en una página publicada en diciembre de 2025: no se puede afirmar que sean fechas de 2026-2027. Pide inglés B1-B2 y no haber participado antes en Generation. No indica si incluye voucher de examen. Sin cambios en fechas al 30-nov-2026; la página ahora restringe la residencia a Monterrey y su zona metropolitana."}
+  convocatoria: {estado: por_confirmar, nota: "Al 23-nov-2026 la página muestra 'Inicia 07 de Diciembre' y 'AWS04 - 11 ENERO (Online)', ambos sin año, en una página publicada en diciembre de 2025: no se puede afirmar que sean fechas de 2026-2027. Pide inglés B1-B2 y no haber participado antes en Generation. No indica si incluye voucher de examen. Sin cambios en fechas al 30-nov-2026; la página ahora restringe la residencia a Monterrey y su zona metropolitana. Al 7-dic-2026 sigue igual ('Inicia 07 de Diciembre' y 'AWS04 - 11 ENERO', sin año) y la residencia vuelve a incluir CDMX."}
   fuente_url: https://mexico.generation.org/programs/aws-cloud/
-  fecha_verificacion: 2026-11-30
+  fecha_verificacion: 2026-12-07
 
 - id: prep-generation-helpdesk
   nombre: "Especialista en Soporte de TI (HelpDesk)"
