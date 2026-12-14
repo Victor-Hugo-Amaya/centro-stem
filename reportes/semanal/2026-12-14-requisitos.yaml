@@ -1,0 +1,138 @@
+# Lectura de requisitos de la muestra semanal (docs/prompts/loop-semanal.md, paso 6).
+# Fecha de lectura: 2026-12-14. De las 20 vacantes de la muestra, 14 son de Computrabajo y no se
+# abrieron (su robots.txt prohíbe la lectura automática; se respetó). De las 6 restantes se leyó
+# Boosmap (Get on Board); Clara Product Designer ya se había leído antes y Customer Happiness, AI
+# Customer Success, Cobre Operaciones y Nubank AML no son roles STEM técnicos.
+# Para llegar a 10 se leyeron 9 vacantes más del mismo escáner, con prioridad en las familias de
+# esta semana (datos e IA, ciberseguridad, software y nube). Todas con Firecrawl (la nube bloquea
+# getonbrd.com y greenhouse.io). Varias sólo aceptan residentes de otros países; se indica en el título.
+# anios_experiencia: null cuando la vacante no indica años (no se infiere).
+- url: https://www.getonbrd.com/jobs/desarrollador-a-full-stack-boosmap-ciudad-de-mexico
+  titulo: Desarrollador/a Full-Stack (CDMX, híbrido)
+  empresa: Boosmap
+  anios_experiencia: null
+  requisitos:
+    - "Bases sólidas en Node.js, Go, Docker, React y TypeScript (demostrables con proyectos propios, práctica o formación)"
+    - "SQL básico (bases de datos relacionales)"
+    - "Git"
+    - "Leer código ajeno y comunicación clara"
+    - "Deseable: herramientas de IA para programar"
+    - "Deseable: testing y CI/CD"
+    - "Deseable: AWS o GCP básico"
+    - "Deseable: inglés"
+- url: https://www.getonbrd.com/jobs/full-stack-engineer-cloud-ai-boosmap-ciudad-de-mexico-santiago
+  titulo: Full-Stack Engineer – Cloud & AI (CDMX o Santiago, híbrido)
+  empresa: Boosmap
+  anios_experiencia: 3
+  requisitos:
+    - "Al menos 3 años en desarrollo de software"
+    - "Full stack con Go, React y TypeScript"
+    - "Microservicios, APIs REST y bases de datos relacionales"
+    - "Arquitectura hexagonal, SOLID y patrones de diseño"
+    - "Desarrollo asistido por IA con Claude Code; AI-SDLC y Spec-Driven Development"
+    - "Plataformas cloud, contenedores y CI/CD"
+    - "Deseable: Google Cloud, Kubernetes, Terraform, Pub/Sub, Redis"
+    - "Deseable: LLMs, LangChain/LangGraph, MCP, RAG; Vertex AI, Azure OpenAI o Amazon Bedrock"
+    - "Deseable: PostgreSQL, BigQuery, ETL/ELT; OpenTelemetry, Grafana, Prometheus"
+- url: https://www.getonbrd.com/jobs/analista-de-respuesta-a-incidentes-n1-soc-witi-remote
+  titulo: Analista de Respuesta a Incidentes N1 (SOC) (remoto; sólo residentes de Sudamérica y Centroamérica, no México)
+  empresa: WiTi
+  anios_experiencia: null
+  requisitos:
+    - "Experiencia en NOC, SOC o mesa de ayuda"
+    - "Práctica propia reciente en ciberseguridad (laboratorios, CTF, TryHackMe, LetsDefend o cursos)"
+    - "Redes y sistemas operativos Windows, Linux y Mac"
+    - "Nociones de SIEM, EDR y lectura de logs"
+    - "Carrera técnica o universitaria afín, terminada o en curso"
+    - "Guardias pasivas rotativas"
+    - "Deseable: Security+, CySA+, BTL1 o curso afín"
+    - "Deseable: nube (ideal AWS) y MITRE ATT&CK"
+- url: https://www.getonbrd.com/jobs/data-scientist-artefact-latam-remote
+  titulo: Data Scientist (remoto; acepta México)
+  empresa: Artefact LatAm
+  anios_experiencia: null
+  requisitos:
+    - "Conocimientos demostrables en analítica avanzada (estudios o experiencia)"
+    - "Python, SQL y Git"
+    - "Bases de datos relacionales"
+    - "ETL, machine learning, feature engineering y reducción de dimensiones"
+    - "Estadística y analítica avanzada"
+    - "Deseable: Power BI o Tableau"
+    - "Deseable: Azure, AWS o GCP"
+    - "Deseable: bases de datos no relacionales (MongoDB) y optimización"
+- url: https://job-boards.greenhouse.io/clara/jobs/5324133007
+  titulo: AI Engineer (Ingeniero/a de IA) (CDMX, híbrido)
+  empresa: Clara
+  anios_experiencia: 3
+  requisitos:
+    - "3 o más años construyendo productos, herramientas, automatizaciones o flujos (cualquier título)"
+    - "Herramientas o agentes de IA en producción con impacto medible"
+    - "Inglés como idioma de trabajo"
+    - "Uso diario de herramientas de IA para programar (Claude Code, Cursor o similares)"
+    - "Git (ramas, commits, pull requests, code review)"
+    - "MCP, frameworks de agentes y pipelines multiagente en producción"
+    - "Evaluaciones y observabilidad de agentes"
+    - "APIs, webhooks, SQL y tareas programadas en entorno regulado"
+    - "Deseable: migrar flujos de n8n, Make o Zapier a código"
+- url: https://www.getonbrd.com/jobs/desarrollador-a-bi-power-bi-agilesoft-spa-remote
+  titulo: Desarrollador/a BI (Power BI) (remoto; sólo residentes en República Dominicana)
+  empresa: Agilesoft SpA (para Yoursoft)
+  anios_experiencia: 4
+  requisitos:
+    - "4 a 5 años en desarrollo de software o BI"
+    - "Reportes de gestión en Power BI (DAX, Power Query, Power BI Service)"
+    - "Java (o C++) y JavaScript"
+    - "SQL sólido, idealmente Oracle"
+    - "Scrum, Git y Jira o Azure DevOps"
+    - "IA aplicada al desarrollo o al análisis de datos"
+    - "Cloud (Azure, AWS u OCI)"
+    - "Nociones de Docker y Kubernetes"
+- url: https://www.getonbrd.com/jobs/qa-automation-engineer-gda-bc-tecnologia-remote
+  titulo: QA Automation Engineer (GDA) (remoto; sólo residentes en Chile)
+  empresa: BC Tecnología
+  anios_experiencia: 3
+  requisitos:
+    - "Título en ingeniería o carrera afín"
+    - "3 años en testing de software"
+    - "Automatización de pruebas"
+    - "SQL básico o intermedio"
+    - "APIs con Postman"
+    - "Jenkins y Git"
+    - "Scrum"
+    - "Pruebas en ambientes Dev, QA y Prod; lectura de logs y validación de datos"
+- url: https://www.getonbrd.com/jobs/data-engineer-gcp-bigquery-dsac-chile-remote
+  titulo: Data Engineer (GCP/BigQuery) (senior; remoto, sólo residentes en Chile)
+  empresa: DSAC Chile
+  anios_experiencia: 4
+  requisitos:
+    - "Ingeniería informática, industrial, computación o afín"
+    - "4 o más años como Data Engineer; 3 o más con GCP y BigQuery"
+    - "Pipelines productivos con Airflow / Cloud Composer"
+    - "Grandes volúmenes de datos"
+    - "Git y CI/CD"
+    - "Python y SQL avanzado"
+    - "Deseable: certificación Google Cloud Professional Data Engineer"
+- url: https://www.getonbrd.com/jobs/ingeniero-a-de-ciberseguridad-aws-security-hub-fortinet-zt-bc-tecnologia-remote
+  titulo: Ingeniero/a de Ciberseguridad AWS Security Hub – Fortinet ZTNA (remoto; sólo residentes en Chile)
+  empresa: BC Tecnología
+  anios_experiencia: null
+  requisitos:
+    - "Ingeniería informática, ciberseguridad, redes o afín"
+    - "Experiencia administrando AWS Security Hub y/o Fortinet FortiZTNA"
+    - "Monitoreo, análisis de alertas y gestión de incidentes"
+    - "Inglés técnico"
+    - "Deseable: operación SOC y playbooks"
+    - "Deseable: gestión de vulnerabilidades y riesgos"
+- url: https://www.getonbrd.com/jobs/analista-ingeniero-a-de-pruebas-qa-agilesoft-spa-remote
+  titulo: Analista / Ingeniero/a de Pruebas QA (remoto; sólo residentes en República Dominicana)
+  empresa: Agilesoft SpA (para Yoursoft Dominicana)
+  anios_experiencia: 3
+  requisitos:
+    - "3 o más años en QA de software"
+    - "Pruebas funcionales, de integración, regresión, APIs y UAT"
+    - "Postman y SoapUI"
+    - "Jira con Xray o equivalente"
+    - "Microservicios y APIs REST"
+    - "OpenShift a nivel usuario"
+    - "Deseable: Karate, Selenium o JMeter"
+    - "Deseable: certificación ISTQB"
