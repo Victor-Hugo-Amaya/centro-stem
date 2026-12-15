@@ -119,18 +119,20 @@ Meses aproximados según ediciones anteriores; se confirman en cada revisión me
 
 | Emisor y reporte | Periodicidad | Mes habitual | Próxima edición esperada |
 |---|---|---|---|
-| WEF · *Future of Jobs Report* | Bianual | Enero | Enero 2027 |
+| WEF · *Future of Jobs Report* | Bianual | Enero (la edición 2027 salió el 3-dic-2026) | Finales de 2028 o enero de 2029. Registrada en §16 |
 | LinkedIn · *Jobs on the Rise* y *Economic Graph* | Anual, con análisis intermedios | Enero | Enero 2027 |
 | OIT · *World Employment and Social Outlook: Trends* | Anual, con actualizaciones | Enero | Enero 2027 |
-| ManpowerGroup · Encuesta de Expectativas de Empleo (México) | Trimestral | Segunda semana de marzo, junio, septiembre y diciembre (la de septiembre salió el 8-sep-2026) | 1T 2027: diciembre 2026 |
-| INEGI · ENOE trimestral | Trimestral | Febrero, mayo, agosto y noviembre | 3T 2026: 25-nov-2026 (calendario INEGI 2026) |
-| INEGI · Indicadores de Ocupación y Empleo (ENOE mensual) | Mensual | Cuarta semana de cada mes | Octubre: 26-nov-2026; noviembre: 24-dic-2026 |
+| OIT · *Panorama Laboral de América Latina y el Caribe* | Anual | Diciembre | **9-dic-2026** (anunciado por la OIT el 2-dic-2026); entra en la revisión de enero |
+| ManpowerGroup · Encuesta de Expectativas de Empleo (México) | Trimestral | Segunda semana de marzo, junio, septiembre y diciembre (la de septiembre salió el 8-sep-2026) | 1T 2027: segunda semana de diciembre de 2026 (no publicada al 2-dic) |
+| INEGI · ENOE trimestral | Trimestral | Febrero, mayo, agosto y noviembre | 4T 2026: 25-feb-2027 (anunciado en el boletín del 3T) |
+| INEGI · Indicadores de Ocupación y Empleo (ENOE mensual) | Mensual | Cuarta semana de cada mes | Noviembre: 24-dic-2026 (el de octubre salió el 26-nov; no se registró porque el trimestral lo cubre) |
 | OIT · *Global Employment Trends for Youth* | Bianual | Agosto | 2028 |
 | Coursera · *Job Skills Report* | Anual | Diciembre a marzo (el comunicado de México de 2026 salió el 31-mar) | Primer trimestre 2027 |
 | Coursera y Udemy · *Global Skills Report* | Anual | Junio en 2025; finales de septiembre en 2026 | Septiembre 2027 (por confirmar). El PDF exige formulario: pedir a Victor la descarga. |
-| OCDE · *Employment Outlook* | Anual | Julio (2026: 7-jul) | Julio 2027 |
+| OCDE · *Employment Outlook* | Anual | Julio (2026: 7-jul; nota de México registrada en §15) | Julio 2027 |
 | IMCO · *Compara Carreras* | Anual | Agosto en 2026 (noviembre en 2025) | Agosto a noviembre 2027 |
 | ManpowerGroup · Escasez de Talento | Anual | Primer semestre | 2027 |
+| IMCO · Comunicados sobre reportes internacionales (WEF y otros) | Con cada reporte | Variable (el del WEF 2027 salió el 2-dic-2026) | Revisar con cada reporte mayor |
 | PwC · *Global AI Jobs Barometer* (análisis por país) | Anual | Junio | 2027 |
 
 ### Bitácora de actualizaciones
@@ -141,6 +143,8 @@ Meses aproximados según ediciones anteriores; se confirman en cada revisión me
 | 2026-10-24 | IMCO Compara Carreras (fichas por carrera de la plataforma) | Ingreso, desempleo, informalidad y porcentaje de mujeres de 14 carreras en `data/carreras.yaml`. Las fichas no coinciden exactamente con las gráficas del PDF; se usa la ficha. Pendiente: Coursera *Global Skills Report 2026*, ya publicado. |
 | 2026-11-02 | IMCO Compara Carreras 2026; INEGI IOE septiembre 2026; ManpowerGroup 4T 2026 y TI 3T 2026; OIT jóvenes 2026; Coursera Job Skills 2026 y Global Skills 2026 (sólo titulares); PwC AI Jobs Barometer 2026 México | Secciones 8 a 13. Se confirma que las fichas de Compara Carreras del catálogo ya son la edición 2026. Nuevas señales en `data/familias.yaml` sin cambio de puntajes. Pendiente: nota de país de la OCDE 2026 (PDF no accesible). Revisión: [reportes/mensual/2026-11.md](../reportes/mensual/2026-11.md). |
 | 2026-11-12 | Coursera *Global Skills Report 2026* (PDF completo) | México 88 de 98 en el índice de sinergia IA-humano (grupo rezagado); detalle en §12. Se agregan cinco certificaciones asociadas de AWS al catálogo por decisión de Victor. |
+| 2026-12-02 | INEGI ENOE 3T 2026; OCDE *Employment Outlook 2026*, nota de México | Secciones 14 y 15. Sin reportes mayores nuevos: no cambian puntajes. Se confirma con cinco semanas la discrepancia entre reportes y vacantes de entrada (Soporte de TI y Ciberseguridad); se propone a Victor separar demanda y facilidad de entrada. Se corrige el mapa de tecnologías del reporte semanal. Anunciado: OIT *Panorama Laboral 2026* el 9-dic. Revisión: [reportes/mensual/2026-12.md](../reportes/mensual/2026-12.md). |
+| 2026-12-04 | WEF *Future of Jobs Report 2027* (3-dic-2026) e IMCO *El futuro del empleo 2027* (2-dic-2026), entregado por Victor | Sección 16. Investigación profunda: Manufactura avanzada sube a muy alta y Salud a alta; se reescriben señales y advertencias de Datos e IA, Software y nube, Soporte de TI y UX; se retira la propuesta de agregar ISTQB. Revisión: [reportes/mensual/2026-12.md](../reportes/mensual/2026-12.md) §8. |
 
 ## 8. IMCO · *Compara Carreras 2026* (documento, 26-ago-2026)
 
@@ -251,7 +255,89 @@ Fuente: [PDF de PwC](https://www.pwc.com/gx/en/issues/artificial-intelligence/jo
 - Sector con más vacantes: energía, servicios públicos y recursos (23.3%); manufactura 13.2%; salud 2.8%. Tecnología, medios y telecomunicaciones concentra la mayor proporción de vacantes de IA.
 - **Lectura crítica:** 1.7% indica que la IA todavía es un requisito minoritario en las vacantes, aunque crece rápido. Coincide con la lectura de requisitos de los reportes semanales: la IA se pide como uso diario de herramientas, no como certificación.
 
+## 14. INEGI · ENOE, tercer trimestre de 2026 (boletín del 25-nov-2026)
+
+Fuente: [enoe2026_11.pdf](https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/enoe/enoe2026_11.pdf). Serie trimestral; a diferencia de la mensual (§9), trae entidades federativas y 39 ciudades. Próxima publicación: 25-feb-2027.
+
+| Indicador | 3T 2025 | 3T 2026 | Página |
+|---|---|---|---|
+| Población económicamente activa | 61.3 millones (59.5%) | 62.0 millones (59.0%) | 1, 3 |
+| Población ocupada | 59.5 millones | 60.2 millones (+629 mil) | 1, 3 |
+| Tasa de desocupación | 2.9% | 2.9% | 2-3 |
+| Tasa de subocupación | 7.2% | 6.9% | 1 |
+| Tasa de informalidad laboral (TIL1) | 55.4% (33.0 millones) | 55.0% (33.1 millones) | 1, 7-8 |
+| Ocupación en el sector informal (TOSI1) | 29.5% | 30.3% (+644 mil) | 8 |
+| Tasa de condiciones críticas de ocupación | 37.4% | 38.0% | 1 |
+
+- Desocupados de 15 a 24 años: **32.8% de la población desocupada** en el 3T 2026, 1.2 puntos menos que un año antes (pág. 11). Serie: 30.5% en el mensual de septiembre (§9); la diferencia es de periodo (trimestre frente a mes), no contradicción.
+- Ingresos: 45.2% de las personas ocupadas gana hasta un salario mínimo y 32.5% entre uno y dos (págs. 4-5).
+- Sectores: el empleo crece en servicios diversos (+337 mil), construcción (+166 mil) y servicios profesionales, financieros y corporativos (+150 mil); la manufactura casi no cambia (+21 mil, 16.0% de la ocupación); el sector primario cae 271 mil (págs. 4, 6).
+- Informalidad por entidad: más baja en Coahuila (34.8%), Nuevo León (35.0%), Chihuahua (35.9%) y Baja California (36.0%); más alta en Oaxaca (80.6%), Guerrero (79.1%) y Chiapas (77.4%) (págs. 12-13).
+- **Lectura crítica:** la desocupación baja (2.9%) no indica un mercado sano para jóvenes: un tercio de los desocupados tiene 15 a 24 años y más de la mitad de quienes trabajan lo hace en la informalidad. Que la ocupación informal crezca más rápido en el sector informal (+644 mil) que el total (+120 mil) significa que una parte del empleo nuevo es de baja calidad. Para el proyecto, refuerza dos mensajes: estudiar y certificarse sirve sobre todo para entrar al empleo formal (24% de informalidad entre profesionistas, §8), y la ubicación importa: los estados manufactureros del norte tienen la informalidad más baja, lo que coincide con la demanda de Manufactura avanzada en las vacantes de entrada.
+
+## 15. OCDE · *Employment Outlook 2026*, nota de país de México (7-jul-2026)
+
+Fuente: [nota de país en español](https://www.oecd.org/es/publications/perspectivas-del-empleo-de-la-ocde-2026_310e70a0-es/mexico_c4bf4b21-es.html) (en noviembre no fue accesible; se leyó el 2-dic-2026). Se cita la sección de la nota.
+
+- Desocupación de 2.7% en mayo de 2026, la segunda más baja de la OCDE después de Japón; participación laboral de 65.1% en el 1T 2026 (65.4% un año antes), por debajo del promedio de la OCDE; mujeres 51.3%, hombres 80.6%. La informalidad "sigue representando más de la mitad del empleo total" (sección 1).
+- Productividad laboral: +1.96% entre 2023 y 2024 frente a +0.62% en la OCDE (sección 1).
+- Salarios reales del 1T 2026: 15.1% arriba del 1T 2021 (OCDE: 1.2%); +3.9% anual. Salario mínimo real: +68.0% desde enero de 2021; el mínimo equivale a 73.7% del salario mediano en 2024, el mayor aumento del índice de Kaitz en la OCDE (sección 1).
+- Cláusulas de no competencia: aunque son inconstitucionales en México, entre 23% y 39% de los trabajadores del sector privado estarían sujetos a una, según los empleadores (OCDE: 20% a 30%) (sección 2).
+- Contratos temporales: el indicador de restricción subió de 1.6 en 2019 a 2.9 en 2025, el tercero más alto de la OCDE, por la prohibición de la subcontratación de 2023 (sección 3).
+- **Conflicto aparente con INEGI:** la OCDE reporta 2.7% de desocupación (mayo, desestacionalizada) e INEGI 2.9% (3T, cifra original). Son periodos y ajustes distintos; no hay contradicción.
+- **Lectura crítica:** la nota no trae datos por edad ni por ocupación, así que no cambia el componente de demanda. Su aporte útil para orientación: el salario mínimo se acerca al mediano (73.7%), por lo que la ventaja salarial de un empleo de entrada sin calificación se reduce; la diferencia la marcan la formalidad y las habilidades, no el salario de entrada. El dato de no competencia sirve como advertencia práctica para quien firma su primer contrato.
+
+## 16. WEF · *Future of Jobs Report 2027* (3-dic-2026) e IMCO · *El futuro del empleo 2027* (comunicado, 2-dic-2026)
+
+Fuentes: [WEF, reporte completo](https://www.weforum.org/publications/the-future-of-jobs-report-2027) (PDF en `knowledge/WEF_Future_of_Jobs_Report_2027.pdf`; se cita la página impresa) y [comunicado del IMCO](https://imco.org.mx/futuro-del-empleo-2027/) (PDF de 5 páginas en `knowledge/El-Futuro-del-Empleo-2027-IMCO.pdf`, entregado por Victor). El IMCO es el socio del WEF en México: su comunicado resume la encuesta del WEF y le agrega datos de Compara Carreras y propuestas. **Es un reporte mayor: activa la investigación profunda** (§7). Horizonte 2027-2032; la edición 2025 (§1) cubría 2025-2030, así que las series comparan expectativas de encuestas distintas, no mediciones del mismo periodo.
+
+**Global**
+
+- 217 millones de empleos creados y 128 millones desplazados hacia 2032; crecimiento neto de 89 millones (6% del empleo actual). La IA es el factor que más crea y más desplaza (WEF págs. 6-7; IMCO pág. 1).
+- 40% de las habilidades centrales cambiará hacia 2032. De cada 100 trabajadores, 64 necesitarán capacitación y 14 probablemente no la recibirán (WEF pág. 7).
+- 44% de los roles más parecidos a un rol en declive también declinan: cambiar a un puesto "vecino" no garantiza estabilidad (WEF pág. 7).
+- **Mayor crecimiento porcentual 2027-2032 (Figura 2.1, pág. 23):** especialistas en gestión de seguridad (+44%), especialistas en automatización de procesos (+43%), especialistas en IA y aprendizaje automático (+38%), especialistas en IoT (+35%), especialistas en almacenamiento de datos (+35%), analistas de seguridad de la información (+34%), matemáticos, actuarios y estadísticos (+33%), enfermería (+33%), ingenieros full stack (+32%), especialistas en big data (+31%), técnicos de transmisión (+29%), especialistas en vehículos autónomos y eléctricos, ingenieros en energía solar, analistas y científicos de datos (+25%) e ingenieros ambientales (texto, pág. 22).
+- **Mayor caída (Figura 2.1, pág. 23):** carteros (−30%), capturistas de datos (−26%), almacenistas (−25%), **desarrolladores web (−22%)**, asistentes administrativos (−22%), auxiliares de contabilidad y nómina, cajeros bancarios, secretarias legales, **probadores de software (−16%)**, atención al cliente, cajeros (−16%) y telemarketing (−14%).
+- Figura 2.2 (pág. 24, todos los roles ordenados de mayor a menor crecimiento neto; valores leídos de la gráfica, aproximados a ±2 puntos): ingenieros de robótica (≈+25%), energías renovables, fintech, datos, DevOps (≈+19%), inteligencia de negocios, ingenieros industriales (≈+18%) y gerentes de proyecto (≈+14%) siguen claramente en crecimiento. **Técnicos de operaciones y soporte de TIC (≈+7%), desarrolladores de software y aplicaciones (≈+7%) y diseñadores UI/UX (≈+3%) siguen en terreno positivo, pero lejos de la lista de mayor crecimiento** donde estaban desarrolladores y UI/UX en 2025. En los tres la gráfica muestra mucha creación y mucho desplazamiento a la vez: el rol se transforma más de lo que crece. Técnicos de dibujo e ingeniería ≈+6%; trabajadores de ensamble y fábrica ≈+3%.
+- Nuevas tareas por la IA (IMCO pág. 3): convertir análisis de IA en decisiones (30%), dirigir agentes de IA (28%), verificar resultados de IA (19%), productos personalizados (19%), construir y entrenar IA (17%).
+- Mayores ganancias absolutas: agricultura, construcción y enfermería; más de 1 de cada 4 de los empleos nuevos de los 15 roles de mayor ganancia absoluta está en salud, cuidados y educación (IMCO pág. 3).
+
+**Perfil México (WEF págs. 175-176; IMCO págs. 1-5)**
+
+- Roles clave por crecimiento neto, México frente a global: especialistas en IA y ML **+29%** (+38%); analistas y científicos de datos **+22%** (+25%); gerentes de ventas y cuentas +11% (+14%); gerentes generales y de operaciones +9% (+3%); auxiliares de contabilidad y nómina **−17%** (−21%); asistentes administrativos **−26%** (−22%).
+- 42% de las habilidades centrales cambiará hacia 2032 (global 40%); 20% de los roles cambiará estructuralmente (global 23%).
+- Tendencias con mayor impacto: IA generativa y agéntica (68% de los empleadores; global 60%) y ciberseguridad y confianza digital (42%). Efecto neto sobre el empleo en México: infraestructura digital +95, nube +92, IA +91, ciberseguridad +90, automatización y robótica +88, nuevas energías +100, semiconductores +100; aranceles −85, tensiones geopolíticas −84 y bajo crecimiento −79.
+- Habilidades de uso creciente: aplicación de IA, automatización y datos; alfabetización en IA; pensamiento analítico y sistémico; agilidad; pensamiento creativo. México supera al promedio global en aplicación de IA (92 contra 80) y pensamiento analítico (75 contra 59) (IMCO pág. 3).
+- De cada 100 trabajadores en México: 34 no necesitarán capacitación, 31 se capacitarán en su puesto, 22 se capacitarán y serán reubicados y **13 probablemente no la recibirán** (global 36/31/19/14).
+- 78% de los empleadores califica las restricciones de capital humano como importantes o muy importantes (global 71%); 7 de cada 10 ven la escasez de talento como barrera alta (IMCO pág. 4). 44% espera que su plantilla crezca (global 49%).
+- 48% de los empleadores en México capacitará a su personal en IA (global 44%) (IMCO pág. 5).
+- Demografía: la población de 65 años o más pasará de 10% (2025) a 18% (2050) (IMCO pág. 2).
+- Ingreso mensual por carrera (Compara Carreras, IMCO pág. 4): Matemáticas $29,887; Electrónica y automatización $25,953; Ciencias computacionales $24,983; Desarrollo de software $24,927; Informática $23,590; Enfermería $19,970; promedio de licenciatura $22,509, de bachillerato $12,940. **Coinciden con `data/carreras.yaml`** (edición 2026), así que no hay que actualizar ingresos. Sólo 14% de los estudiantes de licenciatura cursa estas carreras.
+- Propuestas del IMCO (pág. 5): habilidades de IA en los planes de estudio, programas formales de actualización y reconversión, y vincular la oferta educativa con los empleos que crecen.
+
+**Series contra la edición 2025 (§1)**
+
+| Indicador | WEF 2025 (2025-2030) | WEF 2027 (2027-2032) | Lectura |
+|---|---|---|---|
+| Creación / desplazamiento / neto global | 170 / 92 / 78 millones | 217 / 128 / 89 millones | Más rotación; el neto crece menos que la rotación |
+| Cambio de habilidades, global | 39% (57% en 2020, 44% en 2023) | 40% | Se estabiliza |
+| Cambio de habilidades, México | No se registró | 42% | Arriba del promedio global |
+| Capacitación de cada 100, global | 59 la necesitan; 11 sin acceso | 64; 14 sin acceso | Brecha creciente |
+| Capacitación de cada 100, México | 35 / 31 / 23 / 11 | 34 / 31 / 22 / 13 | Más personas quedan fuera |
+| Analistas y científicos de datos, México | +47% | +22% | Baja a menos de la mitad; sigue siendo el 2.º rol de mayor crecimiento en México |
+| Especialistas en IA y ML, México | +46% | +29% | Baja; sigue en primer lugar en México |
+| Auxiliares contables, México | −20% | −17% | Se mantiene la caída |
+| Asistentes administrativos, México | −25% | −26% | Se mantiene la caída |
+| Desarrolladores de software (global) | Lista de mayor crecimiento | ≈+7%; web −22%, pruebas −16% | **Pierde impulso**; lo genérico cae |
+| Diseñadores UI/UX (global) | Lista de mayor crecimiento | ≈+3% | **Pierde impulso** |
+| Automatización de procesos (global) | No estaba en la lista | +43% (2.º lugar) | Nuevo |
+| Enfermería (global) | No estaba en la lista | +33% | Nuevo |
+
+- **Conflicto aparente:** el IMCO (pág. 1) dice "60% a nivel global y 68% en México" para la IA; el perfil del WEF da 68% para México (pág. 175). Coinciden. Las cifras de crecimiento de datos e IA en México bajan a la mitad respecto a 2025, pero el cambio de horizonte y de muestra impide afirmar que la demanda real cayó: lo que cayó es la expectativa de los empleadores encuestados.
+- **Lectura crítica:** el mensaje del reporte no es "estudia tecnología", sino "la tecnología también se automatiza". Crecen los roles que protegen, integran o automatizan sistemas (seguridad, automatización de procesos, datos, full stack, IoT) y caen los que producen piezas repetibles (páginas web, pruebas manuales, captura). Para el proyecto tiene tres consecuencias: (1) la alfabetización en IA deja de ser un extra y pasa a ser habilidad central en México; (2) la puerta de entrada por QA manual o desarrollo web pierde valor como destino, aunque sirva como puente; (3) automatización industrial y enfermería ganan evidencia. Una limitación: es una encuesta de expectativas a grandes empleadores, no un conteo de vacantes; el loop semanal debe confirmar o contradecir estas tendencias.
+
 ### Pendientes de esta revisión
 
-- OCDE · *Employment Outlook 2026* (7-jul-2026, tema: disparidades geográficas de empleo e ingreso): la nota de país de México está en un PDF que no fue accesible desde la nube.
-- WEF y LinkedIn: sin ediciones nuevas desde el 24-oct-2026; la próxima edición del *Future of Jobs* se espera en enero de 2027.
+- OIT · *Panorama Laboral 2026 de América Latina y el Caribe*: se publica el 9-dic-2026; entra en la revisión de enero de 2027 con datos por país, edad y sexo.
+- ManpowerGroup · Expectativas de Empleo 1T 2027: se espera en la segunda semana de diciembre de 2026.
+- WEF *Future of Jobs 2027*: publicado el 3-dic-2026 y registrado en §16. LinkedIn: sin edición nueva; se espera en enero de 2027.

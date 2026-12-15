@@ -235,8 +235,15 @@ def recomendar(lectura, busqueda, niveles):
     explicitas = certificaciones_mencionadas({"title": texto}, busqueda)
     nivel_pedido = 2 if (lectura.get("anios_experiencia") or 0) >= 1 else 1
     sugeridas, tecnologias, faltantes = set(), [], []
+    titulo = normalizar(lectura.get("titulo", ""))
     for clave, tec in busqueda["tecnologias"].items():
         if not any(contiene(texto, p) for p in tec["patrones"]):
+            continue
+        # Filtros por puesto (revisión mensual 2026-12): evitan recomendar, por ejemplo,
+        # PL-300 a un QA porque la vacante menciona SQL, o Six Sigma a un tester por "calidad".
+        if tec.get("requiere_titulo") and not any(contiene(titulo, p) for p in tec["requiere_titulo"]):
+            continue
+        if any(contiene(titulo, p) for p in tec.get("excluir_titulo", [])):
             continue
         tecnologias.append(clave)
         certs = sorted(tec["certificaciones"], key=lambda c: niveles[c])

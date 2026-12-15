@@ -64,3 +64,26 @@
   fuente_url: https://www.pwc.com/gx/en/issues/artificial-intelligence/job-barometer/aijb-2026-mexico.pdf
   fecha_verificacion: 2026-11-02
   nota: "Empresa privada; analiza vacantes publicadas (no encuestas). Útil como señal de demanda de habilidades de IA."
+- clave: inegi-enoe-3t2026
+  titulo: "INEGI · ENOE, tercer trimestre de 2026 (25-nov-2026)"
+  fuente_url: https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/enoe/enoe2026_11.pdf
+  fecha_verificacion: 2026-12-02
+- clave: ocde-eo-2026-mx
+  titulo: "OCDE · Employment Outlook 2026, nota de país de México (7-jul-2026)"
+  fuente_url: https://www.oecd.org/es/publications/perspectivas-del-empleo-de-la-ocde-2026_310e70a0-es/mexico_c4bf4b21-es.html
+  fecha_verificacion: 2026-12-02
+- clave: observado-semanal-2026-11
+  titulo: "Centro STEM · Vacantes escaneadas y requisitos leídos, noviembre de 2026 (reportes semanales)"
+  fuente_url: https://github.com/Victor-Hugo-Amaya/centro-stem/blob/main/reportes/mensual/2026-12.md
+  fecha_verificacion: 2026-12-02
+  nota: "Demanda observada propia, no reporte institucional. 432 vacantes únicas (61% de Computrabajo) y 50 lecturas de requisitos sesgadas a empresas de tecnología. Indicio, no evidencia de mercado."
+- clave: wef-foj-2027
+  titulo: "WEF · The Future of Jobs Report 2027 (3-dic-2026)"
+  fuente_url: https://www.weforum.org/publications/the-future-of-jobs-report-2027
+  fecha_verificacion: 2026-12-04
+  nota: "Horizonte 2027-2032; la edición 2025 (wef-foj-2025) cubría 2025-2030. Perfil México en págs. 175-176; roles de mayor crecimiento y caída en Figuras 2.1 y 2.2 (págs. 23-24). PDF en knowledge/."
+- clave: imco-foj-2027
+  titulo: "IMCO · El futuro del empleo 2027 (comunicado, 2-dic-2026)"
+  fuente_url: https://imco.org.mx/futuro-del-empleo-2027/
+  fecha_verificacion: 2026-12-04
+  nota: "Resumen en español del WEF 2027 con datos de México y de Compara Carreras; 5 páginas. PDF entregado por Victor, en knowledge/."
