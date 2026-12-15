@@ -11,6 +11,24 @@
 
 - id: fam-datos-ia
   nombre: "Datos e inteligencia artificial"
+  descripcion: "Convertir datos en decisiones y construir, entrenar o supervisar sistemas de inteligencia artificial. Incluye desde el análisis y la visualización hasta el aprendizaje automático y la operación de agentes de IA."
+  subareas:
+    - nombre: "Análisis de datos e inteligencia de negocios"
+      que_hace: "Limpiar, cruzar y visualizar datos para responder preguntas del negocio"
+      roles_entrada: ["analista de datos jr.", "analista BI"]
+      herramientas: ["Excel", "SQL", "Power BI o Looker Studio"]
+    - nombre: "Ingeniería de datos"
+      que_hace: "Diseñar y mantener los flujos y almacenes donde viven los datos"
+      roles_entrada: ["ingeniero de datos jr."]
+      herramientas: ["Python", "SQL", "nube (AWS, Azure o GCP)"]
+    - nombre: "Ciencia de datos y aprendizaje automático"
+      que_hace: "Construir modelos que predicen o clasifican"
+      roles_entrada: ["científico de datos jr."]
+      herramientas: ["Python", "estadística", "scikit-learn"]
+    - nombre: "IA aplicada y agentes"
+      que_hace: "Integrar modelos de IA en procesos, dirigir agentes y verificar sus resultados (tareas nuevas que describe el WEF 2027)"
+      roles_entrada: ["especialista en IA aplicada", "analista de automatización con IA"]
+      herramientas: ["APIs de modelos de lenguaje", "evaluación de resultados", "ética de la IA"]
   nivel_demanda: muy_alta
   puntaje_demanda: 90
   roles_ejemplo: ["analista de datos", "científico de datos", "especialista en IA y aprendizaje automático", "ingeniero de datos"]
@@ -36,6 +54,24 @@
 
 - id: fam-ciberseguridad
   nombre: "Ciberseguridad"
+  descripcion: "Proteger sistemas, redes y datos: prevenir, detectar y responder a ataques, y gestionar el riesgo y el cumplimiento."
+  subareas:
+    - nombre: "Operación de seguridad (SOC)"
+      que_hace: "Vigilar alertas, investigar incidentes y escalar"
+      roles_entrada: ["analista SOC nivel 1"]
+      herramientas: ["SIEM", "redes", "Linux"]
+    - nombre: "Gestión de riesgo y cumplimiento"
+      que_hace: "Aplicar normas (ISO 27001, NIST) y políticas"
+      roles_entrada: ["analista GRC jr."]
+      herramientas: ["ISO 27001", "auditoría"]
+    - nombre: "Seguridad en la nube y aplicaciones"
+      que_hace: "Configurar de forma segura servicios en la nube y código"
+      roles_entrada: ["ingeniero de seguridad en la nube"]
+      herramientas: ["AWS, Azure o GCP", "DevSecOps"]
+    - nombre: "Ciberseguridad industrial (OT)"
+      que_hace: "Proteger PLC, SCADA y redes de planta; une esta familia con Manufactura avanzada"
+      roles_entrada: ["especialista en seguridad OT"]
+      herramientas: ["IEC 62443", "redes industriales"]
   nivel_demanda: muy_alta
   puntaje_demanda: 90
   roles_ejemplo: ["analista de seguridad de la información", "analista SOC", "especialista en gestión de seguridad"]
@@ -60,6 +96,36 @@
 
 - id: fam-manufactura-avanzada
   nombre: "Manufactura avanzada, automatización y mecatrónica"
+  descripcion: "Industria 4.0: integrar automatización, robótica, IA, internet de las cosas (IoT) y fabricación aditiva para que una planta sea más eficiente, flexible y capaz de personalizar, conectando datos y operación en tiempo real. En México se concentra en el sector exportador (automotriz, electrónica, aeroespacial y dispositivos médicos) del norte y el Bajío."
+  subareas:
+    - nombre: "Automatización y control"
+      que_hace: "Programar y mantener PLC, HMI y SCADA que controlan líneas de producción"
+      roles_entrada: ["técnico en automatización", "técnico PLC", "ingeniero de controles jr."]
+      herramientas: ["PLC (Siemens TIA Portal, Rockwell Studio 5000)", "electricidad industrial", "neumática"]
+    - nombre: "Robótica industrial y colaborativa"
+      que_hace: "Integrar, programar y dar mantenimiento a robots y celdas robotizadas"
+      roles_entrada: ["técnico en robótica", "integrador de robots jr."]
+      herramientas: ["FANUC, ABB o KUKA", "seguridad de máquinas"]
+    - nombre: "IoT industrial y conectividad"
+      que_hace: "Conectar máquinas y sensores para medir la operación en tiempo real"
+      roles_entrada: ["técnico en instrumentación", "especialista IIoT jr."]
+      herramientas: ["sensores", "OPC UA y MQTT", "redes industriales"]
+    - nombre: "Datos e IA en planta"
+      que_hace: "Usar los datos de producción para mantenimiento predictivo, visión artificial y control de calidad"
+      roles_entrada: ["analista de datos de manufactura", "ingeniero de procesos con datos"]
+      herramientas: ["Python", "visión artificial", "SPC"]
+    - nombre: "Fabricación aditiva (impresión 3D)"
+      que_hace: "Diseñar y producir piezas, prototipos y herramentales por impresión 3D"
+      roles_entrada: ["técnico en manufactura aditiva", "diseñador CAD"]
+      herramientas: ["CAD (SOLIDWORKS, Fusion)", "materiales", "post-procesado"]
+    - nombre: "Gemelos digitales e integración de sistemas (MES)"
+      que_hace: "Simular la planta y unir el piso de producción con los sistemas de la empresa (IT-OT)"
+      roles_entrada: ["ingeniero de manufactura digital jr."]
+      herramientas: ["MES", "simulación", "ERP"]
+    - nombre: "Calidad y mejora continua"
+      que_hace: "Medir, controlar y mejorar procesos; base de casi todos los puestos de entrada"
+      roles_entrada: ["ingeniero de calidad jr.", "inspector de calidad"]
+      herramientas: ["Lean", "Six Sigma", "metrología", "normas IATF 16949 e ISO 9001"]
   nivel_demanda: muy_alta
   puntaje_demanda: 90
   roles_ejemplo: ["técnico en automatización", "ingeniero mecatrónico", "técnico de mantenimiento industrial", "ingeniero de calidad", "especialista en IoT industrial"]
@@ -68,6 +134,8 @@
       fuente: wef-foj-2027
     - dato: "Automatización física, robótica y sensores: efecto neto de +88 sobre el empleo en México; Electrónica y automatización es la 2.ª carrera mejor pagada del comunicado ($25,953)"
       fuente: imco-foj-2027
+    - dato: "Contrapeso: la instalación de robots industriales en México cayó 7% en 2025, a menos de 5,200 unidades, tercer año de baja (en Estados Unidos subió 12%). La automotriz concentró 63% de las instalaciones en 2024. La demanda de talento sigue la inversión del sector exportador, que hoy está frenada"
+      fuente: ifr-wr-2026
     - dato: "Serie: en 2025, 82% de las empresas en México acelerará la automatización y 63% usará más robótica"
       fuente: wef-foj-2025
     - dato: "México perderá alrededor de 300 mil técnicos hacia 2050 si se mantiene la tendencia"
@@ -76,12 +144,30 @@
       fuente: imco-cc-plataforma
     - dato: "Automotriz es el sector con mayor expectativa neta de contratación en México para 4T 2026 (53%; nacional 41%)"
       fuente: manpower-meos-4t2026
-  advertencia: "Sube a muy alta en la revisión del 4-dic-2026 por el WEF 2027 más la escasez de técnicos documentada por el IMCO. Riesgo: aranceles y barreras comerciales tienen efecto neto de −85 en México; la demanda depende del sector exportador (automotriz) y se concentra en estados del norte y el Bajío."
+  advertencia: "Muy alta desde el 4-dic-2026 (WEF 2027 más escasez de técnicos documentada por el IMCO); Victor confirmó el nivel el 15-dic-2026. Riesgos: aranceles y barreras comerciales tienen efecto neto de −85 en México y la instalación de robots lleva tres años a la baja (IFR), así que la demanda depende del sector exportador y se concentra en el norte y el Bajío. La categoría del WEF 'automatización de procesos' incluye automatización de software. Para entrar, PLC y electricidad industrial pesan más que cualquier certificado; Siemens SMSCP no tiene escuelas socias en México."
   fuente_url: https://www.weforum.org/publications/the-future-of-jobs-report-2027
-  fecha_verificacion: 2026-12-04
+  fecha_verificacion: 2026-12-15
 
 - id: fam-software-nube
   nombre: "Desarrollo de software y nube"
+  descripcion: "Construir e integrar aplicaciones y la infraestructura en la nube donde corren. Lo que crece es integrar sistemas completos, no producir páginas sueltas."
+  subareas:
+    - nombre: "Desarrollo full stack"
+      que_hace: "Construir una aplicación completa: interfaz, lógica y base de datos"
+      roles_entrada: ["desarrollador full stack jr."]
+      herramientas: ["JavaScript o TypeScript", "un framework web", "SQL", "Git"]
+    - nombre: "Nube y DevOps"
+      que_hace: "Automatizar despliegues y operar la infraestructura"
+      roles_entrada: ["ingeniero DevOps jr.", "ingeniero de nube jr."]
+      herramientas: ["Linux", "Docker", "AWS, Azure o GCP", "CI/CD"]
+    - nombre: "Fintech y sistemas transaccionales"
+      que_hace: "Software para pagos, crédito y banca digital"
+      roles_entrada: ["desarrollador backend fintech"]
+      herramientas: ["Java o Python", "APIs", "seguridad"]
+    - nombre: "Automatización de pruebas (como puente)"
+      que_hace: "Pruebas automatizadas; puerta de entrada, no destino: el WEF 2027 proyecta −16% para probadores"
+      roles_entrada: ["QA automation jr."]
+      herramientas: ["Cypress o Playwright", "Selenium"]
   nivel_demanda: alta
   puntaje_demanda: 75
   roles_ejemplo: ["ingeniero full stack", "ingeniero DevOps", "ingeniero de nube", "ingeniero de datos", "ingeniero FinTech"]
@@ -104,6 +190,24 @@
 
 - id: fam-energia-ambiente
   nombre: "Energía y gestión ambiental"
+  descripcion: "Generar, instalar y gestionar energía limpia y cumplir normas ambientales en empresas y proyectos."
+  subareas:
+    - nombre: "Energía solar y almacenamiento"
+      que_hace: "Diseñar, instalar y mantener sistemas fotovoltaicos"
+      roles_entrada: ["instalador fotovoltaico", "técnico solar"]
+      herramientas: ["electricidad", "NOM-001-SEDE", "diseño FV"]
+    - nombre: "Eficiencia energética"
+      que_hace: "Medir y reducir el consumo de energía en edificios y plantas"
+      roles_entrada: ["auditor energético jr."]
+      herramientas: ["ISO 50001", "medición"]
+    - nombre: "Gestión ambiental y sustentabilidad"
+      que_hace: "Cumplir normas ambientales y reportar emisiones"
+      roles_entrada: ["becario de gestión ambiental", "analista ESG jr."]
+      herramientas: ["ISO 14001", "huella de carbono"]
+    - nombre: "Redes eléctricas y movilidad eléctrica"
+      que_hace: "Infraestructura de transmisión, carga y vehículos eléctricos"
+      roles_entrada: ["técnico electricista", "técnico en electromovilidad"]
+      herramientas: ["electricidad de media tensión", "seguridad eléctrica"]
   nivel_demanda: alta
   puntaje_demanda: 75
   roles_ejemplo: ["ingeniero en energías renovables", "ingeniero ambiental", "técnico electricista", "instalador fotovoltaico"]
@@ -124,6 +228,24 @@
 
 - id: fam-salud-biotecnologia
   nombre: "Salud y biotecnología"
+  descripcion: "Atención a la salud y tecnología aplicada a ella. La demanda la empuja el envejecimiento de la población; el mayor volumen está en enfermería y cuidados."
+  subareas:
+    - nombre: "Enfermería y cuidados"
+      que_hace: "Atención directa a pacientes y personas mayores"
+      roles_entrada: ["enfermería general", "técnico en enfermería"]
+      herramientas: ["cédula profesional", "atención geriátrica"]
+    - nombre: "Diagnóstico y laboratorio"
+      que_hace: "Pruebas clínicas e imagenología"
+      roles_entrada: ["técnico de laboratorio clínico", "técnico radiólogo"]
+      herramientas: ["normas de laboratorio", "equipo de diagnóstico"]
+    - nombre: "Tecnología en salud"
+      que_hace: "Mantener equipo médico y sistemas de información clínica"
+      roles_entrada: ["técnico biomédico", "analista de sistemas de salud"]
+      herramientas: ["electrónica médica", "expediente clínico electrónico"]
+    - nombre: "Biotecnología y dispositivos médicos"
+      que_hace: "Producción regulada de fármacos y dispositivos"
+      roles_entrada: ["técnico de producción regulada", "analista de calidad farmacéutica"]
+      herramientas: ["Buenas Prácticas de Fabricación", "COFEPRIS"]
   nivel_demanda: alta
   puntaje_demanda: 75
   roles_ejemplo: ["enfermería", "médico general", "técnico en diagnóstico", "técnico de laboratorio"]
@@ -142,6 +264,20 @@
 
 - id: fam-soporte-ti-redes
   nombre: "Soporte de TI y redes"
+  descripcion: "Mantener funcionando computadoras, redes y servicios de una organización. Es la puerta de entrada más común al sector tecnológico."
+  subareas:
+    - nombre: "Mesa de ayuda"
+      que_hace: "Resolver problemas de usuarios y equipos"
+      roles_entrada: ["becario de sistemas", "técnico de soporte"]
+      herramientas: ["Windows", "Microsoft 365", "atención al usuario"]
+    - nombre: "Redes"
+      que_hace: "Instalar y configurar redes cableadas e inalámbricas"
+      roles_entrada: ["técnico de redes"]
+      herramientas: ["TCP/IP", "switches y routers"]
+    - nombre: "Administración de sistemas"
+      que_hace: "Operar servidores, cuentas y respaldos"
+      roles_entrada: ["administrador de sistemas jr."]
+      herramientas: ["Linux", "Active Directory", "virtualización"]
   nivel_demanda: media
   puntaje_demanda: 55
   roles_ejemplo: ["especialista en soporte (HelpDesk)", "técnico de redes", "administrador de sistemas jr."]
@@ -160,6 +296,20 @@
 
 - id: fam-gestion-proyectos
   nombre: "Gestión de proyectos técnicos"
+  descripcion: "Coordinar alcance, tiempo, costo y equipo de proyectos técnicos. Funciona mejor sobre una base técnica previa."
+  subareas:
+    - nombre: "Coordinación de proyectos"
+      que_hace: "Planear y dar seguimiento a entregables"
+      roles_entrada: ["coordinador de proyectos jr."]
+      herramientas: ["cronogramas", "gestión de riesgos"]
+    - nombre: "Oficina de proyectos (PMO)"
+      que_hace: "Medir el portafolio de proyectos y reportar"
+      roles_entrada: ["analista PMO"]
+      herramientas: ["Excel o Power BI", "indicadores"]
+    - nombre: "Métodos ágiles"
+      que_hace: "Facilitar equipos que trabajan por iteraciones"
+      roles_entrada: ["scrum master jr."]
+      herramientas: ["Scrum", "Kanban"]
   nivel_demanda: media
   puntaje_demanda: 55
   roles_ejemplo: ["coordinador de proyectos", "analista PMO", "scrum master jr."]
@@ -176,6 +326,20 @@
 
 - id: fam-ux-diseno
   nombre: "Diseño de experiencia de usuario (UX/UI)"
+  descripcion: "Diseñar cómo una persona usa un producto digital: investigar necesidades, prototipar y probar. Señal débil en el WEF 2027: conviene combinarla con datos o desarrollo."
+  subareas:
+    - nombre: "Investigación de usuarios"
+      que_hace: "Entrevistar, observar y medir para decidir qué diseñar"
+      roles_entrada: ["investigador UX jr."]
+      herramientas: ["entrevistas", "pruebas de usabilidad"]
+    - nombre: "Diseño de interfaces"
+      que_hace: "Prototipar pantallas y sistemas de diseño"
+      roles_entrada: ["diseñador UI jr."]
+      herramientas: ["Figma", "accesibilidad"]
+    - nombre: "Diseño con datos o front-end"
+      que_hace: "Combinación recomendada: medir el uso o construir lo que se diseña"
+      roles_entrada: ["diseñador UX con analítica", "desarrollador front-end"]
+      herramientas: ["analítica web", "HTML, CSS y JavaScript"]
   nivel_demanda: media
   puntaje_demanda: 55
   roles_ejemplo: ["diseñador UX/UI", "investigador UX"]
@@ -192,6 +356,20 @@
 
 - id: fam-administracion-contabilidad
   nombre: "Administración, contabilidad y apoyo de oficina"
+  descripcion: "Gestión administrativa, contable y de oficina. El empleo existe hoy, pero las tareas rutinarias se automatizan; conviene complementar con datos o tecnología."
+  subareas:
+    - nombre: "Contabilidad e impuestos"
+      que_hace: "Registro contable, nómina y obligaciones fiscales"
+      roles_entrada: ["auxiliar contable"]
+      herramientas: ["CFDI", "software contable"]
+    - nombre: "Análisis financiero con datos"
+      que_hace: "Ruta de complemento: pasar de registrar a analizar"
+      roles_entrada: ["analista financiero jr."]
+      herramientas: ["Excel avanzado", "Power BI"]
+    - nombre: "Auditoría de sistemas y control interno"
+      que_hace: "Revisar procesos y controles apoyados en sistemas"
+      roles_entrada: ["auditor de sistemas jr."]
+      herramientas: ["control interno", "ERP"]
   nivel_demanda: descenso
   puntaje_demanda: 30
   roles_ejemplo: ["auxiliar contable", "asistente administrativo", "capturista"]

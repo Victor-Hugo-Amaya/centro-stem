@@ -247,8 +247,10 @@ def recomendar(lectura, busqueda, niveles):
             continue
         tecnologias.append(clave)
         certs = sorted(tec["certificaciones"], key=lambda c: niveles[c])
-        # Con experiencia, la de mayor nivel disponible; sin ella, la de entrada.
-        sugeridas.add(certs[-1] if nivel_pedido >= 2 else certs[0])
+        # Con experiencia, la de mayor nivel disponible; sin ella, la de entrada. Una tecnología
+        # puede no tener certificación en el catálogo (sólo `falta_en_catalogo`).
+        if certs:
+            sugeridas.add(certs[-1] if nivel_pedido >= 2 else certs[0])
         falta = tec.get("falta_en_catalogo")
         if falta and falta["nivel"] == nivel_pedido and all(niveles[c] != nivel_pedido for c in certs):
             faltantes.append(falta["nombre"])

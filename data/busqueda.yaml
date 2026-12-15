@@ -67,6 +67,11 @@ certificaciones:
   cert-asq-cssgb: ["green belt", "cssgb"]
   cert-nabcep-pv-associate: ["nabcep"]
   cert-pmi-capm: ["capm"]
+  cert-google-cloud-ace: ["associate cloud engineer"]
+  cert-python-pcep: ["pcep"]
+  cert-ef-set: ["ef set", "efset"]
+  cert-google-ai-essentials: ["google ai essentials", "fundamentos de la ia de google"]
+  cert-elements-of-ai: ["elements of ai"]
 
 # Términos que clasifican un resultado por tipo. El primero que coincide gana. `senior` queda fuera
 # de la muestra de lectura: el público del proyecto busca su primer empleo o un cambio de carrera.
@@ -98,8 +103,7 @@ tecnologias:
     falta_en_catalogo: {nombre: "Microsoft AZ-104 Azure Administrator Associate", nivel: 2}
   gcp:
     patrones: ["gcp", "google cloud", "bigquery"]
-    certificaciones: [cert-google-cloud-digital-leader]
-    falta_en_catalogo: {nombre: "Google Cloud Associate Cloud Engineer", nivel: 2}
+    certificaciones: [cert-google-cloud-digital-leader, cert-google-cloud-ace]
   analisis_datos:
     patrones: ["power bi", "tableau", "sql", "analisis de datos", "data analysis", "excel avanzado"]
     # SQL y "análisis de datos" aparecen también en vacantes de desarrollo, QA, DevOps y validación
@@ -132,3 +136,14 @@ tecnologias:
   energia_solar:
     patrones: ["fotovoltaico", "paneles solares", "energia solar", "photovoltaic"]
     certificaciones: [cert-nabcep-pv-associate]
+  automatizacion_industrial:
+    # Industria 4.0 (revisión del 15-dic-2026). No hay certificación de PLC con examen en México
+    # verificada todavía (Siemens SMSCP no tiene escuelas socias en el país); se cuenta la demanda.
+    patrones: ["plc", "scada", "hmi", "tia portal", "studio 5000", "automatizacion industrial", "robotica", "robot industrial", "iiot", "manufactura aditiva", "impresion 3d"]
+    certificaciones: []
+    falta_en_catalogo: {nombre: "Certificación de PLC o robótica con examen en México (por investigar)", nivel: 1}
+  ingles:
+    # Credencial transversal aprobada el 15-dic-2026: se sugiere en cualquier familia.
+    patrones: ["ingles", "english"]
+    certificaciones: [cert-ef-set]
+
