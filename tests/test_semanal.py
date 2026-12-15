@@ -187,3 +187,23 @@ class GoogleJobs(unittest.TestCase):
         self.assertEqual(v["fuente"], "Google for Jobs (OCC Mundial)")
         self.assertTrue(semanal.ubicacion_valida(v, BUSQUEDA))
         self.assertIn("cert-cisco-ccna", semanal.certificaciones_mencionadas(v, BUSQUEDA))
+
+    def test_agrega_a_la_salida_del_escaner(self):
+        # El escáner escribe un objeto con "vacantes", no una lista (falla del 15-dic-2026).
+        contenido = {"generado": "x", "fuentes": [], "vacantes": [{"title": "A", "url": "https://a"}]}
+        job = {"title": "Becario de Sistemas", "company_name": "ACME", "location": "CDMX",
+               "apply_options": [{"link": "https://occ.com.mx/1"}]}
+        respuestas = iter([{"jobs_results": [job, job]}, RuntimeError("cuota")])
+
+        def buscar(q, clave):
+            r = next(respuestas)
+            if isinstance(r, Exception):
+                raise r
+            return r
+
+        nuevas, fallidas = google_jobs.agregar(contenido, [("f", "q1"), ("f", "q2")], buscar, "k")
+        self.assertEqual((nuevas, fallidas), (1, 1))
+        self.assertEqual(len(contenido["vacantes"]), 2)
+        self.assertEqual(contenido["fuentes"][-1]["proveedor"], "serpapi")
+        self.assertTrue(contenido["fuentes"][-1]["ok"])
+

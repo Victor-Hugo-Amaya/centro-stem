@@ -50,18 +50,17 @@ def buscar(q, clave):
         return json.load(r)
 
 
-def main():
-    clave = os.environ.get("SERPAPI_KEY")
-    if not clave:
-        print("Sin SERPAPI_KEY: se omite Google for Jobs.", file=sys.stderr)
-        return
-    ruta = sys.argv[1]
-    vacantes = json.loads(open(ruta, encoding="utf-8").read())
+def agregar(contenido, consultas_hechas, buscar_fn, clave):
+    """Agrega a `contenido` (salida del escáner) las vacantes de Google for Jobs.
+
+    El escáner escribe un objeto {"generado", "fuentes", "vacantes"}; también se acepta una lista
+    simple. Devuelve (nuevas, fallidas)."""
+    vacantes = contenido["vacantes"] if isinstance(contenido, dict) else contenido
     vistas = {v.get("url") for v in vacantes}
     nuevas, fallidas = 0, 0
-    for fam, q in consultas(semanal.leer("busqueda.yaml")):
+    for fam, q in consultas_hechas:
         try:
-            datos = buscar(q, clave)
+            datos = buscar_fn(q, clave)
         except Exception as e:  # una consulta caída no debe tumbar el escáner
             fallidas += 1
             print(f"Falló '{q}': {e}", file=sys.stderr)
@@ -72,8 +71,25 @@ def main():
                 vistas.add(v["url"])
                 vacantes.append(v)
                 nuevas += 1
-    open(ruta, "w", encoding="utf-8").write(json.dumps(vacantes, ensure_ascii=False, indent=1))
-    print(f"Google for Jobs: {nuevas} vacantes nuevas; {fallidas} consultas fallidas.", file=sys.stderr)
+    if isinstance(contenido, dict):
+        contenido.setdefault("fuentes", []).append({
+            "nombre": "Google for Jobs (SerpApi)", "proveedor": "serpapi",
+            "ok": fallidas < len(consultas_hechas), "total": nuevas, "consultas": len(consultas_hechas),
+            "fallidas": fallidas})
+    return nuevas, fallidas
+
+
+def main():
+    clave = os.environ.get("SERPAPI_KEY")
+    if not clave:
+        print("Sin SERPAPI_KEY: se omite Google for Jobs.", file=sys.stderr)
+        return
+    ruta = sys.argv[1]
+    contenido = json.loads(open(ruta, encoding="utf-8").read())
+    qs = consultas(semanal.leer("busqueda.yaml"))
+    nuevas, fallidas = agregar(contenido, qs, buscar, clave)
+    open(ruta, "w", encoding="utf-8").write(json.dumps(contenido, ensure_ascii=False, indent=1))
+    print(f"Google for Jobs: {nuevas} vacantes nuevas; {fallidas} de {len(qs)} consultas fallidas.", file=sys.stderr)
 
 
 if __name__ == "__main__":
