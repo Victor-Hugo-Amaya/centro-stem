@@ -1,0 +1,131 @@
+# Lectura de requisitos de la muestra semanal (docs/prompts/loop-semanal.md, paso 6).
+# Fecha de lectura: 2026-11-30. De las 20 vacantes de la muestra, 17 son de Computrabajo y no se
+# abrieron (su robots.txt prohíbe la lectura automática; se respetó). Las 3 de Clara de la muestra
+# (Product Designer, AI-Native New Grad CDMX y SDET) ya se habían leído en semanas anteriores.
+# Se leyeron otras 10 del mismo escáner (Get on Board: Alluxi, Improving, Guinea Mobile, TCIT,
+# BC Tecnología, Signant Health) y tres de Intel Guadalajara en su portal oficial de Workday.
+# Todas se leyeron con Firecrawl: el entorno de la nube bloquea getonbrd.com y myworkdayjobs.com.
+# Improving (Chile, Argentina, Perú y Colombia) y Signant Health (Chile) no aceptan candidatos en
+# México; se registran como dato de mercado regional.
+# anios_experiencia: null cuando la vacante no indica años (no se infiere).
+- url: https://intel.wd1.myworkdayjobs.com/en-US/External/job/Mexico-Guadalajara/Operations-and-AI-Automation-Software-Development-Engineer_JR0289400
+  titulo: Operations and AI Automation Software Development Engineer
+  empresa: Intel
+  anios_experiencia: 1
+  requisitos:
+    - "Licenciatura en Ciencias de la Computación, Ingeniería en Computación, Electrónica o afín"
+    - "1+ año de experiencia práctica en desarrollo de software (vale prácticas, proyectos académicos, cursos o capacitación)"
+    - "C/C++"
+    - "Python y scripting en Bash"
+    - "Herramientas de CI/CD (GitLab, GitHub); uso de GitHub Copilot"
+    - "Conocimientos de IA, desarrollo de agentes y desarrollo de MCP"
+    - "Inglés avanzado"
+    - "Deseable: maestría; automatización de procesos de operación (pedidos, presupuesto, dimensionamiento de producto)"
+- url: https://intel.wd1.myworkdayjobs.com/en-US/External/job/Mexico-Guadalajara/Laboratory-Electrical-Validation-Engineer--Temporary-position-_JR0289310-1
+  titulo: Laboratory Electrical Validation Engineer (temporal, 12 meses)
+  empresa: Intel
+  anios_experiencia: 3
+  requisitos:
+    - "Licenciatura en Ingeniería Eléctrica, Electrónica, Robótica, Mecatrónica, Biomédica o afín"
+    - "3+ años de experiencia práctica en validación eléctrica (vale prácticas, proyectos académicos o cursos)"
+    - "Inglés avanzado"
+    - "Deseable: 9+ meses de experiencia profesional en validación eléctrica"
+    - "Deseable: equipo de prueba (osciloscopio, VNA, analizador lógico, estaciones de prueba)"
+    - "Deseable: automatización de pruebas eléctricas con programación y análisis de datos con JMP o Matlab"
+    - "Deseable: maestría en Ingeniería Eléctrica"
+- url: https://intel.wd1.myworkdayjobs.com/en-US/External/job/Mexico-Guadalajara/Hardware-Design-Engineer--Temporary-position-_JR0288000
+  titulo: Hardware Design Engineer (temporal, 12 meses)
+  empresa: Intel
+  anios_experiencia: 2
+  requisitos:
+    - "Licenciatura en Ingeniería Eléctrica o afín"
+    - "2+ años con herramientas de análisis y diseño de hardware (por ejemplo, suite de Cadence)"
+    - "1+ año en procesos de evaluación técnica y metodologías de prueba"
+    - "Captura de esquemáticos, diseño de PCB y depuración en laboratorio"
+    - "Inglés intermedio a avanzado (lectura técnica)"
+- url: https://www.getonbrd.com/jobs/qa-junior-english-required-alluxi-remote-a02e
+  titulo: QA Engineer – Automatización (Inglés requerido)
+  empresa: Alluxi
+  anios_experiencia: 2
+  requisitos:
+    - "2+ años como QA de aplicaciones web"
+    - "Automatización con Cypress, Playwright o Selenium (JavaScript/TypeScript o Python)"
+    - "Pruebas de API con Postman y SQL básico"
+    - "Casos de prueba, regresión y reporte de defectos (Jira, Azure DevOps o TestRail)"
+    - "Equipos ágiles (Scrum)"
+    - "Inglés conversacional B2 o superior (indispensable)"
+    - "Deseable: CI/CD (GitHub Actions, Azure Pipelines), C#/.NET, Appium, accesibilidad"
+    - "Deseable: certificación ISTQB o cursos de Test Automation University"
+- url: https://www.getonbrd.com/jobs/ingeniero-de-infraestructura-y-seguridad-improving-remote
+  titulo: Ingeniero de Infraestructura y Seguridad
+  empresa: Improving
+  anios_experiencia: 8
+  requisitos:
+    - "8+ años en infraestructura empresarial con responsabilidad en seguridad"
+    - "VMware (vSphere, vCenter, ESXi)"
+    - "Windows Server, Active Directory, Group Policy, DNS"
+    - "Remote Desktop Services, DMZ, segmentación de red, VLAN, firewalls, ACL"
+    - "Hardening, SIEM, EDR, respaldos inmutables y recuperación ante desastres"
+    - "Seguridad de correo (SPF, DKIM, DMARC) y gestión de accesos privilegiados"
+    - "Escaneo y remediación de vulnerabilidades"
+    - "Inglés intermedio-avanzado o avanzado"
+- url: https://www.getonbrd.com/jobs/cloud-engineer-guinea-mobile-sac-cuy-movil-remote
+  titulo: Cloud Engineer
+  empresa: Guinea Mobile SAC (Cuy Móvil)
+  anios_experiencia: null
+  requisitos:
+    - "Google Cloud (Compute Engine, Kubernetes, Cloud Storage, BigQuery)"
+    - "Control de accesos (IAM)"
+    - "Infraestructura como código (Terraform o Google Deployment Manager)"
+    - "CI/CD (Cloud Build, Jenkins o GitLab CI)"
+    - "Optimización de costos"
+    - "Monitoreo y alertas (Cloud Monitoring, Cloud Logging)"
+- url: https://www.getonbrd.com/jobs/functional-tester-ingles-conversacional-tcit-remote
+  titulo: Functional Tester (inglés conversacional)
+  empresa: TCIT
+  anios_experiencia: null
+  requisitos:
+    - "Análisis de requisitos y diseño de escenarios de prueba"
+    - "Redacción y ejecución de casos de prueba"
+    - "Gestión de defectos (reporte, retest y cierre)"
+    - "Pruebas manuales en staging y validación posterior al despliegue"
+    - "Reportes de estado y calidad diarios, semanales y mensuales"
+    - "Inglés conversacional"
+    - "Deseable: QA en entregas semanales y triage de incidencias posteriores al despliegue"
+- url: https://www.getonbrd.com/jobs/desarrollador-a-full-stack-jr-bc-tecnologia-remote
+  titulo: Desarrollador/a Full-Stack Jr
+  empresa: BC Tecnología
+  anios_experiencia: 1
+  requisitos:
+    - "Ingeniería en Sistemas, Tecnologías de la Información o afín"
+    - "1 año de experiencia en desarrollo web"
+    - "C# / .NET"
+    - "Angular (básico o académico)"
+    - "PostgreSQL"
+    - "HTML, CSS, JavaScript/TypeScript"
+    - "APIs REST"
+    - "Git básico"
+    - "Inglés intermedio-avanzado"
+    - "Deseable: Azure u otra nube, Entity Framework, Docker, Jira o Azure DevOps"
+- url: https://www.getonbrd.com/jobs/data-analyst-i-signant-health-remote-947a
+  titulo: Data Analyst I
+  empresa: Signant Health
+  anios_experiencia: 1
+  requisitos:
+    - "1 a 3 años en un entorno orientado a datos"
+    - "SQL"
+    - "Microsoft Office avanzado"
+    - "Técnicas de minería y presentación de datos"
+    - "Redacción para documentar procesos y resultados"
+    - "Deseable: Visual Basic; Buenas Prácticas Clínicas (GCP) y 21 CFR Part 11"
+- url: https://www.getonbrd.com/jobs/qa-automatizador-web-latam-bc-tecnologia-remote
+  titulo: QA Automatizador Web – LATAM
+  empresa: BC Tecnología
+  anios_experiencia: null
+  requisitos:
+    - "Automatización de pruebas funcionales web y pruebas end-to-end"
+    - "Playwright, Cypress, Appium u otro equivalente"
+    - "Lectura de logs, tokens y peticiones HTTP; validación de integraciones"
+    - "Equipos ágiles (Scrum, Kanban)"
+    - "Frontend moderno (Next.js, React, TypeScript) y APIs; backend en Go (no excluyente)"
+    - "Deseable: IA aplicada a pruebas, pruebas de carga con K6, Grafana, pruebas móviles"
