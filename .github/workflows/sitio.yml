@@ -1,0 +1,60 @@
+name: Publicar sitio Ruta STEM
+
+# Paso 4 (docs/08-prototipo-web.md). Construye el sitio estático con scripts/web.py a partir de
+# data/*.yaml y de la última salida del escáner (rama datos-escaner), y lo publica en GitHub Pages.
+# Se ejecuta al aceptar cambios en main, después de cada escáner semanal y a mano.
+# En un PR sólo construye y deja el sitio como artefacto descargable, sin publicarlo.
+
+on:
+  push:
+    branches: [main]
+    paths: ["data/**", "web/**", "scripts/web.py", "scripts/semanal.py", ".github/workflows/sitio.yml"]
+  pull_request:
+    paths: ["data/**", "web/**", "scripts/web.py", "scripts/semanal.py", ".github/workflows/sitio.yml"]
+  workflow_run:
+    workflows: ["Escáner semanal de vacantes"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: sitio-${{ github.event_name == 'pull_request' && github.ref || 'pages' }}
+  cancel-in-progress: false
+
+jobs:
+  construir:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      - name: Traer las vacantes del último escáner
+        run: |
+          if git fetch --depth 1 origin datos-escaner; then
+            git show FETCH_HEAD:escaner/ultimo.json > ultimo.json
+          else
+            echo '{"generado": null, "vacantes": []}' > ultimo.json
+          fi
+      - name: Construir el sitio
+        run: python3 scripts/web.py --vacantes ultimo.json --salida _sitio | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _sitio
+
+  publicar:
+    if: github.event_name != 'pull_request'
+    needs: construir
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.despliegue.outputs.page_url }}
+    steps:
+      - id: despliegue
+        uses: actions/deploy-pages@v4

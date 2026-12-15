@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ruta STEM · Centro STEM</title>
+<meta name="description" content="Orientación vocacional STEM basada en evidencia: carreras, certificaciones, becas, voluntariados y vacantes en México.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<div class="shell">
+  <header class="top">
+    <div class="brand">
+      <h1>Ruta STEM</h1>
+      <span class="sub">Un proyecto de Centro STEM · Carreras, certificaciones, becas y oportunidades según tu perfil</span>
+    </div>
+    <div class="status" id="estado-datos"></div>
+  </header>
+
+  <p class="notice">Prototipo 0.1. No pedimos nombre, correo ni teléfono. Tus respuestas se procesan en tu navegador y no se envían a ningún servidor. Cada recomendación muestra su fuente y su fecha de verificación: confirma costos y fechas en el sitio oficial antes de decidir.</p>
+
+  <div class="layout">
+    <aside class="panel" aria-label="Cuestionario">
+      <form id="cuestionario" novalidate>
+        <fieldset>
+          <legend>1. Sobre ti</legend>
+          <div class="field"><label for="c1">Rango de edad</label><select id="c1" name="rango_edad" required></select></div>
+          <div class="field"><label for="c2">Estado donde vives</label><select id="c2" name="estado" required></select></div>
+          <div class="field"><label for="c3">Nivel de estudios actual</label><select id="c3" name="nivel" required></select></div>
+          <div class="field"><label for="c4">¿Qué buscas principalmente?</label><select id="c4" name="objetivo" required></select></div>
+          <div class="field"><label for="c5">Horas por semana para formarte</label><select id="c5" name="horas_semana"></select></div>
+          <div class="field"><label for="c6">Cuánto puedes invertir en los próximos 6 meses</label><select id="c6" name="presupuesto_6m"></select></div>
+          <div class="field"><label for="ingles">Nivel de inglés</label><select id="ingles" name="ingles"></select></div>
+        </fieldset>
+
+        <fieldset class="sec" id="ruta-a" hidden>
+          <legend>2. Tus intereses</legend>
+          <div class="field"><span class="lbl" id="l-act">¿Qué actividades disfrutas? <span class="hint">(hasta 4)</span></span><div class="chips" role="group" aria-labelledby="l-act" id="actividades" data-max="4"></div></div>
+          <div class="field"><span class="lbl" id="l-pro">¿Qué problemas te gustaría ayudar a resolver? <span class="hint">(hasta 3)</span></span><div class="chips" role="group" aria-labelledby="l-pro" id="problemas" data-max="3"></div></div>
+          <div class="field"><span class="lbl" id="l-ext">¿Te interesan actividades fuera de clase? <span class="hint">(hasta 3)</span></span><div class="chips" role="group" aria-labelledby="l-ext" id="extracurriculares" data-max="3"></div></div>
+        </fieldset>
+
+        <fieldset class="sec" id="ruta-b" hidden>
+          <legend>2. Tu experiencia y tu meta</legend>
+          <div class="field"><label for="b2">Área en la que trabajas o trabajaste</label><select id="b2" name="area_actual"></select></div>
+          <div class="field"><label for="b3">Años de experiencia</label><select id="b3" name="anios_experiencia">
+            <option value="0-1">0 a 1</option><option value="2-4">2 a 4</option><option value="5-9">5 a 9</option><option value="10+">10 o más</option></select></div>
+          <div class="field"><span class="lbl" id="l-rol">¿Qué rol o área quieres alcanzar? <span class="hint">(hasta 2)</span></span><div class="chips" role="group" aria-labelledby="l-rol" id="roles_objetivo" data-max="2"></div></div>
+          <div class="field"><label for="b11">Modalidad de trabajo buscada</label><select id="b11" name="modalidad">
+            <option value="">Indistinta</option><option value="presencial">Presencial</option><option value="hibrido">Híbrida</option><option value="remoto">Remota</option></select></div>
+        </fieldset>
+
+        <fieldset class="sec" id="inventario" hidden>
+          <legend>3. Lo que ya sabes</legend>
+          <p class="hint">Alimenta el semáforo: lo que ya dominas, lo que traes de otro trabajo y lo que te falta.</p>
+          <div class="field"><span class="lbl" id="l-her">Herramientas que usas con soltura</span><div class="chips" role="group" aria-labelledby="l-her" id="herramientas"></div></div>
+          <details class="inv"><summary>Certificaciones que ya tienes</summary><div class="field"><div class="chips" role="group" aria-label="Certificaciones que ya tienes" id="certificaciones_actuales"></div></div></details>
+        </fieldset>
+
+        <div class="sec field">
+          <label class="consent"><input type="checkbox" id="recordar"> Recordar mis respuestas en este navegador (se guardan sólo en este dispositivo; puedes borrarlas cuando quieras).</label>
+          <div class="row"><button class="btn" type="submit">Ver mis resultados</button><span class="saved" id="aviso-guardado" aria-live="polite"></span></div>
+        </div>
+      </form>
+    </aside>
+
+    <main id="resultados" aria-live="polite">
+      <div class="box intro">
+        <h2>Cómo funciona</h2>
+        <ol>
+          <li>Responde el cuestionario. Toma unos cinco minutos.</li>
+          <li>Recibes las familias de ocupaciones STEM que mejor combinan tus intereses con la demanda del mercado en México, con el cálculo a la vista.</li>
+          <li>Para cada familia ves qué estudiar, qué certificación conviene, cómo obtenerla con descuento o gratis, y qué oportunidades y vacantes hay hoy.</li>
+        </ol>
+        <p class="hint">Los datos vienen del catálogo y el directorio de Centro STEM, que se revisan cada semana, y de reportes como el Foro Económico Mundial, IMCO, Coursera y la OIT.</p>
+      </div>
+    </main>
+  </div>
+
+  <footer class="foot">
+    <p>Ruta STEM es un prototipo de Centro STEM con fines de orientación. No sustituye a un orientador vocacional: comenta tus resultados con tu orientador escolar o con un mentor. Las ofertas enlazan siempre a su sitio original; LinkedIn, Indeed y OCC no se copian: se abren con una búsqueda filtrada.</p>
+    <p><a href="#" id="ver-aviso">Aviso de privacidad</a> · <a href="https://github.com/Victor-Hugo-Amaya/centro-stem" rel="noopener">Datos y código</a></p>
+  </footer>
+</div>
+<script src="datos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
