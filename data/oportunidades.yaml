@@ -110,8 +110,8 @@
   nota: "Registro abierto sin fecha de cierre (26-oct-2026). Las credenciales son insignias de IBM, no certificaciones del catálogo."
   fuente_url: https://www.jamexico.org.mx/programasmx/ibm-skillbuild
   fuente_tipo: oficial
-  fecha_verificacion: 2026-11-16
-  revisar_antes: 2026-12-14
+  fecha_verificacion: 2026-12-07
+  revisar_antes: 2027-01-04
 
 - id: opo-ja-discover-data
   nombre: "Discover Data"
@@ -125,8 +125,8 @@
   pendiente: "Confirmar edad, modalidad, fechas y costo (PDF del programa o WhatsApp 55 5211 9444)."
   fuente_url: https://www.jamexico.org.mx/programasmx/discover-data
   fuente_tipo: oficial
-  fecha_verificacion: 2026-11-16
-  revisar_antes: 2026-12-14
+  fecha_verificacion: 2026-12-07
+  revisar_antes: 2027-01-04
 
 - id: opo-ja-p-tech
   nombre: "P-Tech (JA México con IBM)"
@@ -140,8 +140,8 @@
   pendiente: "Confirmar qué escuelas participan y cómo se ingresa (WhatsApp 55 5211 9444)."
   fuente_url: https://www.jamexico.org.mx/programasmx/p-tech
   fuente_tipo: oficial
-  fecha_verificacion: 2026-11-16
-  revisar_antes: 2026-12-14
+  fecha_verificacion: 2026-12-07
+  revisar_antes: 2027-01-04
 
 - id: opo-ms-virtual-training-day-az900
   nombre: "Microsoft Virtual Training Days: 50% de descuento en examen"
@@ -172,8 +172,8 @@
   nota: "El evento corre del 2-nov al 15-dic-2026. El examen con voucher de 100% debe presentarse a más tardar el 31-dic-2026 y el de 50% el 31-ene-2027. El código puede tardar hasta dos semanas en llegar y Microsoft advierte que quedan pocos. Fuentes secundarias (YouTube, Facebook) dicen que el formulario cierra el 10-dic-2026; la página oficial no lo confirma. Recomendable sólo para quien ya está preparado: con el voucher al 100% hay que presentar el examen en diciembre."
   fuente_url: https://community.fabric.microsoft.com/blog/community_blog/data-days--certification-vouchers/5376271
   fuente_tipo: oficial
-  fecha_verificacion: 2026-11-30
-  revisar_antes: 2026-12-07
+  fecha_verificacion: 2026-12-07
+  revisar_antes: 2026-12-14
 
 - id: opo-ms-descuento-estudiantes
   nombre: "Precio académico en exámenes Microsoft"
@@ -324,8 +324,8 @@
   nota: "Postulaciones de la segunda generación del 26-may al 5-jul-2026; capacitación de agosto a diciembre de 2026. La primera generación abrió el 6-nov-2025, así que la tercera podría abrir pronto: vigilar cada semana. Al 30-nov-2026 la página oficial sigue mostrando sólo la segunda generación; no hay tercera convocatoria. Una publicación no oficial en Facebook (grupo de programación) afirma que la tercera generación 'arranca en enero de 2027'; no se confirma en fuente oficial. Algunas rutas tienen cupo limitado (por ejemplo, Network Technician de Cisco, 3,000 lugares)."
   fuente_url: https://www.mexia.gob.mx/
   fuente_tipo: oficial
-  fecha_verificacion: 2026-11-30
-  revisar_antes: 2026-12-07
+  fecha_verificacion: 2026-12-07
+  revisar_antes: 2027-01-04
   pendiente: "La página oficial bloquea la lectura directa desde la nube; se leyó con Firecrawl. Confirmar requisitos de escolaridad y si cada ruta incluye el examen pagado."
 
 - id: opo-aws-think-big-space-qro
@@ -405,5 +405,21 @@
   nota: "Cierra el 10-dic-2026 a las 23:59 (hora del centro de México). Registro en el formulario de ENGIE enlazado desde la página del IFAL. Útil para el perfil de cambio de carrera o profesionistas jóvenes del sector energético; no aplica a estudiantes."
   fuente_url: https://ifal.mx/noticias/convocatoria-mujeres-promesa-en-la-transicion-energetica-2026-impulsando-el-talento-y-liderazgo-femenino-en-el-sector-energetico
   fuente_tipo: oficial
-  fecha_verificacion: 2026-11-30
-  revisar_antes: 2026-12-10
+  fecha_verificacion: 2026-12-07
+  revisar_antes: 2026-12-14
+
+- id: opo-becalos-ai-challenge-2026
+  nombre: "Bécalos AI Challenge 2026-2027 (Bécalos y DEV.F)"
+  tipo: beca
+  organizacion: org-becalos
+  beneficio: "Beca del 100% para un programa práctico de formación en inteligencia artificial de 8 meses, en línea, impartido por DEV.F, con retos reales de empresas, networking y oportunidades de empleo."
+  publico: {edad_min: 18, edad_max: 29, nivel: [universidad], region: "México (en línea)", nota: "Dirigido a estudiantes de nivel superior de 18 a 29 años."}
+  costo_participante: 0
+  estado: abierta
+  familias: [fam-datos-ia]
+  nota: "Al 7-dic-2026 la página de Bécalos marca 'Registro abierto' y el formulario de solicitud se titula 'NOV2026'. La convocatoria en PDF es una imagen que no se pudo leer, por lo que no hay fecha de cierre confirmada. Respaldo de S&P Global Foundation (StepForward) y MIT Solve, según DEV.F. No incluye voucher de certificación oficial según lo publicado."
+  fuente_url: https://empleabilidad.becalos.mx/
+  fuente_tipo: oficial
+  fecha_verificacion: 2026-12-07
+  revisar_antes: 2026-12-14
+  pendiente: "Leer la convocatoria en PDF (imagen) para confirmar fecha de cierre e inicio de clases."
