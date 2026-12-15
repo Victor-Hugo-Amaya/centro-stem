@@ -26,7 +26,7 @@ El orden no es una opinión: cada familia recibe un nivel según reglas explíci
 | Media | 55 | Señales mixtas o indirectas |
 | Descenso | 30 | El WEF proyecta caída neta del rol en México |
 
-Resultado: **Datos e IA** y **Ciberseguridad** (muy alta); **Software y nube**, **Manufactura avanzada** y **Energía y ambiente** (alta); **Soporte de TI**, **Salud**, **Gestión de proyectos** y **UX** (media); **Administración y contabilidad** (descenso).
+Resultado (revisado el 4-dic-2026 con el WEF *Future of Jobs 2027*, docs/04 §16): **Datos e IA**, **Ciberseguridad** y **Manufactura avanzada** (muy alta); **Software y nube**, **Energía y ambiente** y **Salud** (alta); **Soporte de TI**, **Gestión de proyectos** y **UX** (media); **Administración y contabilidad** (descenso). Datos e IA ya no cumple la regla de ≥40% en México (+29% y +22%); se sostiene por el top global más la escasez documentada.
 
 Las certificaciones se ordenan por el puntaje de su familia, luego por nivel de escalera (fundamentos primero) y luego por costo. Las carreras, por el puntaje de su familia y luego por ingreso.
 
