@@ -8,7 +8,7 @@ Proyecto que recopila y centraliza oportunidades STEM y crea comunidad para los 
 | 1 | Diagnóstico de career-ops y cuestionario vocacional de dos rutas | Terminado |
 | 2 | Base de conocimiento: catálogo de carreras y certificaciones; directorio de becas, vouchers y voluntariados (con fuente y fecha de verificación) | Terminado |
 | 3 | Búsqueda de oportunidades como loop semanal de revisión, más revisión mensual de reportes | Terminado (en operación desde el 26-oct-2026) |
-| 4 | Prototipo web | Pendiente |
+| 4 | Prototipo web Ruta STEM (sitio estático en GitHub Pages) | Versión 0.1 en revisión |
 
 ## Documentación del paso 1
 
@@ -39,4 +39,15 @@ python3 scripts/catalogo.py --generar
 ```bash
 python3 scripts/semanal.py                 # agenda de la semana
 python3 -m unittest discover tests         # pruebas
+```
+
+
+## Documentación del paso 4
+
+- [08 · Prototipo web Ruta STEM](docs/08-prototipo-web.md): qué hace, de dónde salen los datos, reglas de privacidad y límites de la versión 0.1.
+- Código del sitio en [`web/`](web); cuestionario configurable en [`data/cuestionario.yaml`](data/cuestionario.yaml); publicación automática con [`sitio.yml`](.github/workflows/sitio.yml).
+
+```bash
+git show origin/datos-escaner:escaner/ultimo.json > /tmp/ultimo.json
+python3 scripts/web.py --vacantes /tmp/ultimo.json   # abre _sitio/index.html en el navegador
 ```

@@ -1,0 +1,203 @@
+# Configuración del cuestionario del prototipo web Ruta STEM (paso 4).
+#
+# Versión corta del instrumento de docs/02-cuestionario-vocacional.md: bloque común C1 a C6,
+# una selección de la ruta A (estudiantes) y de la ruta B (cambio de carrera). Cada opción
+# indica a qué familias (`fam-`) suma ajuste. scripts/web.py valida que todas las referencias
+# existan en el catálogo antes de publicar el sitio.
+#
+# Para cambiar textos u opciones basta con editar este archivo: el sitio se vuelve a publicar
+# solo al aceptar el cambio en main.
+
+version: 1
+
+# Pesos del motor (docs/02 §7). La señal regional aún no se calcula en la versión 0.1; el
+# sitio reparte su peso entre los otros tres componentes y lo dice en pantalla.
+pesos:
+  demanda: 0.35
+  ajuste: 0.30
+  accesibilidad: 0.20
+  senal_regional: 0.15
+
+edades:
+  - {id: "12-14", nombre: "12 a 14 años", min: 12, max: 14}
+  - {id: "15-17", nombre: "15 a 17 años", min: 15, max: 17}
+  - {id: "18-22", nombre: "18 a 22 años", min: 18, max: 22}
+  - {id: "23-29", nombre: "23 a 29 años", min: 23, max: 29}
+  - {id: "30-39", nombre: "30 a 39 años", min: 30, max: 39}
+  - {id: "40+", nombre: "40 años o más", min: 40, max: 99}
+
+estados: [Aguascalientes, Baja California, Baja California Sur, Campeche, Chiapas, Chihuahua,
+  Ciudad de México, Coahuila, Colima, Durango, Estado de México, Guanajuato, Guerrero, Hidalgo,
+  Jalisco, Michoacán, Morelos, Nayarit, Nuevo León, Oaxaca, Puebla, Querétaro, Quintana Roo,
+  San Luis Potosí, Sinaloa, Sonora, Tabasco, Tamaulipas, Tlaxcala, Veracruz, Yucatán, Zacatecas,
+  Fuera de México]
+
+# `etapa` decide qué se recomienda en la ruta de estudiantes (docs/02 §5.5).
+niveles:
+  - {id: secundaria_en_curso, nombre: "Secundaria en curso", etapa: secundaria}
+  - {id: bachillerato_en_curso, nombre: "Bachillerato en curso", etapa: bachillerato}
+  - {id: bachillerato_terminado, nombre: "Bachillerato terminado", etapa: bachillerato}
+  - {id: carrera_tecnica, nombre: "Carrera técnica", etapa: universidad}
+  - {id: superior_en_curso, nombre: "TSU o licenciatura en curso", etapa: universidad}
+  - {id: licenciatura_terminada, nombre: "Licenciatura terminada", etapa: universidad}
+  - {id: posgrado, nombre: "Posgrado", etapa: universidad}
+  - {id: sin_estudios_en_curso, nombre: "Sin estudios formales en curso", etapa: universidad}
+
+objetivos:
+  - {id: elegir_estudios, nombre: "Elegir qué estudiar", ruta: estudiante}
+  - {id: complementar, nombre: "Complementar mis estudios (prácticas, servicio social, certificaciones)", ruta: estudiante}
+  - {id: cambiar, nombre: "Cambiar de carrera o de área", ruta: cambio_carrera}
+  - {id: crecer, nombre: "Crecer en mi área actual", ruta: cambio_carrera}
+
+horas:
+  - {id: "<3", nombre: "Menos de 3"}
+  - {id: "3-5", nombre: "3 a 5"}
+  - {id: "6-10", nombre: "6 a 10"}
+  - {id: "11-20", nombre: "11 a 20"}
+  - {id: ">20", nombre: "Más de 20 (puedo estudiar de tiempo completo)"}
+
+# Tope en USD para comparar con el costo de las certificaciones (tipo de cambio de referencia
+# 1 USD ≈ 18 MXN; se muestra como aproximado).
+presupuestos:
+  - {id: nada, nombre: "Nada: sólo opciones gratuitas", max_usd: 0}
+  - {id: hasta_1000, nombre: "Hasta $1,000 MXN", max_usd: 55}
+  - {id: "1000-5000", nombre: "$1,000 a $5,000 MXN", max_usd: 275}
+  - {id: "5000-15000", nombre: "$5,000 a $15,000 MXN", max_usd: 830}
+  - {id: ">15000", nombre: "Más de $15,000 MXN", max_usd: 99999}
+
+ingles:
+  - {id: basico, nombre: "Básico"}
+  - {id: intermedio, nombre: "Intermedio"}
+  - {id: avanzado, nombre: "Avanzado"}
+
+# ---------------------------------------------------------------- Ruta A · estudiantes
+
+actividades:   # A1, hasta 4
+  - {id: construir, nombre: "Construir o reparar cosas", familias: [fam-manufactura-avanzada, fam-energia-ambiente]}
+  - {id: programar, nombre: "Programar o usar computadoras a fondo", familias: [fam-software-nube, fam-ciberseguridad, fam-soporte-ti-redes]}
+  - {id: laboratorio, nombre: "Experimentar en laboratorio", familias: [fam-salud-biotecnologia, fam-energia-ambiente]}
+  - {id: cuidar_salud, nombre: "Cuidar la salud de personas o animales", familias: [fam-salud-biotecnologia]}
+  - {id: datos, nombre: "Analizar datos o resolver acertijos", familias: [fam-datos-ia, fam-ciberseguridad]}
+  - {id: disenar, nombre: "Diseñar o dibujar", familias: [fam-ux-diseno, fam-manufactura-avanzada]}
+  - {id: ambiente, nombre: "Cuidar el medio ambiente", familias: [fam-energia-ambiente]}
+  - {id: organizar, nombre: "Organizar proyectos o equipos", familias: [fam-gestion-proyectos]}
+  - {id: ensenar, nombre: "Enseñar o explicar", familias: [fam-gestion-proyectos, fam-soporte-ti-redes]}
+  - {id: convencer, nombre: "Vender o convencer", familias: [fam-gestion-proyectos, fam-ux-diseno]}
+
+problemas:     # A4, hasta 3
+  - {id: salud, nombre: "Salud", familias: [fam-salud-biotecnologia]}
+  - {id: energia_clima, nombre: "Energía y clima", familias: [fam-energia-ambiente]}
+  - {id: agua_alimentos, nombre: "Agua y alimentos", familias: [fam-salud-biotecnologia, fam-energia-ambiente]}
+  - {id: ciudades, nombre: "Ciudades y movilidad", familias: [fam-datos-ia, fam-manufactura-avanzada]}
+  - {id: seguridad_digital, nombre: "Seguridad digital", familias: [fam-ciberseguridad]}
+  - {id: manufactura_autos, nombre: "Manufactura y autos", familias: [fam-manufactura-avanzada]}
+  - {id: espacio, nombre: "Espacio", familias: [fam-manufactura-avanzada, fam-datos-ia]}
+  - {id: educacion, nombre: "Educación", familias: [fam-software-nube, fam-ux-diseno]}
+  - {id: finanzas, nombre: "Finanzas personales", familias: [fam-datos-ia, fam-administracion-contabilidad]}
+
+# A10: tipos de oportunidad del directorio que se destacan.
+extracurriculares:
+  - {id: voluntariado, nombre: "Voluntariado", tipos: [voluntariado]}
+  - {id: clubes, nombre: "Clubes de ciencia o robótica", tipos: [programa]}
+  - {id: concursos, nombre: "Concursos, retos u olimpiadas", tipos: [reto]}
+  - {id: emprendimiento, nombre: "Emprendimiento", tipos: [reto, programa]}
+  - {id: mentorias, nombre: "Mentorías con profesionistas", tipos: [programa]}
+
+# ---------------------------------------------------------------- Ruta B · cambio de carrera
+
+# B2. `transfiere`: herramientas que la experiencia previa aporta (semáforo naranja).
+# `afines`: familias a las que la experiencia da ventaja cuando la persona responde "no sé".
+areas_previas:
+  - id: administracion
+    nombre: "Administración y oficina"
+    transfiere: [excel, gestion]
+    afines: [fam-datos-ia, fam-gestion-proyectos]
+    consejo: "Cuantifica los procesos que ordenaste o automatizaste: es la base para análisis de datos o gestión de proyectos."
+  - id: ventas
+    nombre: "Ventas y atención al cliente"
+    transfiere: [soporte]
+    afines: [fam-soporte-ti-redes, fam-ux-diseno]
+    consejo: "Presenta tu experiencia como atención de incidentes y comprensión de necesidades del usuario."
+  - id: finanzas
+    nombre: "Finanzas y contabilidad"
+    transfiere: [excel, sql_bi]
+    afines: [fam-datos-ia]
+    consejo: "Tu dominio de cifras y conciliaciones se traduce directamente en análisis de datos e inteligencia de negocios."
+  - id: manufactura
+    nombre: "Manufactura y operación"
+    transfiere: [calidad, plc]
+    afines: [fam-manufactura-avanzada, fam-energia-ambiente]
+    consejo: "Documenta mejoras de calidad o reducción de paros con números: es lo que piden las vacantes de manufactura avanzada."
+  - id: logistica
+    nombre: "Logística"
+    transfiere: [excel, gestion]
+    afines: [fam-datos-ia, fam-gestion-proyectos]
+    consejo: "La planeación de inventarios y rutas es experiencia de análisis y de gestión de proyectos."
+  - id: salud
+    nombre: "Salud"
+    transfiere: [laboratorio]
+    afines: [fam-salud-biotecnologia, fam-datos-ia]
+    consejo: "Tu conocimiento clínico vale en informática de la salud y biotecnología; combínalo con datos."
+  - id: educacion
+    nombre: "Educación"
+    transfiere: [gestion]
+    afines: [fam-ux-diseno, fam-gestion-proyectos]
+    consejo: "Diseñar clases y explicar conceptos complejos es experiencia en diseño de experiencias y comunicación técnica."
+  - id: ti
+    nombre: "Tecnologías de la información"
+    transfiere: [soporte, redes, linux]
+    afines: [fam-ciberseguridad, fam-software-nube, fam-soporte-ti-redes]
+    consejo: "Ya tienes base técnica: prioriza una certificación de nivel asociado que acredite la especialidad."
+  - id: ingenieria
+    nombre: "Ingeniería"
+    transfiere: [cad, gestion, calidad]
+    afines: [fam-manufactura-avanzada, fam-energia-ambiente, fam-gestion-proyectos]
+    consejo: "Destaca proyectos con resultados medibles y las herramientas de diseño que dominas."
+  - id: otro
+    nombre: "Otra área"
+    transfiere: []
+    afines: []
+    consejo: "Identifica tareas de tu trabajo que impliquen datos, procesos o atención a usuarios: son las más transferibles."
+
+roles_objetivo:   # B4, hasta 2
+  - {id: analisis_datos, nombre: "Análisis de datos", familias: [fam-datos-ia]}
+  - {id: ciencia_datos_ia, nombre: "Ciencia de datos o inteligencia artificial", familias: [fam-datos-ia]}
+  - {id: desarrollo, nombre: "Desarrollo de software", familias: [fam-software-nube]}
+  - {id: nube, nombre: "Nube", familias: [fam-software-nube]}
+  - {id: ciberseguridad, nombre: "Ciberseguridad", familias: [fam-ciberseguridad]}
+  - {id: soporte_ti, nombre: "Soporte de TI y redes", familias: [fam-soporte-ti-redes]}
+  - {id: ux_ui, nombre: "Diseño UX/UI", familias: [fam-ux-diseno]}
+  - {id: gestion_proyectos, nombre: "Gestión de proyectos", familias: [fam-gestion-proyectos]}
+  - {id: manufactura, nombre: "Manufactura avanzada y calidad", familias: [fam-manufactura-avanzada]}
+  - {id: energia, nombre: "Energía renovable", familias: [fam-energia-ambiente]}
+  - {id: salud_biotec, nombre: "Salud y biotecnología", familias: [fam-salud-biotecnologia]}
+  - {id: no_se, nombre: "No sé todavía", familias: []}
+
+# Vocabulario de herramientas (A3.4 y B6). `familias`: dónde las piden las vacantes;
+# `tecnologia`: clave de `tecnologias` en data/busqueda.yaml que indica qué certificación cierra
+# la brecha (semáforo rojo). Sin `tecnologia`, el sitio sugiere el curso o la práctica.
+herramientas:
+  - {id: excel, nombre: "Excel", familias: [fam-datos-ia, fam-administracion-contabilidad, fam-gestion-proyectos], tecnologia: analisis_datos}
+  - {id: sql_bi, nombre: "SQL o Power BI", familias: [fam-datos-ia], tecnologia: analisis_datos}
+  - {id: python, nombre: "Python", familias: [fam-datos-ia, fam-software-nube]}
+  - {id: programacion, nombre: "Otro lenguaje de programación (Java, JavaScript, C#)", familias: [fam-software-nube]}
+  - {id: ia, nombre: "Herramientas de IA generativa", familias: [fam-datos-ia], tecnologia: inteligencia_artificial}
+  - {id: nube, nombre: "Nube (AWS, Azure o Google Cloud)", familias: [fam-software-nube], tecnologia: aws}
+  - {id: linux, nombre: "Linux", familias: [fam-software-nube, fam-soporte-ti-redes, fam-ciberseguridad]}
+  - {id: redes, nombre: "Redes TCP/IP", familias: [fam-soporte-ti-redes, fam-ciberseguridad], tecnologia: redes}
+  - {id: seguridad, nombre: "Seguridad de la información", familias: [fam-ciberseguridad], tecnologia: ciberseguridad}
+  - {id: soporte, nombre: "Soporte técnico o mesa de servicio", familias: [fam-soporte-ti-redes]}
+  - {id: gestion, nombre: "Gestión de proyectos o metodologías ágiles", familias: [fam-gestion-proyectos], tecnologia: gestion_proyectos}
+  - {id: cad, nombre: "AutoCAD o SolidWorks", familias: [fam-manufactura-avanzada, fam-energia-ambiente], tecnologia: cad_diseno}
+  - {id: plc, nombre: "PLC o automatización industrial", familias: [fam-manufactura-avanzada], tecnologia: automatizacion_industrial}
+  - {id: calidad, nombre: "Calidad (Lean, Six Sigma, ISO)", familias: [fam-manufactura-avanzada], tecnologia: calidad_manufactura}
+  - {id: solar, nombre: "Instalaciones eléctricas o solares", familias: [fam-energia-ambiente], tecnologia: energia_solar}
+  - {id: laboratorio, nombre: "Técnicas de laboratorio", familias: [fam-salud-biotecnologia]}
+  - {id: figma, nombre: "Figma u otra herramienta de diseño de interfaces", familias: [fam-ux-diseno]}
+
+# Búsqueda delegada: se abre la plataforma con una búsqueda ya filtrada; no se copia nada.
+busqueda_delegada:
+  - {nombre: "LinkedIn", url: "https://www.linkedin.com/jobs/search/?keywords={q}&location={lugar}"}
+  - {nombre: "Indeed México", url: "https://mx.indeed.com/jobs?q={q}&l={lugar}"}
+  - {nombre: "OCC Mundial", url: "https://www.occ.com.mx/empleos/de-{slug}/"}
+  - {nombre: "Computrabajo", url: "https://mx.computrabajo.com/trabajo-de-{slug}"}
