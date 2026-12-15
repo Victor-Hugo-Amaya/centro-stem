@@ -145,6 +145,7 @@ Meses aproximados según ediciones anteriores; se confirman en cada revisión me
 | 2026-11-12 | Coursera *Global Skills Report 2026* (PDF completo) | México 88 de 98 en el índice de sinergia IA-humano (grupo rezagado); detalle en §12. Se agregan cinco certificaciones asociadas de AWS al catálogo por decisión de Victor. |
 | 2026-12-02 | INEGI ENOE 3T 2026; OCDE *Employment Outlook 2026*, nota de México | Secciones 14 y 15. Sin reportes mayores nuevos: no cambian puntajes. Se confirma con cinco semanas la discrepancia entre reportes y vacantes de entrada (Soporte de TI y Ciberseguridad); se propone a Victor separar demanda y facilidad de entrada. Se corrige el mapa de tecnologías del reporte semanal. Anunciado: OIT *Panorama Laboral 2026* el 9-dic. Revisión: [reportes/mensual/2026-12.md](../reportes/mensual/2026-12.md). |
 | 2026-12-04 | WEF *Future of Jobs Report 2027* (3-dic-2026) e IMCO *El futuro del empleo 2027* (2-dic-2026), entregado por Victor | Sección 16. Investigación profunda: Manufactura avanzada sube a muy alta y Salud a alta; se reescriben señales y advertencias de Datos e IA, Software y nube, Soporte de TI y UX; se retira la propuesta de agregar ISTQB. Revisión: [reportes/mensual/2026-12.md](../reportes/mensual/2026-12.md) §8. |
+| 2026-12-15 | IFR *World Robotics 2026* (datos públicos, 24-sep-2026) | Sección 17. Contrapeso a la subida de Manufactura avanzada: la instalación de robots en México cayó por tercer año. Victor confirmó el nivel muy alta y aprobó GCP ACE, PCEP (opcional) y las credenciales transversales de inglés y alfabetización en IA. Las familias ahora tienen descripción y subáreas. |
 
 ## 8. IMCO · *Compara Carreras 2026* (documento, 26-ago-2026)
 
@@ -335,6 +336,16 @@ Fuentes: [WEF, reporte completo](https://www.weforum.org/publications/the-future
 
 - **Conflicto aparente:** el IMCO (pág. 1) dice "60% a nivel global y 68% en México" para la IA; el perfil del WEF da 68% para México (pág. 175). Coinciden. Las cifras de crecimiento de datos e IA en México bajan a la mitad respecto a 2025, pero el cambio de horizonte y de muestra impide afirmar que la demanda real cayó: lo que cayó es la expectativa de los empleadores encuestados.
 - **Lectura crítica:** el mensaje del reporte no es "estudia tecnología", sino "la tecnología también se automatiza". Crecen los roles que protegen, integran o automatizan sistemas (seguridad, automatización de procesos, datos, full stack, IoT) y caen los que producen piezas repetibles (páginas web, pruebas manuales, captura). Para el proyecto tiene tres consecuencias: (1) la alfabetización en IA deja de ser un extra y pasa a ser habilidad central en México; (2) la puerta de entrada por QA manual o desarrollo web pierde valor como destino, aunque sirva como puente; (3) automatización industrial y enfermería ganan evidencia. Una limitación: es una encuesta de expectativas a grandes empleadores, no un conteo de vacantes; el loop semanal debe confirmar o contradecir estas tendencias.
+
+## 17. IFR · *World Robotics 2026*, datos públicos (24-sep-2026)
+
+Fuente: [resumen de datos de la IFR](https://ifr.org/worldrobotics/report-2026). El reporte completo es de pago; se registran sólo los datos públicos. Se buscó como contrapeso a la subida de Manufactura avanzada (§16), porque el WEF mide expectativas y la IFR mide instalaciones reales.
+
+- 603 mil robots industriales instalados en el mundo en 2025 (+11%), récord; 76% en Asia, 12% en Europa y 9% en América.
+- **México: las instalaciones cayeron 7%, a menos de 5,200 unidades; es el tercer año de baja.** Estados Unidos subió 12% (casi 38,500), Canadá 5% y Brasil 38%, este último por inversión automotriz china.
+- La automotriz concentró 63% de las instalaciones en México en 2024 ([comunicado de la IFR de 2025](https://ifr.org/ifr-press-releases/news/global-robot-demand-in-factories-doubles-over-10-years)).
+- **Lectura crítica:** el WEF 2027 dice que los empleadores esperan que la automatización crezca, pero la inversión física en robots en México lleva tres años bajando mientras crece en Estados Unidos (relocalización) y Brasil. Las dos cosas son compatibles: hay escasez de técnicos para mantener y mejorar lo instalado, aunque se instale menos de lo nuevo. Para el usuario, la recomendación cambia de matiz, no de nivel: la entrada más segura es mantenimiento, PLC y calidad en plantas existentes, no "programador de robots" como primer empleo. También confirma que la demanda depende del sector exportador y de los aranceles (efecto neto −85 en el WEF).
+- **Certificaciones de Industria 4.0:** la lista oficial de escuelas socias de Siemens SMSCP (2026) no incluye ninguna en México. No se agregó una certificación de PLC o robótica al catálogo (docs/05 §6).
 
 ### Pendientes de esta revisión
 

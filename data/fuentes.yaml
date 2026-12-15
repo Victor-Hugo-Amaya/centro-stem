@@ -87,3 +87,8 @@
   fuente_url: https://imco.org.mx/futuro-del-empleo-2027/
   fecha_verificacion: 2026-12-04
   nota: "Resumen en español del WEF 2027 con datos de México y de Compara Carreras; 5 páginas. PDF entregado por Victor, en knowledge/."
+- clave: ifr-wr-2026
+  titulo: "IFR · World Robotics 2026, resumen de datos (24-sep-2026)"
+  fuente_url: https://ifr.org/worldrobotics/report-2026
+  fecha_verificacion: 2026-12-15
+  nota: "Instalaciones de robots industriales por país. El reporte completo es de pago; se usan los datos públicos del resumen y del comunicado de 2025 (automotriz = 63% de las instalaciones en México en 2024)."

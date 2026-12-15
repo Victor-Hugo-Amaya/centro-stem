@@ -114,6 +114,24 @@
   fuente_url: https://www.nabcep.org/certifications/nabcep-fees/
   fecha_verificacion: 2026-10-24
 
+- id: org-python-institute
+  nombre: "Python Institute (OpenEDG)"
+  tipo: certificador
+  fuente_url: https://pythoninstitute.org/
+  fecha_verificacion: 2026-12-15
+
+- id: org-ef
+  nombre: "EF Education First (EF SET)"
+  tipo: certificador
+  fuente_url: https://www.efset.org/
+  fecha_verificacion: 2026-12-15
+
+- id: org-elements-of-ai
+  nombre: "Elements of AI (Universidad de Helsinki y MinnaLearn)"
+  tipo: plataforma
+  fuente_url: https://www.elementsofai.com/es/
+  fecha_verificacion: 2026-12-15
+
 - id: org-coursera
   nombre: "Coursera"
   tipo: plataforma

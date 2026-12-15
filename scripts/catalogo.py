@@ -31,6 +31,7 @@ ARCHIVOS = {
     "organizaciones.yaml": (None, ("org-",)),
     "oportunidades.yaml": (None, ("opo-",)),
 }
+TEMAS = {"ingles": "Inglés", "alfabetizacion_ia": "Alfabetización en IA"}
 NIVELES_DEMANDA = {"muy_alta", "alta", "media", "descenso"}
 TIPOS_OPO = {"voucher", "descuento", "beca", "apoyo_economico", "reto", "voluntariado", "practicas", "programa"}
 ESTADOS_OPO = {"abierta", "permanente", "recurrente", "cerrada", "por_confirmar"}
@@ -119,6 +120,14 @@ def validar(registros, fuentes, hoy, estricto):
                 avisos.append(f"{donde}: vigencia sin confirmar")
             if not costo.get("verificado"):
                 avisos.append(f"{donde}: costo sin verificar en fuente oficial")
+            # Transversal (inglés, alfabetización en IA): sin familia propia; el resto necesita una.
+            if r.get("transversal"):
+                if r.get("familias"):
+                    errores.append(f"{donde}: una credencial transversal no lleva 'familias'")
+                if not r.get("tema"):
+                    errores.append(f"{donde}: una credencial transversal necesita 'tema'")
+            elif not r.get("familias"):
+                errores.append(f"{donde}: falta 'familias' (o marcarla 'transversal: true')")
 
         if rid.startswith("opo-"):
             if r.get("tipo") not in TIPOS_OPO:
@@ -159,6 +168,8 @@ def fmt_costo(c):
     costo = c.get("costo") or {}
     if costo.get("monto") is None:
         return "Sin confirmar"
+    if costo["monto"] == 0 and costo.get("verificado"):
+        return "Gratuito"
     texto = f"{costo['moneda']} {costo['monto']:,}"
     if costo.get("periodicidad") == "mensual":
         texto += "/mes"
@@ -209,13 +220,24 @@ def generar(ids, fuentes, hoy):
         lineas.append(f"| {i} | {f['nombre']} (`{f['id']}`) | {f['nivel_demanda'].replace('_', ' ')} | "
                       f"{f['puntaje_demanda']} | {s['dato']} | {enlace(fuente['titulo'], fuente['fuente_url'])} |")
 
-    certs = sorted(por_prefijo("cert-"), key=lambda c: (
+    lineas += ["", "## Qué abarca cada familia", ""]
+    for f in familias:
+        lineas += [f"### {f['nombre']}", "", f.get("descripcion", ""), ""]
+        if f.get("subareas"):
+            lineas += ["| Subárea | Qué hace | Puestos de entrada | Herramientas |", "|---|---|---|---|"]
+            for sa in f["subareas"]:
+                lineas.append(f"| {sa['nombre']} | {sa['que_hace']} | {', '.join(sa['roles_entrada'])} | "
+                              f"{', '.join(sa['herramientas'])} |")
+            lineas.append("")
+
+    certs = sorted((c for c in por_prefijo("cert-") if not c.get("transversal")), key=lambda c: (
         -puntaje_familias(ids, c["familias"]),
         min(orden_fam.get(f, 99) for f in c["familias"]),
+        bool(c.get("opcional")),  # las opcionales van al final de su familia
         c["nivel_escalera"],
         (c.get("costo") or {}).get("monto") or 10**6))
     lineas += ["", "## Certificaciones ordenadas por demanda", "",
-               "Orden: puntaje de demanda de la familia, luego nivel de la escalera (1 = fundamentos) y costo.", "",
+               "Orden: puntaje de demanda de la familia, luego nivel de la escalera (1 = fundamentos) y costo. Las marcadas como opcionales van al final de su familia.", "",
                "| # | Certificación | Familia | Nivel | Costo | Vigencia | Examen en español | Verificado |",
                "|---|---|---|---|---|---|---|---|"]
     for i, c in enumerate(certs, 1):
@@ -224,8 +246,17 @@ def generar(ids, fuentes, hoy):
                       f"{c['nivel_escalera']} | {fmt_costo(c)} | {fmt_vigencia(c)} | "
                       f"{fmt_idioma(c.get('idioma_es'))} | {c['fecha_verificacion']} |")
 
+    transversales = sorted((c for c in por_prefijo("cert-") if c.get("transversal")),
+                           key=lambda c: (c["tema"], (c.get("costo") or {}).get("monto") or 10**6))
+    lineas += ["", "## Credenciales transversales (para cualquier familia)", "",
+               "Inglés y alfabetización en IA: el motor las sugiere sin importar la familia (docs/05 §3).", "",
+               "| Credencial | Tema | Costo | Examen o curso en español | Verificado |", "|---|---|---|---|---|"]
+    for c in transversales:
+        lineas.append(f"| {enlace(c['nombre'], c['fuente_url'])} (`{c['id']}`) | {TEMAS.get(c['tema'], c['tema'])} | "
+                      f"{fmt_costo(c)} | {fmt_idioma(c.get('idioma_es'))} | {c['fecha_verificacion']} |")
+
     lineas += ["", "### Advertencias por certificación", ""]
-    for c in certs:
+    for c in certs + transversales:
         if c.get("advertencia"):
             lineas.append(f"- **{c['nombre']}:** {c['advertencia']}")
 

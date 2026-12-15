@@ -272,6 +272,28 @@
   fuente_url: https://cloud.google.com/learn/certification/cloud-digital-leader
   fecha_verificacion: 2026-10-24
 
+- id: cert-google-cloud-ace
+  nombre: "Google Cloud Certified · Associate Cloud Engineer"
+  organizacion: org-google
+  tipo: examen
+  familias: [fam-software-nube]
+  nivel_escalera: 2
+  costo:
+    monto: 125
+    moneda: USD
+    verificado: true
+    nota: "Más impuestos cuando aplique. Renovación a los 3 años: USD 75."
+    fuente_url: https://cloud.google.com/learn/certification/cloud-engineer
+  duracion: "2 horas; 50 a 60 preguntas. Google recomienda 6 meses de práctica con la plataforma"
+  vigencia_meses: 36
+  no_caduca: false
+  renovacion: "Examen de renovación de USD 75 (sólo en inglés y japonés)."
+  idioma_es: true
+  evidencia: "3 de 50 vacantes leídas en noviembre de 2026 la habrían justificado (revisión mensual 2026-12 §4). Aprobada por Victor el 15-dic-2026."
+  advertencia: "GCP tuvo menos vacantes que AWS en la muestra (5 contra 8): no debe ser la primera nube que se recomiende."
+  fuente_url: https://cloud.google.com/learn/certification/cloud-engineer
+  fecha_verificacion: 2026-12-02
+
 - id: cert-aws-saa-c03
   nombre: "AWS Certified Solutions Architect – Associate (SAA-C03)"
   organizacion: org-aws
@@ -467,3 +489,103 @@
   requisitos: "Bachillerato terminado y 23 horas de formación en gestión de proyectos."
   fuente_url: https://www.pmi.org/certifications/certified-associate-capm
   fecha_verificacion: 2026-10-24
+
+# ===================== opcionales y transversales (aprobadas por Victor el 15-dic-2026) =====================
+# `transversal: true`: credencial que el motor sugiere a cualquier familia (inglés y alfabetización en IA,
+# docs/05 §3). No tiene familia propia y no entra al orden por demanda.
+
+- id: cert-python-pcep
+  nombre: "PCEP · Certified Entry-Level Python Programmer"
+  organizacion: org-python-institute
+  tipo: examen
+  familias: [fam-datos-ia, fam-software-nube]
+  opcional: true
+  nivel_escalera: 1
+  costo:
+    monto: 69
+    moneda: USD
+    verificado: true
+    nota: "Precio del voucher de PCEP-30-02; con reintento, USD 86. La página general ya anuncia la versión PCEP-30-03 (35 preguntas, 50 minutos): confirmar que mantenga el español."
+    fuente_url: https://pythoninstitute.org/pcep-30-02
+  duracion: "Examen de 30 preguntas; preparación típica de 4 a 6 semanas"
+  vigencia_meses: null
+  no_caduca: true
+  renovacion: "No requiere."
+  idioma_es: true
+  evidencia: "Python fue el segundo requisito más pedido en 50 vacantes leídas (40%), pero ninguna nombró esta certificación."
+  advertencia: "Opcional. Un script o automatización publicado en GitHub pesa más que el certificado; recomendar sólo a quien aún no tenga proyectos que mostrar."
+  fuente_url: https://pythoninstitute.org/pcep-30-02
+  fecha_verificacion: 2026-12-02
+
+- id: cert-ef-set
+  nombre: "EF SET (prueba de inglés estandarizada)"
+  organizacion: org-ef
+  tipo: examen
+  transversal: true
+  tema: ingles
+  familias: []
+  nivel_escalera: 1
+  costo:
+    monto: 0
+    moneda: USD
+    verificado: true
+    nota: "Gratuito."
+    fuente_url: https://www.ef.com/wwes/certificados-ingles/efset/
+  duracion: "50 minutos; resultado inmediato alineado al Marco Común Europeo (MCER)"
+  vigencia_meses: null
+  no_caduca: true
+  renovacion: "No requiere; se puede repetir para mostrar avance."
+  idioma_es: false
+  evidencia: "El inglés fue el requisito más frecuente en 50 vacantes leídas en noviembre de 2026 (70%)."
+  advertencia: "Mide lectura y comprensión auditiva, no expresión oral ni escrita. No sustituye una entrevista en inglés."
+  fuente_url: https://www.ef.com/wwes/certificados-ingles/efset/
+  fecha_verificacion: 2026-12-02
+
+- id: cert-elements-of-ai
+  nombre: "Elements of AI (Universidad de Helsinki)"
+  organizacion: org-elements-of-ai
+  tipo: curso_con_certificado
+  transversal: true
+  tema: alfabetizacion_ia
+  familias: []
+  nivel_escalera: 1
+  costo:
+    monto: 0
+    moneda: USD
+    verificado: true
+    nota: "Gratuito con registro."
+    fuente_url: https://course.elementsofai.com/es/
+  duracion: "6 capítulos con ejercicios; no requiere programación ni matemáticas avanzadas"
+  vigencia_meses: null
+  no_caduca: true
+  renovacion: "No requiere."
+  idioma_es: true
+  evidencia: "WEF 2027: la alfabetización en IA es la 2.ª habilidad más requerida hoy en México y la 2.ª de mayor crecimiento hacia 2032 (docs/04 §16)."
+  advertencia: "Enseña qué es la IA y cómo funciona, no a usarla en el trabajo diario: combinar con Google AI Essentials. La página del curso no detalla el certificado; confirmar al completarlo."
+  fuente_url: https://course.elementsofai.com/es/
+  fecha_verificacion: 2026-12-15
+
+- id: cert-google-ai-essentials
+  nombre: "Google AI Essentials (Fundamentos de la IA de Google)"
+  organizacion: org-google
+  tipo: certificado_profesional
+  transversal: true
+  tema: alfabetizacion_ia
+  familias: []
+  nivel_escalera: 1
+  costo:
+    monto: null
+    moneda: USD
+    verificado: false
+    nota: "Incluido en la suscripción de Coursera; la página de México no muestra el precio. Tiene ayuda económica de Coursera."
+    fuente_url: https://www.coursera.org/specializations/ai-essentials-google
+  duracion: "5 cursos, menos de 10 horas en total"
+  vigencia_meses: null
+  no_caduca: true
+  renovacion: "No requiere."
+  idioma_es: true
+  vias_ahorro: [opo-coursera-ayuda-financiera]
+  evidencia: "Practica las tareas nuevas que el WEF 2027 asocia a la IA: usarla para analizar y decidir, escribir instrucciones y verificar resultados con responsabilidad."
+  advertencia: "Es un curso, no un examen supervisado, y el español es doblaje automático. Sirve como primer paso; para un rol técnico de IA, seguir con AI-901 o AWS AI Practitioner."
+  fuente_url: https://www.coursera.org/specializations/ai-essentials-google
+  fecha_verificacion: 2026-12-15

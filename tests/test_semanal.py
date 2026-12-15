@@ -77,11 +77,22 @@ class Requisitos(unittest.TestCase):
         self.assertEqual(r["sugeridas"], ["cert-aws-clf-c02"])
         self.assertEqual(r["faltantes"], [])
 
-    def test_gcp_con_experiencia_reporta_certificacion_faltante(self):
+    def test_gcp_con_experiencia_recomienda_associate_cloud_engineer(self):
         r = semanal.recomendar({"titulo": "Cloud Engineer", "requisitos": "Más de 1 año en GCP",
                                 "anios_experiencia": 2}, BUSQUEDA, NIVELES)
-        self.assertEqual(r["sugeridas"], ["cert-google-cloud-digital-leader"])
-        self.assertEqual(r["faltantes"], ["Google Cloud Associate Cloud Engineer"])
+        self.assertEqual(r["sugeridas"], ["cert-google-cloud-ace"])
+        self.assertEqual(r["faltantes"], [])
+
+    def test_plc_sin_certificacion_en_catalogo_reporta_faltante(self):
+        r = semanal.recomendar({"titulo": "Técnico de Automatización", "requisitos": "Programación de PLC y HMI"},
+                               BUSQUEDA, NIVELES)
+        self.assertEqual(r["tecnologias"], ["automatizacion_industrial"])
+        self.assertEqual(r["sugeridas"], [])
+        self.assertEqual(len(r["faltantes"]), 1)
+
+    def test_ingles_sugiere_credencial_transversal(self):
+        r = semanal.recomendar({"titulo": "Becario de Sistemas", "requisitos": "Inglés intermedio"}, BUSQUEDA, NIVELES)
+        self.assertIn("cert-ef-set", r["sugeridas"])
 
     def test_experiencia_sube_de_nivel(self):
         lectura = {"titulo": "Analista SOC", "requisitos": "Monitoreo SIEM"}

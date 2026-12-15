@@ -17,9 +17,121 @@
 | 9 | Diseño de experiencia de usuario (UX/UI) (`fam-ux-diseno`) | media | 55 | Diseñadores UI/UX: ≈+3% global 2027-2032, con creación y desplazamiento altos; salen de la lista de mayor crecimiento | [WEF · The Future of Jobs Report 2027 (3-dic-2026)](https://www.weforum.org/publications/the-future-of-jobs-report-2027) |
 | 10 | Administración, contabilidad y apoyo de oficina (`fam-administracion-contabilidad`) | descenso | 30 | Asistentes administrativos: −26%; auxiliares de contabilidad y nómina: −17% de crecimiento neto en México 2027-2032. Capturistas de datos (−26%) entre los de mayor caída global | [WEF · The Future of Jobs Report 2027 (3-dic-2026)](https://www.weforum.org/publications/the-future-of-jobs-report-2027) |
 
+## Qué abarca cada familia
+
+### Datos e inteligencia artificial
+
+Convertir datos en decisiones y construir, entrenar o supervisar sistemas de inteligencia artificial. Incluye desde el análisis y la visualización hasta el aprendizaje automático y la operación de agentes de IA.
+
+| Subárea | Qué hace | Puestos de entrada | Herramientas |
+|---|---|---|---|
+| Análisis de datos e inteligencia de negocios | Limpiar, cruzar y visualizar datos para responder preguntas del negocio | analista de datos jr., analista BI | Excel, SQL, Power BI o Looker Studio |
+| Ingeniería de datos | Diseñar y mantener los flujos y almacenes donde viven los datos | ingeniero de datos jr. | Python, SQL, nube (AWS, Azure o GCP) |
+| Ciencia de datos y aprendizaje automático | Construir modelos que predicen o clasifican | científico de datos jr. | Python, estadística, scikit-learn |
+| IA aplicada y agentes | Integrar modelos de IA en procesos, dirigir agentes y verificar sus resultados (tareas nuevas que describe el WEF 2027) | especialista en IA aplicada, analista de automatización con IA | APIs de modelos de lenguaje, evaluación de resultados, ética de la IA |
+
+### Ciberseguridad
+
+Proteger sistemas, redes y datos: prevenir, detectar y responder a ataques, y gestionar el riesgo y el cumplimiento.
+
+| Subárea | Qué hace | Puestos de entrada | Herramientas |
+|---|---|---|---|
+| Operación de seguridad (SOC) | Vigilar alertas, investigar incidentes y escalar | analista SOC nivel 1 | SIEM, redes, Linux |
+| Gestión de riesgo y cumplimiento | Aplicar normas (ISO 27001, NIST) y políticas | analista GRC jr. | ISO 27001, auditoría |
+| Seguridad en la nube y aplicaciones | Configurar de forma segura servicios en la nube y código | ingeniero de seguridad en la nube | AWS, Azure o GCP, DevSecOps |
+| Ciberseguridad industrial (OT) | Proteger PLC, SCADA y redes de planta; une esta familia con Manufactura avanzada | especialista en seguridad OT | IEC 62443, redes industriales |
+
+### Manufactura avanzada, automatización y mecatrónica
+
+Industria 4.0: integrar automatización, robótica, IA, internet de las cosas (IoT) y fabricación aditiva para que una planta sea más eficiente, flexible y capaz de personalizar, conectando datos y operación en tiempo real. En México se concentra en el sector exportador (automotriz, electrónica, aeroespacial y dispositivos médicos) del norte y el Bajío.
+
+| Subárea | Qué hace | Puestos de entrada | Herramientas |
+|---|---|---|---|
+| Automatización y control | Programar y mantener PLC, HMI y SCADA que controlan líneas de producción | técnico en automatización, técnico PLC, ingeniero de controles jr. | PLC (Siemens TIA Portal, Rockwell Studio 5000), electricidad industrial, neumática |
+| Robótica industrial y colaborativa | Integrar, programar y dar mantenimiento a robots y celdas robotizadas | técnico en robótica, integrador de robots jr. | FANUC, ABB o KUKA, seguridad de máquinas |
+| IoT industrial y conectividad | Conectar máquinas y sensores para medir la operación en tiempo real | técnico en instrumentación, especialista IIoT jr. | sensores, OPC UA y MQTT, redes industriales |
+| Datos e IA en planta | Usar los datos de producción para mantenimiento predictivo, visión artificial y control de calidad | analista de datos de manufactura, ingeniero de procesos con datos | Python, visión artificial, SPC |
+| Fabricación aditiva (impresión 3D) | Diseñar y producir piezas, prototipos y herramentales por impresión 3D | técnico en manufactura aditiva, diseñador CAD | CAD (SOLIDWORKS, Fusion), materiales, post-procesado |
+| Gemelos digitales e integración de sistemas (MES) | Simular la planta y unir el piso de producción con los sistemas de la empresa (IT-OT) | ingeniero de manufactura digital jr. | MES, simulación, ERP |
+| Calidad y mejora continua | Medir, controlar y mejorar procesos; base de casi todos los puestos de entrada | ingeniero de calidad jr., inspector de calidad | Lean, Six Sigma, metrología, normas IATF 16949 e ISO 9001 |
+
+### Desarrollo de software y nube
+
+Construir e integrar aplicaciones y la infraestructura en la nube donde corren. Lo que crece es integrar sistemas completos, no producir páginas sueltas.
+
+| Subárea | Qué hace | Puestos de entrada | Herramientas |
+|---|---|---|---|
+| Desarrollo full stack | Construir una aplicación completa: interfaz, lógica y base de datos | desarrollador full stack jr. | JavaScript o TypeScript, un framework web, SQL, Git |
+| Nube y DevOps | Automatizar despliegues y operar la infraestructura | ingeniero DevOps jr., ingeniero de nube jr. | Linux, Docker, AWS, Azure o GCP, CI/CD |
+| Fintech y sistemas transaccionales | Software para pagos, crédito y banca digital | desarrollador backend fintech | Java o Python, APIs, seguridad |
+| Automatización de pruebas (como puente) | Pruebas automatizadas; puerta de entrada, no destino: el WEF 2027 proyecta −16% para probadores | QA automation jr. | Cypress o Playwright, Selenium |
+
+### Energía y gestión ambiental
+
+Generar, instalar y gestionar energía limpia y cumplir normas ambientales en empresas y proyectos.
+
+| Subárea | Qué hace | Puestos de entrada | Herramientas |
+|---|---|---|---|
+| Energía solar y almacenamiento | Diseñar, instalar y mantener sistemas fotovoltaicos | instalador fotovoltaico, técnico solar | electricidad, NOM-001-SEDE, diseño FV |
+| Eficiencia energética | Medir y reducir el consumo de energía en edificios y plantas | auditor energético jr. | ISO 50001, medición |
+| Gestión ambiental y sustentabilidad | Cumplir normas ambientales y reportar emisiones | becario de gestión ambiental, analista ESG jr. | ISO 14001, huella de carbono |
+| Redes eléctricas y movilidad eléctrica | Infraestructura de transmisión, carga y vehículos eléctricos | técnico electricista, técnico en electromovilidad | electricidad de media tensión, seguridad eléctrica |
+
+### Salud y biotecnología
+
+Atención a la salud y tecnología aplicada a ella. La demanda la empuja el envejecimiento de la población; el mayor volumen está en enfermería y cuidados.
+
+| Subárea | Qué hace | Puestos de entrada | Herramientas |
+|---|---|---|---|
+| Enfermería y cuidados | Atención directa a pacientes y personas mayores | enfermería general, técnico en enfermería | cédula profesional, atención geriátrica |
+| Diagnóstico y laboratorio | Pruebas clínicas e imagenología | técnico de laboratorio clínico, técnico radiólogo | normas de laboratorio, equipo de diagnóstico |
+| Tecnología en salud | Mantener equipo médico y sistemas de información clínica | técnico biomédico, analista de sistemas de salud | electrónica médica, expediente clínico electrónico |
+| Biotecnología y dispositivos médicos | Producción regulada de fármacos y dispositivos | técnico de producción regulada, analista de calidad farmacéutica | Buenas Prácticas de Fabricación, COFEPRIS |
+
+### Soporte de TI y redes
+
+Mantener funcionando computadoras, redes y servicios de una organización. Es la puerta de entrada más común al sector tecnológico.
+
+| Subárea | Qué hace | Puestos de entrada | Herramientas |
+|---|---|---|---|
+| Mesa de ayuda | Resolver problemas de usuarios y equipos | becario de sistemas, técnico de soporte | Windows, Microsoft 365, atención al usuario |
+| Redes | Instalar y configurar redes cableadas e inalámbricas | técnico de redes | TCP/IP, switches y routers |
+| Administración de sistemas | Operar servidores, cuentas y respaldos | administrador de sistemas jr. | Linux, Active Directory, virtualización |
+
+### Gestión de proyectos técnicos
+
+Coordinar alcance, tiempo, costo y equipo de proyectos técnicos. Funciona mejor sobre una base técnica previa.
+
+| Subárea | Qué hace | Puestos de entrada | Herramientas |
+|---|---|---|---|
+| Coordinación de proyectos | Planear y dar seguimiento a entregables | coordinador de proyectos jr. | cronogramas, gestión de riesgos |
+| Oficina de proyectos (PMO) | Medir el portafolio de proyectos y reportar | analista PMO | Excel o Power BI, indicadores |
+| Métodos ágiles | Facilitar equipos que trabajan por iteraciones | scrum master jr. | Scrum, Kanban |
+
+### Diseño de experiencia de usuario (UX/UI)
+
+Diseñar cómo una persona usa un producto digital: investigar necesidades, prototipar y probar. Señal débil en el WEF 2027: conviene combinarla con datos o desarrollo.
+
+| Subárea | Qué hace | Puestos de entrada | Herramientas |
+|---|---|---|---|
+| Investigación de usuarios | Entrevistar, observar y medir para decidir qué diseñar | investigador UX jr. | entrevistas, pruebas de usabilidad |
+| Diseño de interfaces | Prototipar pantallas y sistemas de diseño | diseñador UI jr. | Figma, accesibilidad |
+| Diseño con datos o front-end | Combinación recomendada: medir el uso o construir lo que se diseña | diseñador UX con analítica, desarrollador front-end | analítica web, HTML, CSS y JavaScript |
+
+### Administración, contabilidad y apoyo de oficina
+
+Gestión administrativa, contable y de oficina. El empleo existe hoy, pero las tareas rutinarias se automatizan; conviene complementar con datos o tecnología.
+
+| Subárea | Qué hace | Puestos de entrada | Herramientas |
+|---|---|---|---|
+| Contabilidad e impuestos | Registro contable, nómina y obligaciones fiscales | auxiliar contable | CFDI, software contable |
+| Análisis financiero con datos | Ruta de complemento: pasar de registrar a analizar | analista financiero jr. | Excel avanzado, Power BI |
+| Auditoría de sistemas y control interno | Revisar procesos y controles apoyados en sistemas | auditor de sistemas jr. | control interno, ERP |
+
+
 ## Certificaciones ordenadas por demanda
 
-Orden: puntaje de demanda de la familia, luego nivel de la escalera (1 = fundamentos) y costo.
+Orden: puntaje de demanda de la familia, luego nivel de la escalera (1 = fundamentos) y costo. Las marcadas como opcionales van al final de su familia.
 
 | # | Certificación | Familia | Nivel | Costo | Vigencia | Examen en español | Verificado |
 |---|---|---|---|---|---|---|---|
@@ -29,33 +141,50 @@ Orden: puntaje de demanda de la familia, luego nivel de la escalera (1 = fundame
 | 4 | [AWS Certified Data Engineer – Associate (DEA-C01)](https://aws.amazon.com/certification/certified-data-engineer-associate/) (`cert-aws-dea-c01`) | Datos e inteligencia artificial | 2 | USD 150 | 3 años | No | 2026-11-12 |
 | 5 | [AWS Certified Machine Learning Engineer – Associate (MLA-C01 / C02 beta)](https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/) (`cert-aws-mla`) | Datos e inteligencia artificial | 2 | USD 150 | 3 años | No | 2026-11-12 |
 | 6 | [Microsoft Certified: Power BI Data Analyst Associate (PL-300)](https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/) (`cert-microsoft-pl-300`) | Datos e inteligencia artificial | 2 | USD 165 | 12 meses | Sin confirmar | 2026-10-24 |
-| 7 | [Cisco Certified Support Technician (CCST) Cybersecurity](https://www.cisco.com/site/us/en/learn/training-certifications/certifications/support-technician/faq.html) (`cert-cisco-ccst-cybersecurity`) | Ciberseguridad | 1 | USD 125 | 5 años | Sí | 2026-10-24 |
-| 8 | [ISC2 Certified in Cybersecurity (CC)](https://www.isc2.org/landing/1mcc) (`cert-isc2-cc`) | Ciberseguridad | 1 | USD 199 | Sin confirmar | Sí | 2026-10-24 |
-| 9 | [CompTIA Security+](https://www.comptia.org/en-gb/certifications/security/v7/) (`cert-comptia-security-plus`) | Ciberseguridad | 2 | Sin confirmar | Sin confirmar | Sí | 2026-10-24 |
-| 10 | [SOLIDWORKS Design Associate (CSWA)](https://www.solidworks.com/solidworks-certification-program) (`cert-solidworks-cswa`) | Manufactura avanzada, automatización y mecatrónica | 1 | USD 99 | Sin confirmar | Sí | 2026-10-24 |
-| 11 | [Autodesk Certified Professional in AutoCAD for Design and Drafting](https://www.autodesk.com/certification/all-certifications/autocad-design-drafting-professional) (`cert-autodesk-autocad-professional`) | Manufactura avanzada, automatización y mecatrónica | 2 | USD 200 | 3 años | No | 2026-10-24 |
-| 12 | [ASQ Certified Six Sigma Green Belt (CSSGB)](https://www.asq.org/cert/six-sigma-green-belt) (`cert-asq-cssgb`) | Manufactura avanzada, automatización y mecatrónica | 3 | USD 483 | Sin confirmar | No | 2026-10-24 |
-| 13 | [Microsoft Certified: Azure Fundamentals (AZ-900)](https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/) (`cert-microsoft-az-900`) | Desarrollo de software y nube | 1 | USD 99 (no verificado) | No caduca | Sin confirmar | 2026-10-24 |
-| 14 | [Google Cloud Certified · Cloud Digital Leader](https://cloud.google.com/learn/certification/cloud-digital-leader) (`cert-google-cloud-digital-leader`) | Desarrollo de software y nube | 1 | USD 99 | 3 años | Sí | 2026-10-24 |
-| 15 | [AWS Certified Cloud Practitioner (CLF-C02)](https://aws.amazon.com/certification/certified-cloud-practitioner/) (`cert-aws-clf-c02`) | Desarrollo de software y nube | 1 | USD 100 | 3 años | Sí | 2026-10-24 |
-| 16 | [AWS Certified Solutions Architect – Associate (SAA-C03)](https://aws.amazon.com/certification/certified-solutions-architect-associate/) (`cert-aws-saa-c03`) | Desarrollo de software y nube | 2 | USD 150 | 3 años | Sí | 2026-11-12 |
-| 17 | [AWS Certified Developer – Associate (DVA-C03)](https://aws.amazon.com/certification/certified-developer-associate/) (`cert-aws-dva-c03`) | Desarrollo de software y nube | 2 | USD 150 | 3 años | Sí | 2026-11-12 |
-| 18 | [AWS Certified CloudOps Engineer – Associate (SOA-C03; antes SysOps Administrator)](https://aws.amazon.com/certification/certified-cloudops-engineer-associate/) (`cert-aws-soa-c03`) | Desarrollo de software y nube | 2 | USD 150 | 3 años | No | 2026-11-12 |
-| 19 | [NABCEP PV Associate (PVA)](https://www.nabcep.org/certifications/nabcep-fees/) (`cert-nabcep-pv-associate`) | Energía y gestión ambiental | 1 | USD 225 | Sin confirmar | Sin confirmar | 2026-10-24 |
-| 20 | [Cisco Certified Network Associate (CCNA 200-301)](https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccna.html) (`cert-cisco-ccna`) | Soporte de TI y redes | 2 | USD 300 | Sin confirmar | No | 2026-10-24 |
-| 21 | [PMI Certified Associate in Project Management (CAPM)](https://www.pmi.org/certifications/certified-associate-capm) (`cert-pmi-capm`) | Gestión de proyectos técnicos | 1 | Sin confirmar | 3 años | Sí | 2026-10-24 |
+| 7 | [PCEP · Certified Entry-Level Python Programmer](https://pythoninstitute.org/pcep-30-02) (`cert-python-pcep`) | Datos e inteligencia artificial | 1 | USD 69 | No caduca | Sí | 2026-12-02 |
+| 8 | [Cisco Certified Support Technician (CCST) Cybersecurity](https://www.cisco.com/site/us/en/learn/training-certifications/certifications/support-technician/faq.html) (`cert-cisco-ccst-cybersecurity`) | Ciberseguridad | 1 | USD 125 | 5 años | Sí | 2026-10-24 |
+| 9 | [ISC2 Certified in Cybersecurity (CC)](https://www.isc2.org/landing/1mcc) (`cert-isc2-cc`) | Ciberseguridad | 1 | USD 199 | Sin confirmar | Sí | 2026-10-24 |
+| 10 | [CompTIA Security+](https://www.comptia.org/en-gb/certifications/security/v7/) (`cert-comptia-security-plus`) | Ciberseguridad | 2 | Sin confirmar | Sin confirmar | Sí | 2026-10-24 |
+| 11 | [SOLIDWORKS Design Associate (CSWA)](https://www.solidworks.com/solidworks-certification-program) (`cert-solidworks-cswa`) | Manufactura avanzada, automatización y mecatrónica | 1 | USD 99 | Sin confirmar | Sí | 2026-10-24 |
+| 12 | [Autodesk Certified Professional in AutoCAD for Design and Drafting](https://www.autodesk.com/certification/all-certifications/autocad-design-drafting-professional) (`cert-autodesk-autocad-professional`) | Manufactura avanzada, automatización y mecatrónica | 2 | USD 200 | 3 años | No | 2026-10-24 |
+| 13 | [ASQ Certified Six Sigma Green Belt (CSSGB)](https://www.asq.org/cert/six-sigma-green-belt) (`cert-asq-cssgb`) | Manufactura avanzada, automatización y mecatrónica | 3 | USD 483 | Sin confirmar | No | 2026-10-24 |
+| 14 | [Microsoft Certified: Azure Fundamentals (AZ-900)](https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/) (`cert-microsoft-az-900`) | Desarrollo de software y nube | 1 | USD 99 (no verificado) | No caduca | Sin confirmar | 2026-10-24 |
+| 15 | [Google Cloud Certified · Cloud Digital Leader](https://cloud.google.com/learn/certification/cloud-digital-leader) (`cert-google-cloud-digital-leader`) | Desarrollo de software y nube | 1 | USD 99 | 3 años | Sí | 2026-10-24 |
+| 16 | [AWS Certified Cloud Practitioner (CLF-C02)](https://aws.amazon.com/certification/certified-cloud-practitioner/) (`cert-aws-clf-c02`) | Desarrollo de software y nube | 1 | USD 100 | 3 años | Sí | 2026-10-24 |
+| 17 | [Google Cloud Certified · Associate Cloud Engineer](https://cloud.google.com/learn/certification/cloud-engineer) (`cert-google-cloud-ace`) | Desarrollo de software y nube | 2 | USD 125 | 3 años | Sí | 2026-12-02 |
+| 18 | [AWS Certified Solutions Architect – Associate (SAA-C03)](https://aws.amazon.com/certification/certified-solutions-architect-associate/) (`cert-aws-saa-c03`) | Desarrollo de software y nube | 2 | USD 150 | 3 años | Sí | 2026-11-12 |
+| 19 | [AWS Certified Developer – Associate (DVA-C03)](https://aws.amazon.com/certification/certified-developer-associate/) (`cert-aws-dva-c03`) | Desarrollo de software y nube | 2 | USD 150 | 3 años | Sí | 2026-11-12 |
+| 20 | [AWS Certified CloudOps Engineer – Associate (SOA-C03; antes SysOps Administrator)](https://aws.amazon.com/certification/certified-cloudops-engineer-associate/) (`cert-aws-soa-c03`) | Desarrollo de software y nube | 2 | USD 150 | 3 años | No | 2026-11-12 |
+| 21 | [NABCEP PV Associate (PVA)](https://www.nabcep.org/certifications/nabcep-fees/) (`cert-nabcep-pv-associate`) | Energía y gestión ambiental | 1 | USD 225 | Sin confirmar | Sin confirmar | 2026-10-24 |
+| 22 | [Cisco Certified Network Associate (CCNA 200-301)](https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccna.html) (`cert-cisco-ccna`) | Soporte de TI y redes | 2 | USD 300 | Sin confirmar | No | 2026-10-24 |
+| 23 | [PMI Certified Associate in Project Management (CAPM)](https://www.pmi.org/certifications/certified-associate-capm) (`cert-pmi-capm`) | Gestión de proyectos técnicos | 1 | Sin confirmar | 3 años | Sí | 2026-10-24 |
+
+## Credenciales transversales (para cualquier familia)
+
+Inglés y alfabetización en IA: el motor las sugiere sin importar la familia (docs/05 §3).
+
+| Credencial | Tema | Costo | Examen o curso en español | Verificado |
+|---|---|---|---|---|
+| [Elements of AI (Universidad de Helsinki)](https://course.elementsofai.com/es/) (`cert-elements-of-ai`) | Alfabetización en IA | Gratuito | Sí | 2026-12-15 |
+| [Google AI Essentials (Fundamentos de la IA de Google)](https://www.coursera.org/specializations/ai-essentials-google) (`cert-google-ai-essentials`) | Alfabetización en IA | Sin confirmar | Sí | 2026-12-15 |
+| [EF SET (prueba de inglés estandarizada)](https://www.ef.com/wwes/certificados-ingles/efset/) (`cert-ef-set`) | Inglés | Gratuito | No | 2026-12-02 |
 
 ### Advertencias por certificación
 
 - **Google Data Analytics Professional Certificate:** Es un certificado de curso, no un examen supervisado. Señal útil para el primer empleo si se acompaña de un proyecto de portafolio.
 - **Microsoft Certified: Azure AI Fundamentals (examen AI-901):** El examen AI-900 se retiró el 30-jun-2026 y lo sustituye AI-901 (enfoque en Microsoft Foundry). No recomendar material de estudio del AI-900.
+- **PCEP · Certified Entry-Level Python Programmer:** Opcional. Un script o automatización publicado en GitHub pesa más que el certificado; recomendar sólo a quien aún no tenga proyectos que mostrar.
 - **ISC2 Certified in Cybersecurity (CC):** El programa gratuito One Million Certified in Cybersecurity cerró inscripciones el 20-may-2026. Quien ya tenga código debe presentar el examen antes del 31-dic-2026.
 - **CompTIA Security+:** La versión V8 se lanzará alrededor del 17-nov-2026; la versión en español del V7 (SY0-701) se retira el 13-ago-2027. El descuento académico de CompTIA sólo aplica a estudiantes de EE. UU. y Canadá.
 - **Autodesk Certified Professional in AutoCAD for Design and Drafting:** Sólo en inglés y con experiencia previa considerable: no es primera certificación para estudiantes.
 - **ASQ Certified Six Sigma Green Belt (CSSGB):** Sólo para la ruta B con experiencia en manufactura o calidad. Existen muchas credenciales 'Green Belt' de proveedores sin estándar común: recomendar sólo emisores reconocidos.
 - **Microsoft Certified: Azure Fundamentals (AZ-900):** Corrección al paso 1: los Virtual Training Days dan 50% de descuento, no un voucher gratuito. Microsoft no tiene ofertas de 100% para AZ-900 vigentes ni planeadas (moderador de Microsoft Q&A, 28-jun-2026).
+- **Google Cloud Certified · Associate Cloud Engineer:** GCP tuvo menos vacantes que AWS en la muestra (5 contra 8): no debe ser la primera nube que se recomiende.
 - **NABCEP PV Associate (PVA):** Credencial de referencia en Norteamérica; para instalación en México conviene complementarla con el estándar de competencia CONOCER correspondiente (pendiente de investigar).
 - **Cisco Certified Network Associate (CCNA 200-301):** El examen sólo se ofrece en inglés y japonés: requiere inglés técnico intermedio o avanzado (pregunta B13 del cuestionario).
+- **Elements of AI (Universidad de Helsinki):** Enseña qué es la IA y cómo funciona, no a usarla en el trabajo diario: combinar con Google AI Essentials. La página del curso no detalla el certificado; confirmar al completarlo.
+- **Google AI Essentials (Fundamentos de la IA de Google):** Es un curso, no un examen supervisado, y el español es doblaje automático. Sirve como primer paso; para un rol técnico de IA, seguir con AI-901 o AWS AI Practitioner.
+- **EF SET (prueba de inglés estandarizada):** Mide lectura y comprensión auditiva, no expresión oral ni escrita. No sustituye una entrevista en inglés.
 
 ## Carreras (licenciatura y TSU)
 
