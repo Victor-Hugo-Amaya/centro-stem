@@ -19,8 +19,8 @@
   familias: [fam-gestion-proyectos]
   fuente_url: https://www.jamexico.org.mx/programasmx/desaf%C3%ADo-innova
   fuente_tipo: oficial
-  fecha_verificacion: 2026-11-30
-  revisar_antes: 2026-12-28
+  fecha_verificacion: 2026-12-21
+  revisar_antes: 2027-01-18
   pendiente: "Confirmar fechas, sedes y si se requiere inscripción por escuela (WhatsApp 55 5211 9444)."
 
 - id: opo-ja-yo-puedo-programar
@@ -155,8 +155,8 @@
   nota: "Es obligatorio asistir a todas las sesiones. El descuento se aplica al perfil de Microsoft Learn del correo registrado unos cinco días hábiles después."
   fuente_url: https://arch-center.azureedge.net/Credentials/microsoft-mvtd-cert-faq-en-us.pdf
   fuente_tipo: oficial
-  fecha_verificacion: 2026-11-30
-  revisar_antes: 2026-12-28
+  fecha_verificacion: 2026-12-21
+  revisar_antes: 2027-01-18
 
 - id: opo-ms-data-days-2026
   nombre: "Microsoft Data Days 2026: vouchers de examen al 100% y 50%"
@@ -165,15 +165,15 @@
   beneficio: "Un voucher por persona: 100% del costo para DP-600, DP-700 o DP-800 (Microsoft Fabric y datos) y 50% para PL-300 (Power BI), DP-900, DP-420 o DP-300. Incluye sesiones de preparación en vivo y grabadas."
   publico: {edad_min: 18, region: "Global (en línea)", nota: "Microsoft dice que aplican requisitos de elegibilidad sin detallarlos en la página; se requiere una cuenta gratuita de Fabric Community. Edad no publicada; se asume adulto."}
   costo_participante: 0
-  estado: abierta
+  estado: cerrada
   fecha_cierre: 2026-12-15
   aplica_a: [cert-microsoft-pl-300]
   familias: [fam-datos-ia]
-  nota: "El evento corre del 2-nov al 15-dic-2026. El examen con voucher de 100% debe presentarse a más tardar el 31-dic-2026 y el de 50% el 31-ene-2027. El código puede tardar hasta dos semanas en llegar y Microsoft advierte que quedan pocos. Al 14-dic-2026 la página oficial sigue activa, con los formularios de solicitud y la misma fecha de fin (15-dic-2026). Recomendable sólo para quien ya está preparado: con el voucher al 100% hay que presentar el examen antes del 31-dic. En la próxima revisión se marca como cerrada."
+  nota: "El evento corre del 2-nov al 15-dic-2026. El examen con voucher de 100% debe presentarse a más tardar el 31-dic-2026 y el de 50% el 31-ene-2027. El código puede tardar hasta dos semanas en llegar y Microsoft advierte que quedan pocos. Al 14-dic-2026 la página oficial sigue activa, con los formularios de solicitud y la misma fecha de fin (15-dic-2026). Recomendable sólo para quien ya está preparado: con el voucher al 100% hay que presentar el examen antes del 31-dic. Al 21-dic-2026 la página sigue publicada, pero el evento terminó el 15-dic-2026; se marca cerrada. Quien ya recibió su código debe presentar el examen en las fechas indicadas. Vigilar una edición futura en aka.ms/datadays."
   fuente_url: https://community.fabric.microsoft.com/blog/community_blog/data-days--certification-vouchers/5376271
   fuente_tipo: oficial
-  fecha_verificacion: 2026-12-14
-  revisar_antes: 2026-12-21
+  fecha_verificacion: 2026-12-21
+  revisar_antes: 2027-01-18
 
 - id: opo-ms-descuento-estudiantes
   nombre: "Precio académico en exámenes Microsoft"
@@ -290,12 +290,12 @@
   costo_participante: 0
   estado: por_confirmar
   aplica_a: [cert-google-data-analytics]
-  nota: "Edición 2025 cerrada el 30-abr-2025 (registro en becas.inroads.org.mx). Expansión (23-abr-2026) informa una nueva fase 2026 con 40,000 becas para estudiantes de bachillerato, que agrega el Certificado Profesional de IA de Google; no publica fechas ni enlace de registro y no se encontró anuncio oficial de Google ni de la SEP. Puede asignarse por plantel y no por convocatoria abierta. El blog oficial de Google (14-abr-2026) confirma 110,000 becas 2026 para Certificados de Carrera y el nuevo curso de IA Profesional en México, Chile, Argentina y Colombia, sin cifra por país, e indica que se anunciará cuándo abre la convocatoria de cada país. Al 30-nov-2026 crece.withgoogle.com no muestra convocatoria abierta para México. La fuente principal pasa del reportaje de UnoTV al blog oficial."
+  nota: "Edición 2025 cerrada el 30-abr-2025 (registro en becas.inroads.org.mx). Expansión (23-abr-2026) informa una nueva fase 2026 con 40,000 becas para estudiantes de bachillerato, que agrega el Certificado Profesional de IA de Google; no publica fechas ni enlace de registro y no se encontró anuncio oficial de Google ni de la SEP. Puede asignarse por plantel y no por convocatoria abierta. El blog oficial de Google (14-abr-2026) confirma 110,000 becas 2026 para Certificados de Carrera y el nuevo curso de IA Profesional en México, Chile, Argentina y Colombia, sin cifra por país, e indica que se anunciará cuándo abre la convocatoria de cada país. Al 30-nov-2026 crece.withgoogle.com no muestra convocatoria abierta para México. La fuente principal pasa del reportaje de UnoTV al blog oficial. Al 21-dic-2026 becas.inroads.org.mx muestra el formulario y suma cursos nuevos (Prompting Essentials, IT Automation with Python, Advanced Data Analytics, Business Intelligence), pero sus condiciones siguen citando el 30-abr-2025 como vencimiento: página contradictoria, sin convocatoria 2026-2027 confirmada."
   fuente_url: https://blog.google/intl/es-419/noticias-de-la-empresa/certificados-carrera-google/
   fuente_tipo: oficial
   pendiente: "Confirmar con la SEP (Subsecretaría de Educación Media Superior) o Google México si la fase 2026 tiene registro abierto y para qué subsistemas."
-  fecha_verificacion: 2026-11-30
-  revisar_antes: 2026-12-28
+  fecha_verificacion: 2026-12-21
+  revisar_antes: 2027-01-18
 
 # ===================== Apoyos públicos =====================
 - id: opo-jovenes-construyendo-el-futuro
@@ -321,10 +321,10 @@
   costo_participante: 0
   estado: recurrente
   familias: [fam-datos-ia, fam-ciberseguridad, fam-software-nube, fam-soporte-ti-redes]
-  nota: "Postulaciones de la segunda generación del 26-may al 5-jul-2026; capacitación de agosto a diciembre de 2026. La primera generación abrió el 6-nov-2025, así que la tercera podría abrir pronto: vigilar cada semana. Al 30-nov-2026 la página oficial sigue mostrando sólo la segunda generación; no hay tercera convocatoria. Una publicación no oficial en Facebook (grupo de programación) afirma que la tercera generación 'arranca en enero de 2027'; no se confirma en fuente oficial. Algunas rutas tienen cupo limitado (por ejemplo, Network Technician de Cisco, 3,000 lugares)."
+  nota: "Postulaciones de la segunda generación del 26-may al 5-jul-2026; capacitación de agosto a diciembre de 2026. La primera generación abrió el 6-nov-2025, así que la tercera podría abrir pronto: vigilar cada semana. Al 30-nov-2026 la página oficial sigue mostrando sólo la segunda generación; no hay tercera convocatoria. Una publicación no oficial en Facebook (grupo de programación) afirma que la tercera generación 'arranca en enero de 2027'; no se confirma en fuente oficial. Al 21-dic-2026 la página oficial sigue mostrando sólo la segunda generación (postulaciones 26-may al 5-jul-2026; capacitación agosto-diciembre 2026). Algunas rutas tienen cupo limitado (por ejemplo, Network Technician de Cisco, 3,000 lugares)."
   fuente_url: https://www.mexia.gob.mx/
   fuente_tipo: oficial
-  fecha_verificacion: 2026-12-07
+  fecha_verificacion: 2026-12-21
   revisar_antes: 2027-01-04
   pendiente: "La página oficial bloquea la lectura directa desde la nube; se leyó con Firecrawl. Confirmar requisitos de escolaridad y si cada ruta incluye el examen pagado."
 
@@ -337,11 +337,11 @@
   costo_participante: 0
   estado: por_confirmar
   familias: [fam-software-nube, fam-manufactura-avanzada]
-  nota: "Registro abierto desde junio de 2026 e inicio de cursos en septiembre de 2026 según el anuncio de Amazon (26-may-2026). Una nota de prensa (Líder Empresarial, 17-nov-2026) cita el curso 'Desarrollo y despliegue de aplicaciones web en la nube', de la categoría Amazon Think Big Space, del 18-nov-2026 al 11-ene-2027, gratuito, con registro en la agenda oficial de BLOQUE (bloqueqro.municipiodequeretaro.gob.mx/agenda-cursos). Esa agenda no muestra contenido a la lectura automática, así que no se confirma en fuente oficial."
+  nota: "Registro abierto desde junio de 2026 e inicio de cursos en septiembre de 2026 según el anuncio de Amazon (26-may-2026). Una nota de prensa (Líder Empresarial, 17-nov-2026) cita el curso 'Desarrollo y despliegue de aplicaciones web en la nube', de la categoría Amazon Think Big Space, del 18-nov-2026 al 11-ene-2027, gratuito, con registro en la agenda oficial de BLOQUE (bloqueqro.municipiodequeretaro.gob.mx/agenda-cursos). Esa agenda no muestra contenido a la lectura automática, así que no se confirma en fuente oficial. Al 21-dic-2026 la etiqueta oficial del Municipio de Querétaro sólo contiene el boletín de inauguración (26-may-2026) y la búsqueda no encontró grupos para 2027 en fuente oficial; sigue por confirmar."
   fuente_url: https://www.aboutamazon.mx/noticias/aws/el-primer-amazon-think-big-space-de-america-latina-abre-sus-puertas-en-queretaro-un-laboratorio-donde-jovenes-mexicanos-pueden-sonar-en-grande
   fuente_tipo: oficial
-  fecha_verificacion: 2026-11-23
-  revisar_antes: 2026-12-21
+  fecha_verificacion: 2026-12-21
+  revisar_antes: 2027-01-18
   pendiente: "Confirmar en https://bloqueqro.municipiodequeretaro.gob.mx/cursos si hay grupos para 2027 y la edad mínima."
 
 # ===================== Retos y comunidad =====================

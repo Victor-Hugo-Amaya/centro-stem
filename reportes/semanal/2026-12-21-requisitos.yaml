@@ -1,0 +1,114 @@
+# Lectura de requisitos de la muestra semanal (docs/prompts/loop-semanal.md, paso 6).
+# Fecha de lectura: 2026-12-21. Primera muestra con vacantes de Google for Jobs (SerpApi): 18 de 20
+# llegan por agregadores (beBee, Jobrapido, Glassdoor, Jooble, LinkedIn). Se leyeron 11 con Firecrawl
+# (la nube bloquea bebee.com y jobrapido.com para descarga directa). No se abrieron: Computrabajo
+# (robots.txt, se respeta), Clara Product Designer (ya leída), LinkedIn (términos de uso), Glassdoor
+# y Jooble (no aportan descripción sin cuenta). beBee y Jobrapido republican avisos de otros portales:
+# el texto es el del aviso, pero la empresa no se verificó en su sitio propio.
+# anios_experiencia: null cuando la vacante no indica años (no se infiere).
+- url: https://bebee.com/mx/jobs/becario-ciberseguridad-soc-nivel-1-wtc-mexico-benito-juarez-dcloud-transformation-benito-juarez-ciud--t7xk-977909704
+  titulo: Becario Ciberseguridad SOC Nivel 1 (CDMX, presencial)
+  empresa: Dcloud Transformation
+  anios_experiencia: 0
+  requisitos:
+    - "Recién egresado de Sistemas, Computación, Ciberseguridad o afín, sin prácticas ni servicio social pendientes"
+    - "Office; monitoreo de plataformas y herramientas de seguridad de la información"
+    - "Análisis y clasificación inicial de alertas y eventos de seguridad"
+    - "Conocimiento básico de SOC"
+    - "Cursos de ciberseguridad"
+    - "Menos de 1 año de experiencia; 18 a 35 años"
+- url: https://bebee.com/mx/jobs/becario-de-analisis-de-datos-en-power-bi-grupo-pochteca-miguel-hidalgo-city--t7xk-957577405
+  titulo: Becario de Análisis de Datos en Power BI - Finanzas (CDMX)
+  empresa: Grupo Pochteca
+  anios_experiencia: 0
+  requisitos:
+    - "Formación en finanzas, contabilidad, economía, actuaría o afín"
+    - "Power BI, Excel y análisis de datos"
+    - "Bases de datos, KPIs y reportes financieros"
+    - "Modelado de datos; Excel avanzado"
+- url: https://bebee.com/mx/jobs/becario-de-desarrollo-de-sistemas-programacion-volta-soluciones-leon-gto--t7xk-919573220
+  titulo: Becario de desarrollo de sistemas / programación (León, Gto.)
+  empresa: VOLTA SOLUCIONES
+  anios_experiencia: 0
+  requisitos:
+    - "Estudiante de Ingeniería en Sistemas, Informática o Desarrollo de Software"
+    - "Desarrollo o mantenimiento de aplicaciones web y bases de datos"
+    - "Experiencia usando herramientas de inteligencia artificial para programar"
+    - "Identificar, analizar y corregir errores de código; pruebas antes de publicar"
+- url: https://bebee.com/mx/jobs/practicante-de-sistemas-horario-flexible-programa-bmx-cuauhtemoc-ciudad-de-mexico-df--t7xk-992910242
+  titulo: Practicante de Sistemas / Telecomunicaciones, preventa (CDMX)
+  empresa: Programa BMX
+  anios_experiencia: 0
+  requisitos:
+    - "Estudiante de Ingeniería en Sistemas, Industrial, Telecomunicaciones o afín; 19 a 24 años"
+    - "Conocimientos básicos de redes, infraestructura tecnológica, sistemas o procesos"
+    - "Diagramas de arquitectura y topologías de red"
+    - "Microsoft Office, sobre todo Excel y PowerPoint"
+    - "CRM"
+    - "El aviso menciona 'Certificación en tecnologías de datos' como conocimiento (sin nombrar cuál)"
+- url: https://bebee.com/mx/jobs/becario-de-control-de-calidad-qfb-quimica-ing-quimica-biotecnologia-ing-bioquimica-afin-servicios-in--t7xk-921269449
+  titulo: Becario de Control de Calidad farmacéutico, enero-julio 2027 (Querétaro)
+  empresa: Servicios Inteligentes
+  anios_experiencia: 0
+  requisitos:
+    - "Estudiante de QFB, Química, Ingeniería Química, Ingeniería Bioquímica o afín"
+    - "Seguro facultativo vigente"
+    - "Indispensable: prácticas de laboratorio académicas"
+    - "Análisis fisicoquímicos y microbiológicos; preparación de reactivos"
+    - "Buenas Prácticas de Laboratorio (BPL)"
+- url: https://bebee.com/mx/jobs/becario-de-operaciones-para-laboratorio-de-calibracion-alvaro-obregon-cdmx-probecarios-alvaro-obrego--t7xk-977618333
+  titulo: Becario de Operaciones para laboratorio de calibración (CDMX)
+  empresa: Probecarios
+  anios_experiencia: 0
+  requisitos:
+    - "Estudiante activo desde 4.º semestre de Ing. Industrial, Ing. Químico, Administración o afín"
+    - "Seguro facultativo o privado vigente y RFC"
+    - "Inglés básico; Excel intermedio"
+    - "Control documental, inventarios y seguimiento de órdenes de calibración"
+- url: https://bebee.com/mx/jobs/becario-de-analisis-de-datos-sql-y-power-bi-hircasa-alvaro-obregon--t7xk-910139564
+  titulo: Becario de Análisis de Datos SQL y Power BI (CDMX, híbrido)
+  empresa: HirCasa
+  anios_experiencia: 0
+  requisitos:
+    - "Licenciatura en Ciencia de Datos, Matemáticas Aplicadas, Actuaría o afín; mínimo 20 h/semana"
+    - "SQL intermedio"
+    - "Python básico/intermedio"
+    - "Conocimiento básico de Airflow, ETL o pipelines de datos"
+    - "Bases de datos relacionales"
+    - "Deseable: GCP, BigQuery o almacenamiento en la nube"
+    - "Excel intermedio; Power BI, Tableau"
+- url: https://bebee.com/mx/jobs/becario-de-innovacion-y-desarrollo-de-soluciones-digitales-general-motors-de-mexico-guanajuato-guana--t7xk-982849194
+  titulo: Becario de Innovación y Desarrollo de Soluciones Digitales (Guanajuato, planta)
+  empresa: General Motors de México
+  anios_experiencia: 0
+  requisitos:
+    - "Estudiante activo de Ing. Industrial, Manufactura, Software, Sistemas, Informática, Mecatrónica o afín, con al menos un año antes de graduarse"
+    - "Inglés intermedio-avanzado (indispensable)"
+    - "Presencial de lunes a viernes, 7:00 a 14:00 (indispensable)"
+    - "Programación; JavaScript"
+    - "Deseable: Power Platform, Google Workspace Apps Script, Looker, AppSheet"
+- url: https://bebee.com/mx/jobs/becario-informatica-recien-egresado-o-estudiante-grupo-cideinse-benito-juarez-ciudad-de-mexico-df--t7xk-939598237
+  titulo: Becario informática, recién egresado o estudiante (CDMX)
+  empresa: Grupo CIDEINSE
+  anios_experiencia: 0
+  requisitos:
+    - "Educación media superior o profesional técnico; 20 a 27 años; inglés"
+    - "Soporte técnico a usuarios; mantenimiento preventivo y correctivo de equipos"
+    - "Instalación y configuración de software y periféricos; diagnóstico de hardware y software"
+    - "Redes y conectividad básicas"
+    - "Excel; programación"
+- url: https://mx.jobrapido.com/jobpreview/4709884330690740224
+  titulo: Practicante Ingeniería Ambiental (Teolocholco, Tlaxcala/Puebla)
+  empresa: Global Playerytees S.A. de C.V.
+  anios_experiencia: 0
+  requisitos:
+    - "Conocimientos en gestión del riesgo y apego a normas"
+    - "Funciones: monitoreo y evaluación ambiental, normas de salud ocupacional, sistemas de gestión ambiental"
+- url: https://bebee.com/mx/jobs/tecnico-de-laboratorio-diferentes-zonas-de-cdmx-grupo-diagnostico-aries-venustiano-carranza--t7xk-933648423
+  titulo: Técnico de laboratorio / flebotomista (CDMX)
+  empresa: Grupo Diagnóstico Aries
+  anios_experiencia: 1
+  requisitos:
+    - "Técnico Laboratorista Clínico (bachillerato tecnológico) con experiencia comprobable como flebotomista"
+    - "Experiencia mínima de 6 meses a 1 año en puesto similar"
+    - "Venopunción con técnica Vacutainer (indispensable)"
