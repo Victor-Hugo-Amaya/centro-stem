@@ -19,8 +19,8 @@
   familias: [fam-gestion-proyectos]
   fuente_url: https://www.jamexico.org.mx/programasmx/desaf%C3%ADo-innova
   fuente_tipo: oficial
-  fecha_verificacion: 2026-12-21
-  revisar_antes: 2027-01-18
+  fecha_verificacion: 2026-12-28
+  revisar_antes: 2027-01-25
   pendiente: "Confirmar fechas, sedes y si se requiere inscripción por escuela (WhatsApp 55 5211 9444)."
 
 - id: opo-ja-yo-puedo-programar
@@ -35,7 +35,7 @@
   nota: "Sesiones el 6, 9, 13, 16, 23 y 27 de noviembre (año no indicado); la página muestra 'RSVP cerrada' (confirmado de nuevo el 2-nov-2026)."
   fuente_url: https://www.jamexico.org.mx/programasmx/yo-puedo-programar
   fuente_tipo: oficial
-  fecha_verificacion: 2026-11-30
+  fecha_verificacion: 2026-12-28
   revisar_antes: 2027-01-31
 
 - id: opo-ja-mujer-digital
@@ -48,11 +48,11 @@
   costo_participante: 0
   estado: por_confirmar
   familias: [fam-ciberseguridad, fam-software-nube]
-  nota: "El sitio es inconsistente: al 23-nov-2026 dice a la vez 'Una nueva convocatoria de Mujer Digital está abierta' y 'Actualmente no tenemos postulaciones abiertas', sin fechas. JA Americas indica registro en mayo y junio. Requisitos publicados: mujeres de 18 a 29 años, bachillerato terminado al inicio, computadora con internet; gratuito."
+  nota: "El sitio es inconsistente: al 23-nov-2026 dice a la vez 'Una nueva convocatoria de Mujer Digital está abierta' y 'Actualmente no tenemos postulaciones abiertas', sin fechas. JA Americas indica registro en mayo y junio. Requisitos publicados: mujeres de 18 a 29 años, bachillerato terminado al inicio, computadora con internet; gratuito. Al 28-dic-2026 persiste la contradicción: el aviso de convocatoria abierta (ahora dirigido a Brasil y México) convive con 'Actualmente no tenemos postulaciones abiertas' y lista de espera."
   fuente_url: https://jamujerdigital.org/inscribete/
   fuente_tipo: oficial
-  fecha_verificacion: 2026-12-14
-  revisar_antes: 2027-01-11
+  fecha_verificacion: 2026-12-28
+  revisar_antes: 2027-01-25
 
 - id: opo-ja-socios-por-un-dia
   nombre: "Socios por un día (Job Shadow)"
@@ -110,8 +110,8 @@
   nota: "Registro abierto sin fecha de cierre (26-oct-2026). Las credenciales son insignias de IBM, no certificaciones del catálogo."
   fuente_url: https://www.jamexico.org.mx/programasmx/ibm-skillbuild
   fuente_tipo: oficial
-  fecha_verificacion: 2026-12-07
-  revisar_antes: 2027-01-04
+  fecha_verificacion: 2026-12-28
+  revisar_antes: 2027-01-25
 
 - id: opo-ja-discover-data
   nombre: "Discover Data"
@@ -125,8 +125,8 @@
   pendiente: "Confirmar edad, modalidad, fechas y costo (PDF del programa o WhatsApp 55 5211 9444)."
   fuente_url: https://www.jamexico.org.mx/programasmx/discover-data
   fuente_tipo: oficial
-  fecha_verificacion: 2026-12-07
-  revisar_antes: 2027-01-04
+  fecha_verificacion: 2026-12-28
+  revisar_antes: 2027-01-25
 
 - id: opo-ja-p-tech
   nombre: "P-Tech (JA México con IBM)"
@@ -140,8 +140,8 @@
   pendiente: "Confirmar qué escuelas participan y cómo se ingresa (WhatsApp 55 5211 9444)."
   fuente_url: https://www.jamexico.org.mx/programasmx/p-tech
   fuente_tipo: oficial
-  fecha_verificacion: 2026-12-07
-  revisar_antes: 2027-01-04
+  fecha_verificacion: 2026-12-28
+  revisar_antes: 2027-01-25
 
 - id: opo-ms-virtual-training-day-az900
   nombre: "Microsoft Virtual Training Days: 50% de descuento en examen"
@@ -155,8 +155,8 @@
   nota: "Es obligatorio asistir a todas las sesiones. El descuento se aplica al perfil de Microsoft Learn del correo registrado unos cinco días hábiles después."
   fuente_url: https://arch-center.azureedge.net/Credentials/microsoft-mvtd-cert-faq-en-us.pdf
   fuente_tipo: oficial
-  fecha_verificacion: 2026-12-21
-  revisar_antes: 2027-01-18
+  fecha_verificacion: 2026-12-28
+  revisar_antes: 2027-01-25
 
 - id: opo-ms-data-days-2026
   nombre: "Microsoft Data Days 2026: vouchers de examen al 100% y 50%"
@@ -245,11 +245,11 @@
   estado: cerrada
   fecha_cierre: 2026-05-20
   aplica_a: [cert-isc2-cc]
-  nota: "Inscripciones cerradas el 20-may-2026. Los códigos emitidos deben usarse antes del 31-dic-2026."
+  nota: "Inscripciones cerradas el 20-may-2026. Los códigos emitidos deben usarse antes del 31-dic-2026. Confirmado el 28-dic-2026: ISC2 mantiene cerradas las inscripciones, no anuncia un programa sucesor y el examen CC cuesta USD 199. Quien aún tenga un código sin usar debe presentar el examen a más tardar el 31-dic-2026."
   fuente_url: https://www.isc2.org/landing/1mcc
   fuente_tipo: oficial
-  fecha_verificacion: 2026-11-30
-  revisar_antes: 2026-12-31
+  fecha_verificacion: 2026-12-28
+  revisar_antes: 2027-06-30
 
 - id: opo-solidworks-voucher-academico
   nombre: "Voucher gratuito CSWA para estudiantes"
@@ -276,10 +276,11 @@
   estado: permanente
   aplica_a: [cert-google-data-analytics]
   pendiente: "El centro de ayuda de Coursera no cargó; confirmar tiempos de revisión y límites."
+  nota: "Al 28-dic-2026 la página del certificado sigue indicando que hay ayuda financiera disponible; no publica requisitos, montos ni plazos."
   fuente_url: https://www.coursera.org/professional-certificates/google-data-analytics
   fuente_tipo: oficial
-  fecha_verificacion: 2026-10-24
-  revisar_antes: 2026-12-31
+  fecha_verificacion: 2026-12-28
+  revisar_antes: 2027-01-25
 
 - id: opo-google-sep-becas
   nombre: "Becas Google + SEP para Certificados de Carrera de Google"
@@ -306,11 +307,11 @@
   publico: {edad_min: 18, edad_max: 29, nota: "No estudiar ni trabajar al postularse."}
   costo_participante: 0
   estado: recurrente
-  nota: "Próximas postulaciones 'por anunciar' (confirmado el 2-nov-2026). Útil para buscar centros de trabajo STEM (manufactura, TI, energía) en el estado de la persona."
+  nota: "Próximas postulaciones 'por anunciar' (confirmado el 2-nov-2026). Útil para buscar centros de trabajo STEM (manufactura, TI, energía) en el estado de la persona. Al 28-dic-2026 la página oficial mantiene 'Por anunciar' como fecha de postulación y $9,582 mensuales, sin monto 2027. La prensa (Expreso, 5-oct-2026) cita a la presidenta: el registro reinicia en enero, sin día. La plataforma de registro de la STPS devolvió error 403 desde la nube."
   fuente_url: https://www.programasparaelbienestar.gob.mx/programas/jovenes/jovenes-construyendo-el-futuro/
   fuente_tipo: oficial
-  fecha_verificacion: 2026-11-30
-  revisar_antes: 2026-12-31
+  fecha_verificacion: 2026-12-28
+  revisar_antes: 2027-01-11
 
 - id: opo-mexia-cpfia
   nombre: "Centro Público de Formación en Inteligencia Artificial (MexIA)"
@@ -321,11 +322,11 @@
   costo_participante: 0
   estado: recurrente
   familias: [fam-datos-ia, fam-ciberseguridad, fam-software-nube, fam-soporte-ti-redes]
-  nota: "Postulaciones de la segunda generación del 26-may al 5-jul-2026; capacitación de agosto a diciembre de 2026. La primera generación abrió el 6-nov-2025, así que la tercera podría abrir pronto: vigilar cada semana. Al 30-nov-2026 la página oficial sigue mostrando sólo la segunda generación; no hay tercera convocatoria. Una publicación no oficial en Facebook (grupo de programación) afirma que la tercera generación 'arranca en enero de 2027'; no se confirma en fuente oficial. Al 21-dic-2026 la página oficial sigue mostrando sólo la segunda generación (postulaciones 26-may al 5-jul-2026; capacitación agosto-diciembre 2026). Algunas rutas tienen cupo limitado (por ejemplo, Network Technician de Cisco, 3,000 lugares)."
+  nota: "Postulaciones de la segunda generación del 26-may al 5-jul-2026; capacitación de agosto a diciembre de 2026. La primera generación abrió el 6-nov-2025, así que la tercera podría abrir pronto: vigilar cada semana. Al 30-nov-2026 la página oficial sigue mostrando sólo la segunda generación; no hay tercera convocatoria. Una publicación no oficial en Facebook (grupo de programación) afirma que la tercera generación 'arranca en enero de 2027'; no se confirma en fuente oficial. Al 21-dic-2026 la página oficial sigue mostrando sólo la segunda generación (postulaciones 26-may al 5-jul-2026; capacitación agosto-diciembre 2026). Algunas rutas tienen cupo limitado (por ejemplo, Network Technician de Cisco, 3,000 lugares). Al 28-dic-2026 la página de convocatoria marca la segunda como 'Cerrada' y anuncia 'Más convocatorias próximamente'. La prensa (24 Horas, 16-oct-2026) decía que la tercera se publicaría entre mediados y finales de noviembre, con inicio en enero de 2027: ese plazo ya pasó sin publicación oficial. La página aclara que la experiencia previa no es obligatoria y que el propedéutico sí lo es."
   fuente_url: https://www.mexia.gob.mx/
   fuente_tipo: oficial
-  fecha_verificacion: 2026-12-21
-  revisar_antes: 2027-01-04
+  fecha_verificacion: 2026-12-28
+  revisar_antes: 2027-01-11
   pendiente: "La página oficial bloquea la lectura directa desde la nube; se leyó con Firecrawl. Confirmar requisitos de escolaridad y si cada ruta incluye el examen pagado."
 
 - id: opo-aws-think-big-space-qro
@@ -358,7 +359,7 @@
   nota: "La edición 2026 fue el 14 y 15 de noviembre de 2026; el registro cerró el 15 de noviembre (página oficial, leída el 16-nov-2026). La encuesta de participantes vence el 30-nov. Vigilar la edición 2027, que suele anunciarse a mediados de año."
   fuente_url: https://www.spaceappschallenge.org/2026/
   fuente_tipo: oficial
-  fecha_verificacion: 2026-11-16
+  fecha_verificacion: 2026-12-28
   revisar_antes: 2027-06-30
 
 - id: opo-technovation-girls
@@ -424,3 +425,35 @@
   fuente_tipo: oficial
   fecha_verificacion: 2026-12-14
   revisar_antes: 2027-01-11
+
+- id: opo-comexus-posgrado-stem-regional
+  nombre: "Beca Fulbright-García Robles Posgrado STEM Regional (COMEXUS)"
+  tipo: beca
+  organizacion: org-comexus
+  beneficio: "Maestría o doctorado STEM en Estados Unidos: hasta USD 37,000 por año escolar por hasta 18 meses (maestría) o USD 25,000 por año escolar por hasta tres años (doctorado); pago y asesoría de solicitudes de admisión, seguro médico, visa J-1 y pago de exámenes TOEFL y GRE a los seleccionados."
+  publico: {nivel: [universidad], region: "Interior de la República: no participan originarios o residentes de Ciudad de México, Guadalajara, Monterrey y zonas conurbadas", nota: "Nacionalidad mexicana sin ciudadanía ni residencia de EE. UU.; promedio mínimo de 9 en el último grado completo; inglés intermedio con examen vigente (TOEFL iBT 61-79, IELTS Academic 5.0-6.5 o Duolingo 95-120). Título, acta o carta compromiso de titularse. Quien se mudó temporalmente a esas ciudades por un posgrado sí es elegible. Edad no publicada."}
+  costo_participante: 0
+  estado: abierta
+  fecha_cierre: 2027-01-31
+  familias: [fam-datos-ia, fam-software-nube, fam-manufactura-avanzada, fam-energia-ambiente, fam-salud-biotecnologia]
+  nota: "Convocatoria abierta del 2-sep-2026 al 31-ene-2027 para iniciar estudios en agosto de 2028. Pide además tres cartas de recomendación, ensayo personal, objetivos de estudio y CV en español. Entrevistas de marzo a mayo y resultados en junio de 2027. El curso intensivo de inglés en EE. UU. está sujeto a presupuesto del Departamento de Estado. No participa quien ya tiene aceptación de una universidad. La página cubre exámenes sólo 'una vez seleccionados', así que el examen de inglés para postular parece correr por cuenta del candidato (inferencia nuestra). La visa J-1 contempla restricciones de residencia al terminar."
+  fuente_url: https://www.comexus.org.mx/becas_para_mexicanos/posgrado_stem_regional
+  fuente_tipo: oficial
+  fecha_verificacion: 2026-12-28
+  revisar_antes: 2027-01-24
+
+- id: opo-susi-lideres-2027
+  nombre: "SUSI 2027 para Estudiantes Líderes en Compromiso Cívico (Embajada de EE. UU.)"
+  tipo: beca
+  organizacion: org-embajada-eeuu-mexico
+  beneficio: "Cinco semanas en una universidad de Estados Unidos en el verano de 2027 (cuatro académicas y una de experiencia de campo), impartidas en español, con traslados, alimentos, alojamiento, cobertura médica y visa J-1 cubiertos."
+  publico: {edad_min: 18, edad_max: 25, nivel: [universidad], region: "México", nota: "Ciudadanía mexicana sin ciudadanía ni residencia permanente de EE. UU.; cursar del primer al tercer año de licenciatura, con al menos un semestre pendiente al terminar; promedio mínimo de 8.5; poca o ninguna experiencia de viaje al extranjero. No exige inglés."}
+  costo_participante: 0
+  estado: abierta
+  fecha_cierre: 2027-01-04
+  familias: []
+  nota: "Cierra el lunes 4-ene-2027 a las 23:59 (hora de la Ciudad de México). Se postula con formulario, identificación oficial, historial académico con promedio y una carta de recomendación membretada y firmada. Finalistas a más tardar el 29-ene-2027. No es un programa STEM: su tema es el compromiso cívico; se incluye por las habilidades de liderazgo y porque admite cualquier licenciatura."
+  fuente_url: https://mx.usembassy.gov/wp-content/uploads/sites/15/2026/12/2027-SUSI-for-Student-Leaders-Call-in-Spanish-1.pdf
+  fuente_tipo: oficial
+  fecha_verificacion: 2026-12-28
+  revisar_antes: 2027-01-04

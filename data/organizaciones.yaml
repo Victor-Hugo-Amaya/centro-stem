@@ -183,3 +183,17 @@
   descripcion: "Programa mexicano de becas; su área de empleabilidad ofrece programas gratuitos de tecnología e inteligencia artificial."
   fuente_url: https://empleabilidad.becalos.mx/
   fecha_verificacion: 2026-12-07
+
+- id: org-comexus
+  nombre: "COMEXUS (Comisión México-Estados Unidos para el Intercambio Educativo y Cultural)"
+  tipo: gobierno
+  descripcion: "Organismo binacional que administra las becas Fulbright-García Robles."
+  fuente_url: https://www.comexus.org.mx/becas_para_mexicanos/posgrado_stem_regional
+  fecha_verificacion: 2026-12-28
+
+- id: org-embajada-eeuu-mexico
+  nombre: "Embajada de Estados Unidos en México"
+  tipo: gobierno
+  descripcion: "Convoca programas de intercambio académico para estudiantes mexicanos, como SUSI."
+  fuente_url: https://mx.usembassy.gov/wp-content/uploads/sites/15/2026/12/2027-SUSI-for-Student-Leaders-Call-in-Spanish-1.pdf
+  fecha_verificacion: 2026-12-28
