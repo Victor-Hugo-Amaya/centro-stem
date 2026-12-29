@@ -1,0 +1,139 @@
+# Lectura de requisitos de la muestra semanal (docs/prompts/loop-semanal.md, paso 6).
+# Fecha de lectura: 2026-12-28. 15 vacantes. Método nuevo: Google for Jobs (SerpApi) ya entrega la
+# descripción de cada aviso en escaner/ultimo.json (campo `description`), así que se leyó de ahí y no
+# se abrió la página de origen. Límites: no se comprobó que el aviso siga vigente ni la empresa en su
+# sitio propio. Se priorizaron las familias de la semana (salud, proyectos, UX) sobre el orden de la muestra.
+# Descartada: "Técnico en laboratorio clínico" de TecSalud, cuyo texto describe un puesto de limpieza.
+# anios_experiencia: 0 si es de prácticas o no pide experiencia.
+- url: https://bebee.com/mx/jobs/becario-ing-en-computacion-lic-en-ciencia-de-datos-ing-industrial-ing-informatica-estudiante-activo---t7xk-1082319227
+  titulo: "Becario Ing en computación Lic en Ciencia de Datos. Ing Industrial, Ing Informatica - Estudiante Activo (México)"
+  empresa: "Adecco"
+  anios_experiencia: 0
+  requisitos:
+    - "Estudiante de Computación, Ciencia de Datos, Industrial o Informática; 18 a 30 años"
+    - "Bases de ciencia de datos y desarrollo de software"
+    - "Deseable: proyectos de software o análisis de datos"
+    - "Inglés"
+- url: https://bebee.com/mx/jobs/becario-o-residente-estudiante-de-ingenieria-biomedica-o-mecatronica-prototipado-y-ensamble-urologik--techmap_mx_4498587977
+  titulo: "Becario o residente/estudiante de Ingeniería Biomédica o Mecatrónica — Prototipado y Ensamble (México)"
+  empresa: "Urologik IA biomédica"
+  anios_experiencia: 0
+  requisitos:
+    - "Últimos semestres o recién egresado de Biomédica, Mecatrónica o afín"
+    - "Interés en dispositivos médicos y prototipado físico"
+    - "Deseable: nociones de impresión 3D, lectura básica de planos/CAD, herramientas de ensamble"
+- url: https://www.occ.com.mx/empleo/oferta/21455976-becarioa-de-operacion-y-capacitacion-sector-energetico
+  titulo: "Becario/a de Operación y Capacitación - Sector Energético (Ramos Arizpe, Coah.)"
+  empresa: "IBERDROLA SERVICIOS CORPORATIVOS SA DE CV"
+  anios_experiencia: 0
+  requisitos:
+    - "Últimos semestres o egresado de máximo 4 meses: Eléctrica, Electrónica, Mecatrónica, Industrial o afín"
+    - "Deseable: Excel, Word, bases de datos y control documental"
+    - "Deseable: inglés básico"
+    - "No libera prácticas ni servicio social"
+- url: https://mx.jobrapido.com/jobpreview/8789302044331606016
+  titulo: "Practicante Ambiental (México)"
+  empresa: "Alpla Group"
+  anios_experiencia: 0
+  requisitos:
+    - "Estudiante de Ingeniería o Ciencias Ambientales, Tecnología Ambiental o afín"
+    - "Seguro facultativo vigente"
+    - "Funciones: pruebas fisicoquímicas de agua residual, optimización de pretratamiento"
+- url: https://mx.jobrapido.com/jobpreview/8233415078729220096
+  titulo: "Becario De Análisis Y Laboratorio (México (y 1 ubicación más))"
+  empresa: "Kerry"
+  anios_experiencia: 0
+  requisitos:
+    - "Etapa final de Química, Biotecnología, Alimentos o ingeniería afín"
+    - "Carta de beca firmada por la universidad y seguro vigente"
+    - "Inglés de lectura técnica"
+    - "Funciones: análisis estadístico en Excel, estandarización de procesos, técnicas analíticas básicas"
+- url: https://bebee.com/mx/jobs/becarios-de-quimica-qfb-ing-quimica-qfi-para-desarrollo-de-productos-en-laboratorio-para-importante---t7xk-1055753725
+  titulo: "Becarios de Quimica, QFB, Ing Química, QFI / para desarrollo de productos en laboratorio - Para importante empresa global de consumo masivo (México)"
+  empresa: "Servicios Integrales Evenplan"
+  anios_experiencia: 0
+  requisitos:
+    - "Estudiante de 5.º a 7.º semestre de química, ingeniería o desarrollo de productos"
+    - "Inglés avanzado; Excel intermedio"
+    - "Buenas Prácticas de Manufactura; Google Workspace"
+    - "Se valora: Power BI, SQL, Python, SAP e inteligencia artificial (Gemini)"
+- url: https://mx.linkedin.com/jobs/view/mx-tecnico-de-laboratorio-at-cemex-4462244648
+  titulo: "(MX) TECNICO DE LABORATORIO (México)"
+  empresa: "Cemex"
+  anios_experiencia: 1
+  requisitos:
+    - "Licenciatura, ingeniería o carrera técnica en química, construcción o materiales"
+    - "Preferible más de un año en laboratorio industrial y pruebas físicas de cemento"
+    - "Normas ASTM y mexicanas; sistema de gestión de calidad NMX-EC-17025"
+    - "Inglés básico"
+- url: https://www.glassdoor.com.mx/job-listing/jv?jl=1010359865613
+  titulo: "Practicante de Proyectos de Construcción | Revit e IA (México)"
+  empresa: "TODODREN"
+  anios_experiencia: 0
+  requisitos:
+    - "Últimos semestres de Arquitectura, Ingeniería Civil o afín"
+    - "Revit intermedio"
+    - "Inteligencia artificial aplicada a la solución de problemas y control de proyectos"
+    - "Excel y Word"
+    - "Deseable: 2 años en Revit, IA y control de proyectos"
+- url: https://www.jobleads.com/mx/job/project-manager-jr--monterrey--e1222ea472b9c3a0cd06293a5b1fc6138
+  titulo: "Project Manager Jr. (Monterrey, N.L.)"
+  empresa: "Ruhrpumpen"
+  anios_experiencia: 1
+  requisitos:
+    - "Ingeniería o licenciatura afín"
+    - "Deseable: 1 a 3 años en administración, coordinación o seguimiento de proyectos"
+    - "Inglés avanzado indispensable"
+    - "Microsoft Office; deseables Microsoft Project y ERP (SAP)"
+- url: https://mx.jobrapido.com/jobpreview/5051906715503558656
+  titulo: "Becario De Soporte Y Experiencia De Usuario (México (y 1 ubicación más))"
+  empresa: "Laudex"
+  anios_experiencia: 0
+  requisitos:
+    - "Estudiante de Diseño Digital, UX/UI, Programación, Diseño Gráfico o afín"
+    - "Liberar prácticas con carta de presentación"
+    - "Office o Google Workspace intermedio"
+    - "Funciones: tickets de soporte y propuestas UX/UI con bocetos o prototipos"
+- url: https://mx.indeed.com/viewjob?jk=18f581ffb47a8e79
+  titulo: "Becario / Trainee en Seguridad Ofensiva y Monitoreo de Redes (Nivel Junior-Intro) (Monterrey, N.L.)"
+  empresa: "Apex Defense Labs"
+  anios_experiencia: 0
+  requisitos:
+    - "Últimos semestres de programación, sistemas o afín; sin experiencia laboral"
+    - "Bases sólidas en redes y lógica de programación"
+    - "Funciones: monitoreo de seguridad, análisis de vulnerabilidades y pruebas controladas (ciberseguridad)"
+- url: https://mx.jobrapido.com/jobpreview/2080474892171476992
+  titulo: "Desarrollo De Software (Becario) (Guadalajara, Jal. (y 1 ubicación más))"
+  empresa: "Dlg Medic"
+  anios_experiencia: 0
+  requisitos:
+    - "Técnico o licenciatura en software o sistemas, en curso, trunca o titulado"
+    - "Excel y Office; mantenimiento de equipos o soporte técnico"
+    - "Bases de datos básicas"
+    - "Preferente: PHP, JS o Python; Linux; redes"
+- url: https://mx.jobrapido.com/jobpreview/4329824444194226176
+  titulo: "Tester De Sistemas/Software (Becarios/Practicantes) (Guanajuato, Gto.)"
+  empresa: "Sivoz México"
+  anios_experiencia: 0
+  requisitos:
+    - "Estudiante de Sistemas o desarrollo de software que requiera prácticas"
+    - "Uso de software de desarrollo de aplicaciones"
+    - "Funciones: pruebas funcionales, de rendimiento, manuales y automatizadas; scripts de prueba"
+- url: https://mx.indeed.com/viewjob?jk=de187183cfa93dac
+  titulo: "Practicante de Sistemas para Aplicación de Power BI y dashboards (Víctor Rosales, Zac.)"
+  empresa: "Johnson Electric"
+  anios_experiencia: 0
+  requisitos:
+    - "Estudiante de Sistemas, TI, Informática o afín"
+    - "Automatización con macros y scripts (Apps Script, VBA)"
+    - "Power BI, Power Apps y Power Automate"
+    - "Bases de datos (Excel, Google Sheets, Access)"
+- url: https://www.simplyhired.mx/job/th_FXIgeHwuwlt4m0RzxEHFcHz3X701hYTdRWe5XS3jWtFwiQioBew
+  titulo: "Becario de Soporte Técnico y Mesa de Ayuda (Guanajuato)"
+  empresa: "Riverland"
+  anios_experiencia: 0
+  requisitos:
+    - "Estudiante de Sistemas, Informática o Soporte"
+    - "Windows, Microsoft 365, hardware y periféricos"
+    - "Redes básicas"
+    - "Herramientas de mesa de ayuda o registro de incidencias"
